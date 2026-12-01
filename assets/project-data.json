@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-30T19:12:23.000Z",
+  "generatedAt": "2026-12-01T05:01:11.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "60abbf1b8639fd1a29080c9392b26b17d173221f",
-      "updatedAt": "2026-11-12T20:47:07Z",
-      "latestRuling": "2026-11-19",
+      "ref": "8b93938886412a9684e87a8502d3fff21ff8d66b",
+      "updatedAt": "2026-12-01T05:01:11Z",
+      "latestRuling": "2026-12-01",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
-        "tentativeRulings": 386845,
-        "cases": 1457720,
+        "tentativeRulings": 387189,
+        "cases": 1457752,
         "documents": 6524689,
         "documentsArchived": 94046,
         "docketEntries": 28247819,
@@ -48,7 +48,7 @@
         "casesByPrefix": [
           {
             "label": "CGC",
-            "value": 435000
+            "value": 435001
           },
           {
             "label": "CRI",
@@ -56,27 +56,27 @@
           },
           {
             "label": "CSM",
-            "value": 188188
+            "value": 188200
           },
           {
             "label": "CUD",
-            "value": 97260
+            "value": 97265
           },
           {
             "label": "FDI",
-            "value": 98958
+            "value": 98964
           },
           {
             "label": "FCS",
-            "value": 94488
+            "value": 94489
           },
           {
             "label": "PES",
-            "value": 42676
+            "value": 42677
           },
           {
             "label": "FDV",
-            "value": 30125
+            "value": 30128
           },
           {
             "label": "CPF",
@@ -92,7 +92,7 @@
           },
           {
             "label": "FSD",
-            "value": 15818
+            "value": 15819
           },
           {
             "label": "PCN",
@@ -108,7 +108,7 @@
           },
           {
             "label": "APP",
-            "value": 5030
+            "value": 5031
           },
           {
             "label": "PGN",
@@ -116,7 +116,7 @@
           },
           {
             "label": "FPT",
-            "value": 727
+            "value": 728
           },
           {
             "label": "FLD",
@@ -158,15 +158,27 @@
       },
       "feed": {
         "source": "aimesy/sfsc-data raw tentative captures",
-        "latestScrapedAt": "2026-11-30T17:39:24.911Z",
+        "latestScrapedAt": "2026-12-01T07:01:33.723Z",
         "days": [
           {
             "date": "2026-12-01",
-            "total": 47,
+            "total": 89,
             "departments": [
               {
                 "department": "204",
                 "count": 47
+              },
+              {
+                "department": "302",
+                "count": 19
+              },
+              {
+                "department": "301",
+                "count": 12
+              },
+              {
+                "department": "501",
+                "count": 11
               }
             ]
           },
@@ -264,6 +276,126 @@
           }
         ],
         "rulings": [
+          {
+            "date": "2026-12-01",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC25622880",
+            "caseTitle": "CHARLES OWEN VS. WALGREEN CO. ET AL",
+            "matter": "Notice Of Motion And Motion For Terminating Sanctions; Issue/Evidence Sanctions Against Plaintiff; Memorandum Of Points And Authorities; Request For Monetary Sanctions Against Plaintiff And/Or Plaintiff'S Counsel; Declaration Of Michael Kruppe, Esq.; Request For Monetary Sanctions Of $3,234.50; [Proposed] Order",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Defendant Walgreen Co.'s unopposed motion for terminating sanctions against Plaintiff Charles Owen is DENIED as moot. Walgreen's unopposed alternative motion for issue/evidence sanctions against Owen is also DENIED as moot. Walgreen's unopposed motion for…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC21589701",
+            "caseTitle": "PATRICK QUINLAN VS. TYLER QUINLAN",
+            "matter": "Motion To Vacate Dismissal",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Matter on calendar for Tuesday, December 1, 2026, Line 2 PLAINTIFF PATRICK QUINLAN'S Motion To Vacate Dismissal (TENTATIVE RULING PART 1 OF 2) The unopposed motion to vacate dismissal is denied This action was dismissed pursuant to Code of Civil Procedure…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CPF24518500",
+            "caseTitle": "MARTHA ALVAREZ VS. CITY AND COUNTY OF SAN FRANCISCO ET AL",
+            "matter": "Notice Of Motion And Motion To Dismiss Petition For Writ Of Mandate For Failure To Prosecute",
+            "judge": "",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "REAL PARTY IN INTEREST TROY REESE , AS TRUSTEE OF THE REESE FAMILY TRUST, ALEXANDER REESE Notice Of Motion And Motion To Dismiss Petition For Writ Of Mandate For Failure To Prosecute is GRANTED. Petitioner fails to offer an excuse which, under the factual and…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC25626416",
+            "caseTitle": "JPMORGAN CHASE BANK, N.A. VS. RENEE C SAMSON",
+            "matter": "Motion To Enter Judgment Under Terms Of Stipulated Settlement",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Plaintiff JPMorgan Chase Bank, N.A.'s unopposed motion to enter judgment under terms of stipulated settlement is DENIED without prejudice. A notice of motion, other than for a new trial, must state when and on what grounds it will be made, among other things…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC22602251",
+            "caseTitle": "CHRISTOPHER BRITT ET AL VS. ASHBURY GENERAL CONTRACTING AND ENGINEERING, A ET AL",
+            "matter": "Notice Of Motion And Motion For Determination Of Good Faith Settlement",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "DBA DAN FIX LANDSCAPE CONSTRUCTION'S Motion For Determination Of Good Faith Settlement The unopposed motion for determination of good faith settlement is granted for good cause shown. The court finds the settlement between Dan Fix Landscape Construction and…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CUD26683220",
+            "caseTitle": "TENDERLOIN HOUSING CLINIC VS. LEODEMORE GARCIA ET AL",
+            "matter": "Defendant'S Notice Of Motion And Motion For Judgment On The Pleadings; Memorandum Of Points And Authorities",
+            "judge": "",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "DEFENDANT LEODEMERO GARCIA Defendant'S Notice Of Motion And Motion For Judgment On The Pleadings is GRANTED, with leave to amend the Complaint within 5 days of notice of entry of order to address in good faith the issues raised in the motion. The current…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC26633216",
+            "caseTitle": "BRIAN YAN ET AL VS. BASIR ATTAHEE ET AL",
+            "matter": "Notice Of Motion And Motion To Compel Nonparty Uber Technologies, Inc.'S Compliance With Deposition Subpoena For Production Of Business Records; Memorandum Of Points And Authorities; Declaration Of Bryan S. Vix In Support Thereof; And Request For Monetary Sanctions",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Plaintiffs Brian Yan and Felisia Mardani's motion to compel non-party Uber Technologies, Inc.'s (\"Uber\") compliance with deposition subpoena for production of business records is denied. Their request for monetary sanctions is also denied. The Discovery Act…"
+          },
+          {
+            "date": "2026-12-01",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC26632539",
+            "caseTitle": "CAVALRY SPV I, LLC AS ASSIGNEE OF WILSHIRE VS. LENESHA A JEFFERSON ET AL",
+            "matter": "MOTION FOR SUMMARY JUDGMENT , Or In The Alternative, Summary Adjudication",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "Matter on calendar for Tuesday, December 1, 2026, Line 9 DEFENDANT LENESHA JEFFERSON , AN INDIVIDUAL MOTION FOR SUMMARY JUDGMENT , Or In The Alternative, Summary Adjudication The unopposed motion for summary judgment is granted for good cause shown in the…"
+          },
           {
             "date": "2026-11-30",
             "time": "09:00 AM",
@@ -746,14 +878,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "cebced53bc486d86a65b89a284eaca1f4946f4bd",
-      "updatedAt": "2026-11-30T01:18:35Z",
+      "ref": "787fc75b42f715738a7f12d151c83e7238af4bd8",
+      "updatedAt": "2026-12-01T01:24:10Z",
       "metrics": {
-        "tentativeRulings": 82991,
+        "tentativeRulings": 83069,
         "parsedCounties": 34,
-        "documents": 21077,
-        "archivedFiles": 122851,
-        "documentBytes": 21980250112
+        "documents": 21114,
+        "archivedFiles": 123120,
+        "documentBytes": 22036873216
       },
       "charts": {
         "rulingsByCounty": [
@@ -1009,13 +1141,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "22ef87743928361426579c4b16d0b6ff34db1e18",
-      "updatedAt": "2026-11-25T15:23:51-08:00",
+      "ref": "11791da6a242a6c235ab05602cfd99739ef2bfbc",
+      "updatedAt": "2026-12-01T04:44:56Z",
       "metrics": {
-        "jurisdictions": 821,
-        "reports": 2703,
-        "feePrograms": 6351,
-        "figures": 13734
+        "jurisdictions": 847,
+        "reports": 2772,
+        "feePrograms": 6456,
+        "figures": 13956
       },
       "charts": {}
     },
