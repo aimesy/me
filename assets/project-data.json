@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T05:01:11.000Z",
+  "generatedAt": "2026-12-02T01:44:22.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "8b93938886412a9684e87a8502d3fff21ff8d66b",
-      "updatedAt": "2026-12-01T05:01:11Z",
-      "latestRuling": "2026-12-01",
+      "ref": "46769b962455a8894d230b112925803526867c19",
+      "updatedAt": "2026-12-01T20:53:52Z",
+      "latestRuling": "2026-12-02",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
-        "tentativeRulings": 387189,
+        "tentativeRulings": 387238,
         "cases": 1457752,
-        "documents": 6524689,
+        "documents": 6533725,
         "documentsArchived": 94046,
-        "docketEntries": 28247819,
+        "docketEntries": 28264411,
         "documentBytes": 85544927232,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
@@ -158,8 +158,18 @@
       },
       "feed": {
         "source": "aimesy/sfsc-data raw tentative captures",
-        "latestScrapedAt": "2026-12-01T07:01:33.723Z",
+        "latestScrapedAt": "2026-12-01T12:06:56.410Z",
         "days": [
+          {
+            "date": "2026-12-02",
+            "total": 53,
+            "departments": [
+              {
+                "department": "204",
+                "count": 53
+              }
+            ]
+          },
           {
             "date": "2026-12-01",
             "total": 89,
@@ -249,28 +259,6 @@
               {
                 "department": "301",
                 "count": 3
-              }
-            ]
-          },
-          {
-            "date": "2026-11-23",
-            "total": 53,
-            "departments": [
-              {
-                "department": "204",
-                "count": 21
-              },
-              {
-                "department": "501",
-                "count": 13
-              },
-              {
-                "department": "302",
-                "count": 12
-              },
-              {
-                "department": "301",
-                "count": 7
               }
             ]
           }
@@ -755,137 +743,20 @@
               "label": "Denied"
             },
             "text": "PLAINTIFF GARY ERWIN Motion To Waive Undertaking And Stay Enforcement Pending Appeal is DENIED. Plaintiff has not shown that he is unable to obtain a surety, which is required for an undertaking, which is required to stay a money judgment pending appeal…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC24619718",
-            "caseTitle": "JOSEPH BENJAMIN ET AL VS. LAUREL FERTILITY CARE ET AL",
-            "matter": "MOTION TO ADMIT COUNSEL PRO HAC VICE",
-            "judge": "A. Marisa Chun",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Defendant MVE Biological Solutions US, LLC's unopposed application for the pro hac vice admission of attorney Jessica R. Garrity in this matter is GRANTED. Good cause shown in the moving papers and no opposition filed. Court will sign the proposed order."
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC24620541",
-            "caseTitle": "ARNOLD LEVINE VS. SHARYN LOEB ET AL",
-            "matter": "Motion And Notice Of Hearing For Issuance Of Writ Of Possession",
-            "judge": "Harold E. Kahn",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Court appointed partition referee Kevin Singer's motion for a writ of possession and related relief is granted in its entirety. Good cause shown and no opposition filed. Singer must submit a proposed order identifying all the relief sought by this motion and…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC21589724",
-            "caseTitle": "KEITH PULLIAM VS. FRANCISCO MEXICAN FOODS, LLC ET AL",
-            "matter": "MOTION TO SET ASIDE DEFAULT/DEFAULT JUDGMENT/LEAVE TO DEFEND",
-            "judge": "",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "DEFENDANT FRANCISCO'S MEXICAN FOOD, LLC MOTION TO SET ASIDE DEFAULT/DEFAULT JUDGMENT/LEAVE TO DEFEND is DENIED. Seaver v. Fitzgerald (1863) 23 Cal. 85. Hennesy's Tavern, Inc. v. American Air Filter Co. (1988) 204 Cal. App. 3d 1351 and Earl W. Schott, Inc. v…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC25621798",
-            "caseTitle": "GOLDEN PAPAYA LIVING TRUST ET AL VS. VELOX DESIGN AND CONSTRUCTION ET AL",
-            "matter": "MOTION FOR LEAVE TO File A Cross-Complaint; Declaration Of Points And Authorities And Declaration Of Sean Y. Ma",
-            "judge": "A. Marisa Chun",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Defendant/Velox Costruction Inc.dba Velox Design and Construction Inc.'s unopposed motion for leave to file a cross-complaint is GRANTED. Good cause shown in the moving papers, including the stipulation of all parties agreeing to the filing of said…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC25631863",
-            "caseTitle": "BEJARANO CONSTRUCTION, INC. VS. KIZUKI STONESTOWN LLC ET AL",
-            "matter": "MOTION FOR LEAVE TO File Second Amended Complaint",
-            "judge": "Harold E. Kahn",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Plaintiff Bejarano Construction, Inc.s' motion for leave to file a second amended complaint is granted. Bejarano may file its proposed second amended complaint no later than December 4, 2026. Bejarano's delay in seeking leave to file a second amended…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC25627963",
-            "caseTitle": "JOHN TEDESCO VS. MC 2800 3RD REALTY LLC, A DELAWARE LIMITED ET AL",
-            "matter": "MOTION FOR JUDGMENT ON THE PLEADINGS",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "DEFENDANT AVANT GROUP INC., 2800 THIRD ST LLC MOTION FOR JUDGMENT ON THE PLEADINGS is GRANTED without leave to amend. Meredith v. Dardarian (1978) 83 Cal. App. 3d 248 =(501/REQ) Parties may appear in-person, telephonically or via Zoom (Video - Webinar ID: 160…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC26633806",
-            "caseTitle": "CREDITORS ADJUSTMENT BUREAU, INC. VS. AMIN S. DDS CORPORATION AKA AMIN S DDS CORP ET AL",
-            "matter": "MOTION TO STRIKE ANSWER to COMPLAINT",
-            "judge": "A. Marisa Chun",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "Plaintiff Creditors Adjustment Bureau, Inc.'s motion to strike Defendant Amin S. DDS Corporation AKA Amin S DDS Corp.'s answer to its complaint is DENIED as moot. A party may move to strike under Code of Civil Procedure section 436 \"any irrelevant, false, or…"
-          },
-          {
-            "date": "2026-11-23",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC25621297",
-            "caseTitle": "NATHANEL LOWE VS. CHRISTIN CREIGHTON ET AL",
-            "matter": "Notice Of Motion And Motion For Order Permitting Pretrial Discovery Of Defendant Christin Creightons Financial Condition; Memorandum Of Points And Authorities; Declarations Of Blake Bostwick And Nathanel Lowe",
-            "judge": "Harold E. Kahn",
-            "outcome": null,
-            "text": "PLAINTIFF NATHANEL LOWE'S Motion for Order Permitting Pretrial Discovery of Defendant Christin Creighton's Financial Condition. Plaintiff Nathanel Lowe's motion for order permitting pretrial discovery of Defendant Christin Creighton's financial condition is…"
           }
         ]
       }
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "787fc75b42f715738a7f12d151c83e7238af4bd8",
-      "updatedAt": "2026-12-01T01:24:10Z",
+      "ref": "68a73157ca725877ea7e76b2142dc2a109db36f4",
+      "updatedAt": "2026-12-02T01:44:22Z",
       "metrics": {
-        "tentativeRulings": 83069,
+        "tentativeRulings": 83738,
         "parsedCounties": 34,
-        "documents": 21114,
-        "archivedFiles": 123120,
-        "documentBytes": 22036873216
+        "documents": 21296,
+        "archivedFiles": 123977,
+        "documentBytes": 22162702336
       },
       "charts": {
         "rulingsByCounty": [
@@ -1141,20 +1012,20 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "11791da6a242a6c235ab05602cfd99739ef2bfbc",
-      "updatedAt": "2026-12-01T04:44:56Z",
+      "ref": "8519423ed3795c88304862361334f61f136cc144",
+      "updatedAt": "2026-12-01T23:36:50Z",
       "metrics": {
         "jurisdictions": 847,
-        "reports": 2772,
-        "feePrograms": 6456,
-        "figures": 13956
+        "reports": 2775,
+        "feePrograms": 6468,
+        "figures": 13981
       },
       "charts": {}
     },
     "cfhe": {
       "repo": "aimesy/cfhe-data",
-      "ref": "b71f07f8e2c96993fa97c4dfef66b2a4a0628e67",
-      "updatedAt": "2026-11-30T11:12:23-08:00",
+      "ref": "ec88b0629681608b1c2d0b73e813c7c047dbad6e",
+      "updatedAt": "2026-12-01T15:52:09Z",
       "metrics": {
         "jurisdictions": 539,
         "units": 495515,
