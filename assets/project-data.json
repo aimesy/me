@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T01:44:22.000Z",
+  "generatedAt": "2026-12-03T06:38:10.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "46769b962455a8894d230b112925803526867c19",
-      "updatedAt": "2026-12-01T20:53:52Z",
+      "ref": "8bb387022e4118df7a8d93cfd161da0e2aa787a9",
+      "updatedAt": "2026-12-02T22:38:10-08:00",
       "latestRuling": "2026-12-02",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
@@ -749,14 +749,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "68a73157ca725877ea7e76b2142dc2a109db36f4",
-      "updatedAt": "2026-12-02T01:44:22Z",
+      "ref": "c9f0e476435d13ded43798c7e5dfa11df16a04fb",
+      "updatedAt": "2026-12-03T01:43:13Z",
       "metrics": {
-        "tentativeRulings": 83738,
+        "tentativeRulings": 84297,
         "parsedCounties": 34,
-        "documents": 21296,
-        "archivedFiles": 123977,
-        "documentBytes": 22162702336
+        "documents": 21465,
+        "archivedFiles": 124692,
+        "documentBytes": 22267559936
       },
       "charts": {
         "rulingsByCounty": [
@@ -1012,13 +1012,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "8519423ed3795c88304862361334f61f136cc144",
-      "updatedAt": "2026-12-01T23:36:50Z",
+      "ref": "ee06bb648c27c4fe2508ae4f8d5c88a1645ea17f",
+      "updatedAt": "2026-12-02T18:11:42Z",
       "metrics": {
         "jurisdictions": 847,
-        "reports": 2775,
-        "feePrograms": 6468,
-        "figures": 13981
+        "reports": 2779,
+        "feePrograms": 6477,
+        "figures": 14013
       },
       "charts": {}
     },
