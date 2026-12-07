@@ -10,10 +10,10 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387238,
-        "cases": 1457752,
-        "documents": 6533725,
+        "cases": 1457846,
+        "documents": 6533832,
         "documentsArchived": 94046,
-        "docketEntries": 28264411,
+        "docketEntries": 28264675,
         "documentBytes": 85544927232,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
@@ -48,7 +48,7 @@
         "casesByPrefix": [
           {
             "label": "CGC",
-            "value": 435001
+            "value": 435004
           },
           {
             "label": "CRI",
@@ -56,39 +56,39 @@
           },
           {
             "label": "CSM",
-            "value": 188200
+            "value": 188229
           },
           {
             "label": "CUD",
-            "value": 97265
+            "value": 97275
           },
           {
             "label": "FDI",
-            "value": 98964
+            "value": 98979
           },
           {
             "label": "FCS",
-            "value": 94489
+            "value": 94491
           },
           {
             "label": "PES",
-            "value": 42677
+            "value": 42679
           },
           {
             "label": "FDV",
-            "value": 30128
+            "value": 30137
           },
           {
             "label": "CPF",
-            "value": 29212
+            "value": 29216
           },
           {
             "label": "CNC",
-            "value": 25690
+            "value": 25693
           },
           {
             "label": "PDW",
-            "value": 21606
+            "value": 21613
           },
           {
             "label": "FSD",
@@ -96,11 +96,11 @@
           },
           {
             "label": "PCN",
-            "value": 9468
+            "value": 9469
           },
           {
             "label": "PTR",
-            "value": 6547
+            "value": 6548
           },
           {
             "label": "FMS",
@@ -108,19 +108,19 @@
           },
           {
             "label": "APP",
-            "value": 5031
+            "value": 5032
           },
           {
             "label": "PGN",
-            "value": 4176
+            "value": 4180
           },
           {
             "label": "FPT",
-            "value": 728
+            "value": 730
           },
           {
             "label": "FLD",
-            "value": 2820
+            "value": 2821
           },
           {
             "label": "DPO",
