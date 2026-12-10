@@ -10,7 +10,7 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387238,
-        "cases": 1457917,
+        "cases": 1457948,
         "documents": 6533905,
         "documentsArchived": 94046,
         "docketEntries": 28264902,
@@ -56,31 +56,31 @@
           },
           {
             "label": "CSM",
-            "value": 188241
+            "value": 188249
           },
           {
             "label": "CUD",
-            "value": 97281
+            "value": 97282
           },
           {
             "label": "FDI",
-            "value": 99001
+            "value": 99006
           },
           {
             "label": "FCS",
-            "value": 94496
+            "value": 94500
           },
           {
             "label": "PES",
-            "value": 42680
+            "value": 42684
           },
           {
             "label": "FDV",
-            "value": 30146
+            "value": 30147
           },
           {
             "label": "CPF",
-            "value": 29216
+            "value": 29217
           },
           {
             "label": "CNC",
@@ -88,11 +88,11 @@
           },
           {
             "label": "PDW",
-            "value": 21616
+            "value": 21619
           },
           {
             "label": "FSD",
-            "value": 15819
+            "value": 15820
           },
           {
             "label": "PCN",
@@ -112,11 +112,11 @@
           },
           {
             "label": "PGN",
-            "value": 4180
+            "value": 4181
           },
           {
             "label": "FPT",
-            "value": 733
+            "value": 735
           },
           {
             "label": "FLD",
