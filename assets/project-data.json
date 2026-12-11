@@ -10,10 +10,10 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387238,
-        "cases": 1457948,
-        "documents": 6533936,
+        "cases": 1457976,
+        "documents": 6533983,
         "documentsArchived": 94046,
-        "docketEntries": 28264995,
+        "docketEntries": 28265098,
         "documentBytes": 85544927232,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
@@ -48,7 +48,7 @@
         "casesByPrefix": [
           {
             "label": "CGC",
-            "value": 435005
+            "value": 435009
           },
           {
             "label": "CRI",
@@ -56,27 +56,27 @@
           },
           {
             "label": "CSM",
-            "value": 188249
+            "value": 188253
           },
           {
             "label": "CUD",
-            "value": 97282
+            "value": 97285
           },
           {
             "label": "FDI",
-            "value": 99006
+            "value": 99011
           },
           {
             "label": "FCS",
-            "value": 94500
+            "value": 94501
           },
           {
             "label": "PES",
-            "value": 42684
+            "value": 42685
           },
           {
             "label": "FDV",
-            "value": 30147
+            "value": 30149
           },
           {
             "label": "CPF",
@@ -84,15 +84,15 @@
           },
           {
             "label": "CNC",
-            "value": 25698
+            "value": 25699
           },
           {
             "label": "PDW",
-            "value": 21619
+            "value": 21620
           },
           {
             "label": "FSD",
-            "value": 15820
+            "value": 15823
           },
           {
             "label": "PCN",
@@ -116,11 +116,11 @@
           },
           {
             "label": "FPT",
-            "value": 735
+            "value": 737
           },
           {
             "label": "FLD",
-            "value": 2823
+            "value": 2824
           },
           {
             "label": "DPO",
