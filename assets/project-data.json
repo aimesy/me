@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:17:36.000Z",
+  "generatedAt": "2026-12-11T21:03:13.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -10,7 +10,7 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387238,
-        "cases": 1457976,
+        "cases": 1458019,
         "documents": 6533983,
         "documentsArchived": 94046,
         "docketEntries": 28265098,
@@ -48,7 +48,7 @@
         "casesByPrefix": [
           {
             "label": "CGC",
-            "value": 435009
+            "value": 435013
           },
           {
             "label": "CRI",
@@ -56,39 +56,39 @@
           },
           {
             "label": "CSM",
-            "value": 188253
+            "value": 188259
           },
           {
             "label": "CUD",
-            "value": 97285
+            "value": 97287
           },
           {
             "label": "FDI",
-            "value": 99011
+            "value": 99016
           },
           {
             "label": "FCS",
-            "value": 94501
+            "value": 94504
           },
           {
             "label": "PES",
-            "value": 42685
+            "value": 42688
           },
           {
             "label": "FDV",
-            "value": 30149
+            "value": 30154
           },
           {
             "label": "CPF",
-            "value": 29217
+            "value": 29225
           },
           {
             "label": "CNC",
-            "value": 25699
+            "value": 25700
           },
           {
             "label": "PDW",
-            "value": 21620
+            "value": 21621
           },
           {
             "label": "FSD",
@@ -96,11 +96,11 @@
           },
           {
             "label": "PCN",
-            "value": 9469
+            "value": 9470
           },
           {
             "label": "PTR",
-            "value": 6549
+            "value": 6551
           },
           {
             "label": "FMS",
@@ -116,7 +116,7 @@
           },
           {
             "label": "FPT",
-            "value": 737
+            "value": 739
           },
           {
             "label": "FLD",
@@ -1012,13 +1012,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "c6fd03d2ec61bf932e057f3f9fd92c014dbf97c4",
-      "updatedAt": "2026-12-08T22:17:36Z",
+      "ref": "126cb22d3892a7a05e3a59b09a6d206f1b31903d",
+      "updatedAt": "2026-12-11T21:03:13Z",
       "metrics": {
         "jurisdictions": 847,
-        "reports": 2779,
-        "feePrograms": 6477,
-        "figures": 14013
+        "reports": 2781,
+        "feePrograms": 6478,
+        "figures": 14038
       },
       "charts": {}
     },
