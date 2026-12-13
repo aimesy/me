@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:10:44.000Z",
+  "generatedAt": "2026-12-13T13:38:43.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -10,10 +10,10 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387238,
-        "cases": 1458019,
-        "documents": 6534031,
+        "cases": 1458021,
+        "documents": 6534033,
         "documentsArchived": 94046,
-        "docketEntries": 28265217,
+        "docketEntries": 28265230,
         "documentBytes": 85544927232,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
@@ -72,7 +72,7 @@
           },
           {
             "label": "PES",
-            "value": 42688
+            "value": 42689
           },
           {
             "label": "FDV",
@@ -112,7 +112,7 @@
           },
           {
             "label": "PGN",
-            "value": 4181
+            "value": 4182
           },
           {
             "label": "FPT",
@@ -1012,13 +1012,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "6ec132623aed774a5a5e1c0e85f10d2441a9c8f3",
-      "updatedAt": "2026-12-13T00:10:44Z",
+      "ref": "df2f4361d288aca3b8eb9f963e4d0c35b4642d38",
+      "updatedAt": "2026-12-13T13:38:43Z",
       "metrics": {
-        "jurisdictions": 900,
-        "reports": 3491,
-        "feePrograms": 8839,
-        "figures": 20283
+        "jurisdictions": 1011,
+        "reports": 4012,
+        "feePrograms": 9493,
+        "figures": 22294
       },
       "charts": {}
     },
