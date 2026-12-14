@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:38:43.000Z",
+  "generatedAt": "2026-12-14T05:16:39.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -10,7 +10,7 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387238,
-        "cases": 1458021,
+        "cases": 1458022,
         "documents": 6534033,
         "documentsArchived": 94046,
         "docketEntries": 28265230,
@@ -60,7 +60,7 @@
           },
           {
             "label": "CUD",
-            "value": 97287
+            "value": 97288
           },
           {
             "label": "FDI",
@@ -1012,13 +1012,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "df2f4361d288aca3b8eb9f963e4d0c35b4642d38",
-      "updatedAt": "2026-12-13T13:38:43Z",
+      "ref": "5c353176b13befb81fa7bf85f2f754794a22bee2",
+      "updatedAt": "2026-12-14T05:16:39Z",
       "metrics": {
-        "jurisdictions": 1011,
-        "reports": 4012,
-        "feePrograms": 9493,
-        "figures": 22294
+        "jurisdictions": 1080,
+        "reports": 4407,
+        "feePrograms": 9713,
+        "figures": 23055
       },
       "charts": {}
     },
