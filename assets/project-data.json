@@ -1,50 +1,25 @@
 {
-  "generatedAt": "2026-12-14T05:16:39.000Z",
+  "generatedAt": "2026-12-14T22:50:18.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "8bb387022e4118df7a8d93cfd161da0e2aa787a9",
-      "updatedAt": "2026-12-02T22:38:10-08:00",
-      "latestRuling": "2026-12-02",
+      "ref": "8500cc6a7b6716311d4fc4ea90fff7df70c08695",
+      "updatedAt": "2026-12-14T21:51:15Z",
+      "latestRuling": "2026-12-15",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
-        "tentativeRulings": 387238,
+        "tentativeRulings": 387852,
         "cases": 1458022,
-        "documents": 6534033,
-        "documentsArchived": 94046,
-        "docketEntries": 28265230,
-        "documentBytes": 85544927232,
+        "documents": 6534045,
+        "documentsArchived": 6126494,
+        "docketEntries": 28265243,
+        "documentBytes": 6073195931136,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
       },
       "charts": {
-        "rulingsByDepartment": [
-          {
-            "label": "Dept. 204 - Probate",
-            "value": 197856
-          },
-          {
-            "label": "Dept. 301 - Discovery",
-            "value": 4218
-          },
-          {
-            "label": "Dept. 302 - Civil Law and Motion",
-            "value": 121424
-          },
-          {
-            "label": "Dept. 304 - Asbestos Law and Motion",
-            "value": 6324
-          },
-          {
-            "label": "Dept. 304 - Asbestos Discovery",
-            "value": 1375
-          },
-          {
-            "label": "Dept. 501 - Real Property Court",
-            "value": 34904
-          }
-        ],
+        "rulingsByDepartment": [],
         "casesByPrefix": [
           {
             "label": "CGC",
@@ -158,605 +133,632 @@
       },
       "feed": {
         "source": "aimesy/sfsc-data raw tentative captures",
-        "latestScrapedAt": "2026-12-01T12:06:56.410Z",
+        "latestScrapedAt": "2026-12-14T14:24:40.189Z",
         "days": [
           {
-            "date": "2026-12-02",
-            "total": 53,
+            "date": "2026-12-15",
+            "total": 45,
             "departments": [
               {
                 "department": "204",
-                "count": 53
-              }
-            ]
-          },
-          {
-            "date": "2026-12-01",
-            "total": 89,
-            "departments": [
-              {
-                "department": "204",
-                "count": 47
-              },
-              {
-                "department": "302",
-                "count": 19
-              },
-              {
-                "department": "301",
-                "count": 12
-              },
-              {
-                "department": "501",
-                "count": 11
-              }
-            ]
-          },
-          {
-            "date": "2026-11-30",
-            "total": 47,
-            "departments": [
-              {
-                "department": "204",
-                "count": 14
-              },
-              {
-                "department": "302",
-                "count": 14
-              },
-              {
-                "department": "501",
-                "count": 12
-              },
-              {
-                "department": "301",
-                "count": 7
-              }
-            ]
-          },
-          {
-            "date": "2026-11-25",
-            "total": 57,
-            "departments": [
-              {
-                "department": "204",
-                "count": 24
-              },
-              {
-                "department": "501",
-                "count": 21
-              },
-              {
-                "department": "302",
-                "count": 8
-              },
-              {
-                "department": "301",
-                "count": 4
-              }
-            ]
-          },
-          {
-            "date": "2026-11-24",
-            "total": 80,
-            "departments": [
-              {
-                "department": "204",
-                "count": 31
-              },
-              {
-                "department": "302",
-                "count": 21
-              },
-              {
-                "department": "501",
-                "count": 18
+                "count": 43
               },
               {
                 "department": "304",
-                "count": 7
+                "count": 2
+              }
+            ]
+          },
+          {
+            "date": "2026-12-14",
+            "total": 132,
+            "departments": [
+              {
+                "department": "204",
+                "count": 71
+              },
+              {
+                "department": "501",
+                "count": 24
+              },
+              {
+                "department": "302",
+                "count": 21
               },
               {
                 "department": "301",
-                "count": 3
+                "count": 16
+              }
+            ]
+          },
+          {
+            "date": "2026-12-11",
+            "total": 43,
+            "departments": [
+              {
+                "department": "301",
+                "count": 15
+              },
+              {
+                "department": "501",
+                "count": 15
+              },
+              {
+                "department": "302",
+                "count": 12
+              },
+              {
+                "department": "204",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "date": "2026-12-10",
+            "total": 43,
+            "departments": [
+              {
+                "department": "302",
+                "count": 18
+              },
+              {
+                "department": "301",
+                "count": 12
+              },
+              {
+                "department": "501",
+                "count": 12
+              },
+              {
+                "department": "204",
+                "count": 1
+              }
+            ]
+          },
+          {
+            "date": "2026-12-09",
+            "total": 105,
+            "departments": [
+              {
+                "department": "204",
+                "count": 45
+              },
+              {
+                "department": "301",
+                "count": 23
+              },
+              {
+                "department": "501",
+                "count": 19
+              },
+              {
+                "department": "302",
+                "count": 18
               }
             ]
           }
         ],
         "rulings": [
           {
-            "date": "2026-12-01",
+            "date": "2026-12-15",
+            "time": "09:00 AM",
+            "department": "304",
+            "calendar": "Asbestos Law and Motion",
+            "caseNumber": "CGC24277240",
+            "caseTitle": "KIRK HAYS ET AL VS. AIR AND LIQUID SYSTEMS CORPORATION, SUCCESSOR BY ET AL",
+            "matter": "Notice Of Joint Motion To Seal",
+            "judge": "Victor M. Hwang",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "Defendant J-M Manufacturing Company, Inc. (\"J-MM\") and Plaintiffs Kirk Hays and Irina Hays (\"Plaintiffs\") Joint Motion to Seal Documents Filed in Support of Plaintiffs' Opposition to J- MM's Motion for Summary Adjudication is GRANTED pursuant to California…"
+          },
+          {
+            "date": "2026-12-15",
+            "time": "09:00 AM",
+            "department": "304",
+            "calendar": "Asbestos Law and Motion",
+            "caseNumber": "CGC24277220",
+            "caseTitle": "MELODY CHRISTENSEN ET AL VS. GENUINE PARTS COMPANY ET AL",
+            "matter": "MEMORANDUM OF POINTS AND AUTHORITIES IN SUPPORT OF APPLICATION FOR ENTRY OF DEFAULT JUDGMENT AGAINST DEFENDANTS KELLY-MOORE PAINT COMPANY, INC., AND K-M INDUSTRIES HOLDING CO., INC.",
+            "judge": "Victor M. Hwang",
+            "outcome": null,
+            "text": "The Application of Plaintiffs Melody Christensen, as Successor-in-Interest to and as Wrongful Death Heir of George Rodrigues, Jr., Deceased; and Charlena Bella, Anthony Rodrigues, Rock Rodrigues, Monica Shepard and Travis Rodrigues, as Wrongful Death Heirs of…"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC18571386",
+            "caseTitle": "CHARLES LI VS. MEI LING FANG ET AL",
+            "matter": "Motion To Set Aside Attorney'S Fee Award In Default Judgment Entered On 2026-04-29 (Motions)",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Defendants Mei Ling Fang and Vi Dan Tran's motion to set aside the attorney's fee award in the default judgment entered on April 29, 2026 is denied."
+          },
+          {
+            "date": "2026-12-14",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC25624277",
+            "caseTitle": "CHL MEDICAL PARTNERS III SIDE FUND, L.P., A ET AL VS. LEERINK REVELATION HEALTH CARE FUND I, L.P., A ET AL",
+            "matter": "Notice Of Motion And Motion To Compel Revelation Healthcare Fund I, L.P.S Discovery Responses",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "partial",
+              "label": "Granted in part"
+            },
+            "text": "Plaintiff CHL Medical Partners III (CHL)'s motion to compel further responses to requests for production and for sanctions is granted in part. The court's tentative ruling in its entirety has been sent to counsel via email."
+          },
+          {
+            "date": "2026-12-14",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CGC21590805",
+            "caseTitle": "MILA POPOV VS. BRYAN KELTNER ET AL",
+            "matter": "MOTION OF WITHDRAWL OF ATTORNEY OF RECORD",
+            "judge": "",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "is GRANTED. Counsel to prepare an order listing client's last known address. =(501/CFH) Parties may appear in-person, telephonically or via Zoom (Video - Webinar ID: 160 560 5023; Password: 172849; or Phone Dial in: (669) 254-5252; Webinar ID: 160 560 5023…"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC24617268",
+            "caseTitle": "JPMORGAN CHASE BANK, N.A. VS. YUYAO ZHU",
+            "matter": "Motion To Vacate Dismissal And Enter Judgment Under Terms Of Stipulated Settlement",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Plaintiff JPMorgan Chase Bank, N.A.'s motion to enter judgment under terms of stipulated settlement against defendant Yuyao Zhu is denied without prejudice. The notice of motion states that the parties have entered a stipulated settlement under CCP sec. 664.6…"
+          },
+          {
+            "date": "2026-12-14",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC25628865",
+            "caseTitle": "TSE KWAN VS. CITY AND COUNTY OF SAN FRANCISCO ET AL",
+            "matter": "MOTION FOR WITHDRAWAL OF ATTORNEY OF RECORD",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "The unopposed motion for withdrawal of attorney of record is granted. The court will sign the order on the Judicial Council form."
+          },
+          {
+            "date": "2026-12-14",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CGC26633583",
+            "caseTitle": "MICHELLE WHITE VS. LE PIK FILLMORE, LLC ET AL",
+            "matter": "Notice Of Motion And Motion For Preliminary Injunction",
+            "judge": "",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "PLAINTIFF MICHELLE WHITE Notice Of Motion And Motion For Preliminary Injunction is DENIED. Plaintiff has not shown that it will suffer irreparable harm in the absence of a preliminary injunction, or that is likely to prevail on the merits.=(501/CFH) Parties…"
+          },
+          {
+            "date": "2026-12-14",
             "time": "09:00 AM",
             "department": "302",
             "calendar": "Civil Law and Motion",
             "caseNumber": "CGC25622880",
             "caseTitle": "CHARLES OWEN VS. WALGREEN CO. ET AL",
-            "matter": "Notice Of Motion And Motion For Terminating Sanctions; Issue/Evidence Sanctions Against Plaintiff; Memorandum Of Points And Authorities; Request For Monetary Sanctions Against Plaintiff And/Or Plaintiff'S Counsel; Declaration Of Michael Kruppe, Esq.; Request For Monetary Sanctions Of $3,234.50; [Proposed] Order",
+            "matter": "MOTION FOR WITHDRAWAL OF ATTORNEY OF RECORD",
             "judge": "A. Marisa Chun",
             "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "Defendant Walgreen Co.'s unopposed motion for terminating sanctions against Plaintiff Charles Owen is DENIED as moot. Walgreen's unopposed alternative motion for issue/evidence sanctions against Owen is also DENIED as moot. Walgreen's unopposed motion for…"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC21589701",
-            "caseTitle": "PATRICK QUINLAN VS. TYLER QUINLAN",
-            "matter": "Motion To Vacate Dismissal",
-            "judge": "Christine Van Aken",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "Matter on calendar for Tuesday, December 1, 2026, Line 2 PLAINTIFF PATRICK QUINLAN'S Motion To Vacate Dismissal (TENTATIVE RULING PART 1 OF 2) The unopposed motion to vacate dismissal is denied This action was dismissed pursuant to Code of Civil Procedure…"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CPF24518500",
-            "caseTitle": "MARTHA ALVAREZ VS. CITY AND COUNTY OF SAN FRANCISCO ET AL",
-            "matter": "Notice Of Motion And Motion To Dismiss Petition For Writ Of Mandate For Failure To Prosecute",
-            "judge": "",
-            "outcome": {
               "key": "granted",
               "label": "Granted"
             },
-            "text": "REAL PARTY IN INTEREST TROY REESE , AS TRUSTEE OF THE REESE FAMILY TRUST, ALEXANDER REESE Notice Of Motion And Motion To Dismiss Petition For Writ Of Mandate For Failure To Prosecute is GRANTED. Petitioner fails to offer an excuse which, under the factual and…"
+            "text": "Good cause appearing, plaintiff's counsel Sharona Eslamboly Hakim's unopposed motion to withdraw as counsel for plaintiff Charles Owen is GRANTED. Counsel shall submit a proposed order for the Court's signature."
           },
           {
-            "date": "2026-12-01",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC25626416",
-            "caseTitle": "JPMORGAN CHASE BANK, N.A. VS. RENEE C SAMSON",
-            "matter": "Motion To Enter Judgment Under Terms Of Stipulated Settlement",
-            "judge": "A. Marisa Chun",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "Plaintiff JPMorgan Chase Bank, N.A.'s unopposed motion to enter judgment under terms of stipulated settlement is DENIED without prejudice. A notice of motion, other than for a new trial, must state when and on what grounds it will be made, among other things…"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC22602251",
-            "caseTitle": "CHRISTOPHER BRITT ET AL VS. ASHBURY GENERAL CONTRACTING AND ENGINEERING, A ET AL",
-            "matter": "Notice Of Motion And Motion For Determination Of Good Faith Settlement",
-            "judge": "Christine Van Aken",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "DBA DAN FIX LANDSCAPE CONSTRUCTION'S Motion For Determination Of Good Faith Settlement The unopposed motion for determination of good faith settlement is granted for good cause shown. The court finds the settlement between Dan Fix Landscape Construction and…"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CUD26683220",
-            "caseTitle": "TENDERLOIN HOUSING CLINIC VS. LEODEMORE GARCIA ET AL",
-            "matter": "Defendant'S Notice Of Motion And Motion For Judgment On The Pleadings; Memorandum Of Points And Authorities",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "DEFENDANT LEODEMERO GARCIA Defendant'S Notice Of Motion And Motion For Judgment On The Pleadings is GRANTED, with leave to amend the Complaint within 5 days of notice of entry of order to address in good faith the issues raised in the motion. The current…"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC26633216",
-            "caseTitle": "BRIAN YAN ET AL VS. BASIR ATTAHEE ET AL",
-            "matter": "Notice Of Motion And Motion To Compel Nonparty Uber Technologies, Inc.'S Compliance With Deposition Subpoena For Production Of Business Records; Memorandum Of Points And Authorities; Declaration Of Bryan S. Vix In Support Thereof; And Request For Monetary Sanctions",
-            "judge": "A. Marisa Chun",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "Plaintiffs Brian Yan and Felisia Mardani's motion to compel non-party Uber Technologies, Inc.'s (\"Uber\") compliance with deposition subpoena for production of business records is denied. Their request for monetary sanctions is also denied. The Discovery Act…"
-          },
-          {
-            "date": "2026-12-01",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC26632539",
-            "caseTitle": "CAVALRY SPV I, LLC AS ASSIGNEE OF WILSHIRE VS. LENESHA A JEFFERSON ET AL",
-            "matter": "MOTION FOR SUMMARY JUDGMENT , Or In The Alternative, Summary Adjudication",
-            "judge": "Christine Van Aken",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Matter on calendar for Tuesday, December 1, 2026, Line 9 DEFENDANT LENESHA JEFFERSON , AN INDIVIDUAL MOTION FOR SUMMARY JUDGMENT , Or In The Alternative, Summary Adjudication The unopposed motion for summary judgment is granted for good cause shown in the…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC24618998",
-            "caseTitle": "MOR FLEISHER LEACH VS. DEEL US LLC, ALSO REFERRED TO AS DEEL, AND LETS ET AL",
-            "matter": "Notice Of Motion To Compel Further Responses To Form Interrogatories - Employment",
-            "judge": "",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "PLAINTIFF MOR LEACH'S Motion to Compel Further Responses to Form Interrogatories - Employment. Plaintiff's motion to compel further responses to the form interrogatories is denied as moot. On November 9, 2026, defendant served supplemental responses, which…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC25624931",
-            "caseTitle": "TBJ INVESTMENTS, LLC VS. MUHAMMED A. ZUGHAIYIR ET AL",
-            "matter": "Motion To Deem Admitted Plaintiffs Requests For Admission, Set One Served On Defendant Oasis Grill, Llc And For Monetary Sanctions",
-            "judge": "Harold E. Kahn",
-            "outcome": {
-              "key": "partial",
-              "label": "Granted in part"
-            },
-            "text": "4 - Plaintiff TBJ Investments, LLC's motion to deem that defendant Oasis Grill, LLC admitted all of TBJ's first set of requests for admission and for monetary sanctions is granted in part. Oasis is deemed to admit all of TBJ's first set of requests for…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC24620511",
-            "caseTitle": "RASMI NASER ZEIDAN ET AL VS. METROPOLITAN BANK ET AL",
-            "matter": "MOTION FOR SUMMARY JUDGMENT OR IN THE ALTERNATIVE, SUMMARY ADJUDICATION",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "is GRANTED. Moving party shifted their burden. Opposing party failed to create a triable issue of fact with competent admissible evidence. =(501/REQ) Parties may appear in-person, telephonically or via Zoom (Video - Webinar ID: 160 560 5023; Password: 172849…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC24618998",
-            "caseTitle": "MOR FLEISHER LEACH VS. DEEL US LLC, ALSO REFERRED TO AS DEEL, AND LETS ET AL",
-            "matter": "Notice Of Motion And Motion To Compel Further Responses To Requests For Admission",
-            "judge": "",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "Plaintiff's motion to compel further responses to the requests for admission is denied as moot. On November 9, 2026, defendant served supplemental responses, which comported with the parties' stipulation. (Riley Decl., Exs. K, L.) Per CRC 3.1348(a), the court…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC25624931",
-            "caseTitle": "TBJ INVESTMENTS, LLC VS. MUHAMMED A. ZUGHAIYIR ET AL",
-            "matter": "Motion To Compel: Defendant Responses To Plaintiffs Requests For Production Of Documents, Set One",
-            "judge": "Harold E. Kahn",
-            "outcome": {
-              "key": "partial",
-              "label": "Granted in part"
-            },
-            "text": "Plaintiff TBJ Investments, LLC's motion to compel defendants Oasis Grill, LLC, Muhammed Zughaiyir and Muna Azzghayer to serve responses to TBJ's first set of document requests and for monetary sanctions is granted in part. No later than December 10, 2026 all…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC25630772",
-            "caseTitle": "PHYSICAL CULTURE ATHLETIC CLUB LLC VS. 1000 VAN NESS LP ET AL",
-            "matter": "Notice Of Motion And Motion To Enforce Agreement Of Counsel And For Order Dismissing Action Without Prejudice; Memorandum Of Points And Authorities",
-            "judge": "",
-            "outcome": {
-              "key": "denied",
-              "label": "Denied"
-            },
-            "text": "DEFENDANT 1000 VAN NESS LP, JAMES KILPATRICK Notice Of Motion And Motion To Enforce Agreement Of Counsel And For Order Dismissing Action Without Prejudice is DENIED. The parties did not agree to dismiss the 772 case. =(501/REQ) Parties may appear in-person…"
-          },
-          {
-            "date": "2026-11-30",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC24619120",
-            "caseTitle": "JOSUE CEBALLES VS. UNITED SECURITY SPECIALISTS, INC. ET AL",
-            "matter": "MOTION TO DISMISS",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Plaintiff's unopposed motion to dismiss action without prejudice is granted. The court will sign the proposed order in the form presented."
-          },
-          {
-            "date": "2026-11-30",
+            "date": "2026-12-14",
             "time": "09:00 AM",
             "department": "301",
             "calendar": "Discovery",
             "caseNumber": "CGC25628885",
             "caseTitle": "JANE DOE VS. UBER TECHNOLOGIES, INC. ET AL",
-            "matter": "Notice Of Motion And Motion To Compel Defendant Uber Technologies, Inc.'S Further Responses To Plaintiff'S Special Interrogatories, Set Two",
-            "judge": "Harold E. Kahn",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "(Updated) Plaintiff Jane Doe's motion to compel further responses to her set two special interrogatories is granted as to special interrogatories 29-34. No later than December 3, 2026 defendant Uber Technologies, Inc. must serve verified code-compliant…"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC24620108",
-            "caseTitle": "LAMONTE JOHNSON VS. CITY AND COUNTY OF SAN FRANCISCO ET AL",
-            "matter": "Notice Of Motion And Motion To Compel Production Of Documents And For Monetary Sanctions",
-            "judge": "Cindee Mayfield",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Defendant City and County of San Francisco's motion to compel production of documents and for monetary sanctions is granted. Plaintiff Lamonte Johnson shall provide all documents responsive documents to the City's Requests for Production, Set One, within 14…"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC24620199",
-            "caseTitle": "ARDEN WHIPS VS. IME RESOURCES, LLC ET AL",
-            "matter": "Notice Of Motion And Motion To Approve Paga Settlement; Memorandum Of Points And Authorities In Suppor Tof Motion To Approve Paga Settlement",
-            "judge": "Harold E. Kahn",
+            "matter": "MOTION FOR LEAVE TO File Second Motion For Summary Judgment",
+            "judge": "Christine Van Aken",
             "outcome": {
               "key": "denied",
               "label": "Denied"
             },
-            "text": "Plaintiff Arden Whips' motion to approve PAGA settlement is denied without prejudice to being refiled with sufficient information about the settlement of Whips' individual claims for the court to exercise its role to determine if the PAGA settlement is fair…"
+            "text": "Defendant Uber Technologies, Inc.'s motion for leave to file a second motion for summary judgment is denied. Defendant fails to demonstrate \"good cause\" for a second motion. (Code Civ. Proc., sec. 437c, subd. (a)(5).) First, the cited evidence and new issues…"
           },
           {
-            "date": "2026-11-25",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC25625748",
-            "caseTitle": "KEVIN DEDE VS. JUDITH K. GROVES ET AL",
-            "matter": "DEMURRER to Amended COMPLAINT",
-            "judge": "",
-            "outcome": {
-              "key": "sustained",
-              "label": "Sustained"
-            },
-            "text": "DEFENDANT JUDITH GROVES , TRUSTEE OF THE JUDITH GROVES LIVING TRUST, DATED DECEMBER 14, 2020, 290 FREDERICK STREET, LLC, A CALIFORNIA LIMITED DEMURRER to 2ND Amended COMPLAINT is SUSTAINED. Demurrer to the cause of action for partition is sustained with leave…"
-          },
-          {
-            "date": "2026-11-25",
+            "date": "2026-12-11",
             "time": "09:00 AM",
             "department": "302",
             "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC25625950",
-            "caseTitle": "YI-CHEN, CHIEN VS. YUEZI, XU",
-            "matter": "MOTION TO QUASH SERVICE OF SUMMONS OR STAY OR DISMISS",
-            "judge": "Cindee Mayfield",
+            "caseNumber": "CGC24612582",
+            "caseTitle": "FELICIANO RUIZ VS. SATURN CONSTRUCTION CO. ET AL",
+            "matter": "MOTION FOR SUMMARY JUDGMENT / Amended Notice Of Motion Fo Summary Judgment",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Defendant King scaffolding, Inc.'s (\"King\") motion for summary judgment or alternatively, summary adjudication against plaintiff Feliciano Ruiz is denied. King failed to maintain its burden of production. (Code Civ. Proc., 437c, subd. (p)(2).)"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC25625409",
+            "caseTitle": "MICHAEL VIGIL VS. CLOUDFLARE, INC. ET AL",
+            "matter": "Notice Of Motion And Motion To Compel Appointment Of A Discovery Referee; Memorandum Of Points And Authorities In Support",
+            "judge": "Christine Van Aken",
             "outcome": {
               "key": "granted",
               "label": "Granted"
             },
-            "text": "Defendant's unopposed motion to quash service of process is granted. The court takes no action on Defendant's request to stay or dismiss the action."
+            "text": "DEFENDANT CLOUDFLARE, INC.'S Motion to Compel Appointment of a Discovery Referee. Defendant Cloudflare, Inc.'s motion to compel appointment of a discovery referee is granted. The court incorporates by reference its order dated November 2, 2026 and the…"
           },
           {
-            "date": "2026-11-25",
+            "date": "2026-12-11",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CGC25623983",
+            "caseTitle": "KURT GRIMES VS. RUSHMORE LOAN MANAGEMENT SERVICES, LLC ET AL",
+            "matter": "MOTION TO CONSOLIDATE ACTIONS , CUD-26-681992 WITH CASE CGC-25-623983",
+            "judge": "",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "PLAINTIFF KURT GRIMES MOTION TO CONSOLIDATE ACTIONS , CUD-26-681992 WITH CASE CGC-25-623983 is DENIED. No operative pleading on file in case CGC-25-623983. =(501/CFH) Parties may appear in-person, telephonically or via Zoom (Video - Webinar ID: 160 560 5023…"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC25625314",
+            "caseTitle": "AMANDA RAISCH VS. DONS LESSEE LLC D/B/A HOTEL ZEPHYR FISHERMAN'S ET AL",
+            "matter": "MOTION FOR WITHDRAWAL OF ATTORNEY OF RECORD",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "Good cause appearing, plaintiff's counsel The Injury Firm, APC's (Hiva Bana, Esq., Amir Nevis, Esq. and Amir Kordab., Esq.) unopposed motion to withdraw as counsel is granted. Plaintiff's counsel is ordered to transmit the client file to client within ten…"
+          },
+          {
+            "date": "2026-12-11",
             "time": "09:00 AM",
             "department": "301",
             "calendar": "Discovery",
-            "caseNumber": "CGC25623107",
-            "caseTitle": "JESSICA BLACK VS. GOLDEN GATE BRIDGE HIGHWAY TRANSPORTATION DISTRICT ET AL",
-            "matter": "Notice Of Motion And Motion To Compel Further Deposition Of Plaintiff Jessica Black; Request For Order Awarding Monetary Sanctions",
-            "judge": "Harold E. Kahn",
+            "caseNumber": "CGC25630055",
+            "caseTitle": "JACOBY MORALES VS. FIVE KEYS SCHOOLS AND PROGRAMS, A CALIFORNIA ET AL",
+            "matter": "MOTION FOR SUMMARY JUDGMENT Or In The Alternative, Motion For Summary Adjudication",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Defendant Five Keys Schools and Programs' motion for summary judgment is denied. Its motion for summary adjudication is denied as to causes of action one (gender discrimination), two (sexual harassment), five (failure to prevent), six (FEHA retaliation)…"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CGC26632351",
+            "caseTitle": "JAMES PERKINS ET AL VS. FUZHOU WU ET AL",
+            "matter": "Notice Of Motion And Motion Objecting To Undertaking Related To Preliminary Injunction; Declaration Of Brian Center And Quan Zeng",
+            "judge": "",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "DEFENDANT AGENTS REALTY AND FINANCE, INC., SERGIO PEREZ, QUAN ZENG, FUZHOU WU Notice Of Motion And Motion Objecting To Undertaking Related To Preliminary Injunction is DENIED without prejudice to be made if and when the equity coupled with the existing bond…"
+          },
+          {
+            "date": "2026-12-11",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC25628826",
+            "caseTitle": "SHIMAKO NEZU SCHMIDT ET AL VS. FCA US LLC ET AL",
+            "matter": "Notice Of Motion And Motion For Payment Of Attorneys Fees And Reimbursement Of Costs And Expenses",
+            "judge": "A. Marisa Chun",
             "outcome": {
               "key": "partial",
               "label": "Granted in part"
             },
-            "text": "Defendant Golden Gate Bridge, Highway and Transportation District's motion to compel further deposition and request for monetary sanctions is granted in part. If she still intends to file an amended complaint, Black must do so by December 11, 2026 or is…"
+            "text": "Plaintiffs Shimako Schmidt and Claude Schmidt's motion for attorney's fees and reimbursement of costs is granted in part and denied in part."
           },
           {
-            "date": "2026-11-25",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC26633036",
-            "caseTitle": "SHELLEY WIENKE VS. MAGDALENA ESPERANZATE ET AL",
-            "matter": "MOTION TO SET ASIDE DEFAULT/DEFAULT JUDGMENT/LEAVE TO DEFEND",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "DEFENDANT MAGDALENA ESPERANZATE MOTION TO SET ASIDE DEFAULT/DEFAULT JUDGMENT/LEAVE TO DEFEND is GRANTED based on mandatory relief. Defendant to file and serve an answer by 5:00 p.m. on November 25, 2026. No later than December 11, 2026 Mr. Kelly to remit…"
-          },
-          {
-            "date": "2026-11-25",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC25627042",
-            "caseTitle": "LAURO ARIAS GONZALEZ VS. FILLMORE MERCHANTS ANDIMPROVEMENT ASSOCIATION,INC. ET AL",
-            "matter": "DEMURRER to Amended CROSS COMPLAINT",
-            "judge": "Cindee Mayfield",
-            "outcome": {
-              "key": "overruled",
-              "label": "Overruled"
-            },
-            "text": "Cross-defendant Gonzalez's (\"Gonzalez\") demurrer to cross-complainant Fillmore Merchants and Improvement Association, Inc.'s (\"Fillmore\") first amended cross-complaint (\"FACC\") is overruled."
-          },
-          {
-            "date": "2026-11-25",
+            "date": "2026-12-11",
             "time": "09:00 AM",
             "department": "301",
             "calendar": "Discovery",
-            "caseNumber": "CGC26638151",
-            "caseTitle": "ALEXANDER RICHARDS VS. ANASTASIA BRONSKI ET AL",
-            "matter": "DEFENDANT ANASTASIA BRONSKI AN INDIVIDUAL, BRONSKI PC NOTICE OF MOTION AND MOTION TO STAY ACTION PENDING RESOLUTION OF EARLIER- FILED FLORIDA PROCEEDINGS",
-            "judge": "Harold E. Kahn",
+            "caseNumber": "CGC25621291",
+            "caseTitle": "MATTHEW HUTCHINSON ET AL VS. KIPP BAY AREA SCHOOLS ET AL",
+            "matter": "Notice Of Motion And Motion Of Defendants For An Order Requiring Plaintiff Christopher Riley To Post Bond Pursuant To Code Of Civil Procedure Section 1030",
+            "judge": "Christine Van Aken",
             "outcome": {
-              "key": "continued",
-              "label": "Continued"
+              "key": "hearing",
+              "label": "Hearing"
             },
-            "text": "Continued to December 2, 2026, to be heard by Judge Van Aken."
+            "text": "Hearing required. For the 9:00 a.m. calendar, all attorneys and parties may appear in Department 301 remotely or in person. Remote hearings will be conducted by videoconference using Zoom. (Dept. 301 Zoom ID 161 502 4290; Passcode 700956.) To appear remotely…"
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-12-10",
             "time": "09:00 AM",
             "department": "302",
             "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC24612476",
-            "caseTitle": "GLENDA VALEGA VS. TEFERI TECLE ET AL",
-            "matter": "Notice Of Motion To Set Aside Court'S April 14, 2026 Orders Deeming Certain Requests For Admissions Admitted And Granting Motions To Compel Responses To Requests For Production Of Documents, Special Interrogatories, And Form Interrogatories Pursuant To Ccp Section 473(B) And (D)",
+            "caseNumber": "CGC23609040",
+            "caseTitle": "ANDREW ELLENBURG-WILEY VS. SAN FRANCISCO AIDS FOUNDATION, A CALIFORNIA ET AL",
+            "matter": "Motion For Preliminary Approval Of Class Action And Paga Settlement",
             "judge": "A. Marisa Chun",
             "outcome": {
               "key": "granted",
               "label": "Granted"
             },
-            "text": "Plaintiff Glenda Valega's motion to set aside the court's April 14, 2026 orders is granted. Sanctions ordered against Valega in connection with the orders issued on the prior motions are vacated."
+            "text": "Plaintiff Andrew Ellenburg-Wiley's unopposed motion for preliminary approval of class action settlement is granted. The Court will adopt the proposed order granting preliminary approval of class action settlement. Plaintiff's counsel is requested to respond…"
           },
           {
-            "date": "2026-11-24",
-            "time": "09:00 AM",
-            "department": "304",
-            "calendar": "Asbestos Law and Motion",
-            "caseNumber": "CGC26277411",
-            "caseTitle": "FREEMAN FRANKLIN VS. GENERAL ELECTRIC COMPANY ET AL",
-            "matter": "Notice Of Motion And Motion For Order Granting Preference In Setting Case For Trial, And Extending Discovery Cutoff",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Plaintiff's Motion for Order Granting Preference in Setting Case for Trial and Extending Discovery Cutoff under C.C.P. Section 36(a) is GRANTED. No opposition filed. 1. The trial date is March 15, 2027, at 11:15 a.m. in Department 206. a. Last day pursuant to…"
-          },
-          {
-            "date": "2026-11-24",
+            "date": "2026-12-10",
             "time": "09:00 AM",
             "department": "301",
             "calendar": "Discovery",
-            "caseNumber": "CGC25628921",
-            "caseTitle": "CAPITAL ONE, N.A. VS. ADRIANA C FERRER",
-            "matter": "Notice Of Motion And Motion To Enter Judgment Under Terms Of Stipulated Settlement; Memorandum Of Points And Authorities; Declaration In Support; Request For Judical Notice",
-            "judge": "Harold E. Kahn",
+            "caseNumber": "CGC25628537",
+            "caseTitle": "J. DOE VS. CITY COLLEGE OF SAN FRANCISCO ET AL",
+            "matter": "MOTION TO STRIKE ANSWER to Amended COMPLAINT",
+            "judge": "Christine Van Aken",
             "outcome": {
-              "key": "granted",
-              "label": "Granted"
+              "key": "denied",
+              "label": "Denied"
             },
-            "text": "Plaintiff Capital One, N.A.'s motion to enter judgment under terms of stipulated settlement is granted. Capital One has shown that it is entitled to judgment in its favor and against defendant Adriana Ferrer in the amount of $6,384, comprised of the principal…"
+            "text": "DOE'S Motion to Strike Answer to 1st Amended Complaint. Plaintiff J. Doe's motion to strike defendant City College of San Francisco's answer to the first amended complaint is denied. Doe contends that the answer was late and was improperly served. With…"
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-12-10",
             "time": "09:30 AM",
             "department": "501",
             "calendar": "Real Property Court",
-            "caseNumber": "CGC20586851",
-            "caseTitle": "MALCOLM DRILLING COMPANY, INC. VS. SWINERTON WEBCOR ET AL",
-            "matter": "MOTION FOR WITHDRAWAL OF ATTORNEY OF RECORD",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "DEFENDANT OCEANWIDE CENTER LLC FKA TOHIGH PROPERTY INVESTMENT, LLC MOTION FOR WITHDRAWAL OF ATTORNEY OF RECORD is GRANTED. No opposition filed. Counsel to prepare an order =(501/REQ) Parties may appear in-person, telephonically or via Zoom (Video - Webinar…"
-          },
-          {
-            "date": "2026-11-24",
-            "time": "09:00 AM",
-            "department": "302",
-            "calendar": "Civil Law and Motion",
-            "caseNumber": "CGC25622978",
-            "caseTitle": "GEORGE TIU ET AL VS. DAIRYLAND PRODUCE, LLC ET AL",
-            "matter": "MOTION TO CONSOLIDATE ACTIONS OF CASE(S) CGC-25-625738 WITH CASE CGC-25-622978",
-            "judge": "A. Marisa Chun",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Plaintiffs George Tiu and Judy Tiu's motion to consolidate related actions for trial is GRANTED."
-          },
-          {
-            "date": "2026-11-24",
-            "time": "09:00 AM",
-            "department": "304",
-            "calendar": "Asbestos Law and Motion",
-            "caseNumber": "CGC26277433",
-            "caseTitle": "DAVID BERNDT VS. GENERAL ELECTRIC COMPANY ET AL",
-            "matter": "Notice Of Motion And Motion For Order Granting Preference In Setting Case For Trial, And Extending Discovery Cutoff",
-            "judge": "",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Plaintiff's Motion for Order Granting Preference in Setting Case for Trial and Extending Discovery Cutoff under C.C.P. Sectuib 36(a) is GRANTED. No opposition filed. 1. The trial date is March 15, 2027, at 11:15 a.m. in Department 206. a. Last day pursuant to…"
-          },
-          {
-            "date": "2026-11-24",
-            "time": "09:00 AM",
-            "department": "301",
-            "calendar": "Discovery",
-            "caseNumber": "CGC26635905",
-            "caseTitle": "VISTACORE PARTNERS, LLC, A DELAWARE LIMITED VS. TERNWHEEL, INC., A DELAWARE CORPORATION",
-            "matter": "MOTION TO STRIKE ANSWER to COMPLAINT",
-            "judge": "Harold E. Kahn",
-            "outcome": {
-              "key": "granted",
-              "label": "Granted"
-            },
-            "text": "Plaintiff Vistacore Partners, LLC's motion for defendant Ternwheel, Inc. to show cause why its answer should not be stricken is granted. This motion is continued to January 6, 2007 for Ternwheel to show cause, if it is able to do so, why its answer should not…"
-          },
-          {
-            "date": "2026-11-24",
-            "time": "09:30 AM",
-            "department": "501",
-            "calendar": "Real Property Court",
-            "caseNumber": "CGC25626859",
-            "caseTitle": "GARY ERWIN VS. BRIDGE HOUSING CORPORATION ET AL",
-            "matter": "Motion To Waive Undertaking And Stay Enforcement Pending Appeal",
+            "caseNumber": "CGC23608726",
+            "caseTitle": "AVI EDRI VS. TAMAR RACHEL KASSOFF-SOFIOV ET AL",
+            "matter": "Notice Of Intention To Move To Vacate Judgment And Enter A Different Judgment",
             "judge": "",
             "outcome": {
               "key": "denied",
               "label": "Denied"
             },
-            "text": "PLAINTIFF GARY ERWIN Motion To Waive Undertaking And Stay Enforcement Pending Appeal is DENIED. Plaintiff has not shown that he is unable to obtain a surety, which is required for an undertaking, which is required to stay a money judgment pending appeal…"
+            "text": "PLAINTIFF AVI EDRI , AN INDIVIDUAL Notice Of Intention To Move To Vacate Judgment And Enter A Different Judgment is DENIED. No request for entry of judgment inclusive of interest that accrued after January 1, 2026 through entry of judgment was made to the…"
+          },
+          {
+            "date": "2026-12-10",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC24612098",
+            "caseTitle": "JEANNE BOUDREAU VS. ADOBE INC. ET AL",
+            "matter": "Notice Of Motion And Motion To Dismiss Entire Action Without Prejudice",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "Plaintiff Jeanne Boudreau's unopposed motion to dismiss this action without prejudice is granted. Labor Code 2699, subdivision (s)(2), provides that \"The superior court shall review and approve any settlement of any civil action filed pursuant to this part…"
+          },
+          {
+            "date": "2026-12-10",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC25628537",
+            "caseTitle": "J. DOE VS. CITY COLLEGE OF SAN FRANCISCO ET AL",
+            "matter": "Notice Of Motion And Motion For Sanctions; Memorandum Of Points And Authorities; Declaration Of J. Doe",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "DOE'S Motion for Sanctions. Plaintiff J. Doe's motion for discovery sanctions against City College of San Francisco pursuant to Code of Civil Procedure, section 2023.050, is denied. The court has reviewed the requests for production at issue, City College's…"
+          },
+          {
+            "date": "2026-12-10",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CGC23608726",
+            "caseTitle": "AVI EDRI VS. TAMAR RACHEL KASSOFF-SOFIOV ET AL",
+            "matter": "MOTION / Notice Of Motion & Motion Regarding Form And Scope Of Judgment To Be Entered Pursuant To Code Of Civil Procedure Section 664.6; Supporting Memorandum Of Points & Authorities; And Declaration Of William P. Klein",
+            "judge": "",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "DEFENDANT TAMAR KASSOFF-SOFIOV , AN INDIVIDUAL, IDAN SOFIOV MOTION / Notice Of Motion & Motion Regarding Form And Scope Of Judgment To Be Entered Pursuant To Code Of Civil Procedure Section 664.6 is DENIED. None of the issues raised in this motion were before…"
+          },
+          {
+            "date": "2026-12-10",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC24618718",
+            "caseTitle": "MARGO BROCKMAN VS. SOMATICA LLC ET AL",
+            "matter": "MOTION FOR SUMMARY JUDGMENT Or, In The Alternative, For Summary Adjudication",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Defendants Somatica LLC; Purrple, Inc; Celestial Pleasures, Inc.; Celeste Hirschman; and Danielle Harel (collectively, \"Somatica\")'s motion for summary judgment is DENIED. Somatica's alternative motion for summary adjudication is also DENIED."
+          },
+          {
+            "date": "2026-12-10",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC25628537",
+            "caseTitle": "J. DOE VS. CITY COLLEGE OF SAN FRANCISCO ET AL",
+            "matter": "Notice Of Motion And Motion For Order That Matters Be Deemed Admitted; Memorandum Of Points And Authorities; Declaration Of J. Doe",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "DOE'S Motion for Order that Matters be Deemed Admitted. Plaintiff J. Doe's request for a deemed-admitted order is denied. A party is entitled to a deemed-admitted order where the responding party fails to serve a timely response to requests for admission…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC25625746",
+            "caseTitle": "JULIAN LAGOS VS. MARGARET GARRISON ET AL",
+            "matter": "Motion For Terminating Sanctions, Memorandum Of Points & Authorities In Support Thereof; And Declaration Of Yaelle E. Gurel",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Defendants Margaret Garrison and Candace Archuleta, erroneously sued as Candace Garrison, move for terminating sanctions against plaintiff Julian Lagos. The motion is denied as to terminating sanctions but the court orders evidentiary sanctions and compliance…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC24620457",
+            "caseTitle": "COOKIES RETAIL, LLC, VS. COOKIES CREATIVE CONSULTING & PROMOTIONS, LLC, ET AL",
+            "matter": "Notice Of Joinder In Motion To Amend Judgment To Add Trp Entities As Additional Judgment Debtors",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "ASSIGNEE BAKER & MCKENZIE LLP'S Joinder in Motion to Amend Judgment to Add TRP Entities as Additional Judgment Debtors. The joinder is granted. By separate order, the court has granted the motion in part, adding TRP Partners, LLC, and TRP Holdco, LLC, to the…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CGC25632119",
+            "caseTitle": "JACKIE FORGE VS. DON JOSE BARRELIER ET AL",
+            "matter": "MOTION FOR SUMMARY JUDGMENT Or In The Alternative Summary Adjudication Of Issues",
+            "judge": "",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "DEFENDANT DON BARRELIER MOTION FOR SUMMARY JUDGMENT Or In The Alternative Summary Adjudication Of Issues is DENIED. Motion for Summary Adjudication is DENIED for failure to comply with CRC 3.1350(b). Notice of Motion lists no issues to be adjudicated. Motion…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC25630016",
+            "caseTitle": "GARY SIPOS VS. KARA S HOLTZ ET AL",
+            "matter": "Notice Of Motion And Motion To Vacate Order Striking Entry Of Default And Restore Default",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Plaintiff Gary Sipos's motion to vacate order striking entry of default and restore default is denied without prejudice. Sipos's request for judicial notice as to Exhibits A and B is granted. (Evid. Code, sec. 452, subd. (d).) The Declaration of Josh Davis is…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC25631969",
+            "caseTitle": "SAMANTHA D. RAJAPAKSE VS. FREELANCER.COM ALSO AS FREELANCER, A FOREIGN",
+            "matter": "MOTION FOR SUMMARY JUDGMENT And Summary Adjudication For The Counts Causes Of Action",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "Plaintiff Samantha D. Rajapakse's summary judgment motion, filed on November 18, 2026, is denied as procedurally deficient. A summary judgment motion cannot be filed against a defendant until after the defendant has appeared in the case. (Code Civ. Proc…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:30 AM",
+            "department": "501",
+            "calendar": "Real Property Court",
+            "caseNumber": "CUD26681231",
+            "caseTitle": "936 GEARY LP VS. RUBI J. GAETA CERVANTES ET AL",
+            "matter": "Plaintiff'S Motion For Entry Of Judgment For Monetary Damages Pursuant To The Parties' Stipulation; Declarations In Support; [Proposed] Order; [Proposed] Judgment",
+            "judge": "",
+            "outcome": {
+              "key": "denied",
+              "label": "Denied"
+            },
+            "text": "PLAINTIFF 936 GEARY LP Plaintiff'S Motion For Entry Of Judgment For Monetary Damages Pursuant To The Parties' Stipulation is DENIED. According to Plaintiff, Defendant remains in possession of the premises. No authority for the proposition that the Court may…"
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:00 AM",
+            "department": "302",
+            "calendar": "Civil Law and Motion",
+            "caseNumber": "CGC26633306",
+            "caseTitle": "ANTONIO VAZ VS. JASON BENTLEY ET AL",
+            "matter": "Notice Of Motion And Motion For Leave To File First Amended Complaint; Memroandum Of Points And Authorities; Statement Of Changes Pursuant Of California Rules Of Court, Rule 3.1324(A); Declaration Of Antonio Vaz In Support Thereof",
+            "judge": "A. Marisa Chun",
+            "outcome": {
+              "key": "granted",
+              "label": "Granted"
+            },
+            "text": "Plaintiff Antonio Vaz's motion for leave to a first amended complaint is granted."
+          },
+          {
+            "date": "2026-12-09",
+            "time": "09:00 AM",
+            "department": "301",
+            "calendar": "Discovery",
+            "caseNumber": "CGC26634533",
+            "caseTitle": "ENVIRONMENTAL HEALTH ADVOCATES,INC. VS. THE KROGER CO. ET AL",
+            "matter": "MOTION TO COMPEL FURTHER RESPONSE TO REQUEST, DEMAND INSPECTION, PRODUCTION OF DOCUMENTS",
+            "judge": "Christine Van Aken",
+            "outcome": {
+              "key": "partial",
+              "label": "Granted in part"
+            },
+            "text": "Plaintiff Environmental Health Advocates Inc.'s motion to compel further responses to requests for production is granted in part. RFP 1: Defendant Kroger Co. shall amend its response to RFP No. 1 consistent with its offer of amendment contained in its…"
           }
         ]
       }
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "c9f0e476435d13ded43798c7e5dfa11df16a04fb",
-      "updatedAt": "2026-12-03T01:43:13Z",
+      "ref": "3311386ffe31359d0658538662568ae326fbe994",
+      "updatedAt": "2026-12-14T20:59:55Z",
       "metrics": {
-        "tentativeRulings": 84297,
+        "tentativeRulings": 88171,
         "parsedCounties": 34,
-        "documents": 21465,
-        "archivedFiles": 124692,
-        "documentBytes": 22267559936
+        "documents": 22497,
+        "archivedFiles": 130298,
+        "documentBytes": 23220715520
       },
       "charts": {
         "rulingsByCounty": [
@@ -1012,13 +1014,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "5c353176b13befb81fa7bf85f2f754794a22bee2",
-      "updatedAt": "2026-12-14T05:16:39Z",
+      "ref": "9e6b7cb29b36c0fbf65840eb562b22ab9cd9cc9f",
+      "updatedAt": "2026-12-14T22:50:18Z",
       "metrics": {
-        "jurisdictions": 1080,
-        "reports": 4407,
-        "feePrograms": 9713,
-        "figures": 23055
+        "jurisdictions": 1100,
+        "reports": 4552,
+        "feePrograms": 9950,
+        "figures": 23588
       },
       "charts": {}
     },
