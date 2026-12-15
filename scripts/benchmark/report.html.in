@@ -55,10 +55,27 @@
 <details>
 <summary>Flagged segments by word position</summary>{{table:flagged-spans}}{{download:flagged-spans}}<p>Word positions start at 1 in each submission. ICU 74 counts {{flagged}} words in the flagged segments. Pangram counts {{api_words}}. {{count_difference}}</p>
 </details>
+      <h3>Unflagged controls</h3>
+      {{table:unflagged-retests}}
+      {{download:unflagged-retests}}
+      <p>Image review found corrections in {{control_changes}} of {{control_total}} controls. Pangram classified all {{control_changes}} corrected texts as human. The other {{control_clean}} went unchanged and were not resubmitted. This check cannot estimate how many flags OCR errors may have hidden elsewhere.</p>
+<details>
+<summary>Corrections by book and page</summary>{{table:unflagged-review}}{{download:unflagged-review}}
+</details>
+      <h3>Possible sentence cuts in <i>{{retest_title}}</i></h3>
+      <p>The table filter discarded blocks shorter than 80 characters, including lines of prose. The image review confirmed missing lines in both flagged texts and all {{control_english}} random controls from this book.</p>
+      {{table:sentence-cuts}}
+      {{download:sentence-cuts}}
+<details>
+<summary>How the omissions were counted</summary>
+<p>The filter also rejected blocks of five or more lines averaging fewer than 33 characters per line. A candidate cut occurs when a retained block ends with a letter and the next block, excluded as a table, begins with a lowercase letter and contains at least two whitespace-separated words. The next retained block must be on the same page. The count includes possible cuts that have not been checked against the page.</p>
+{{table:block-exclusions}}{{download:block-exclusions}}
+<p>The broader count includes all blocks omitted between two retained blocks on the same page, including genuine tables and captions. The last column counts omitted words outside the denominator.</p>
+</details>
       <h3>Results by exclusion rule</h3>
       {{table:word-sensitivity}}
       {{download:word-sensitivity}}
-      <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. {{unmatched}} submissions ({{unmatched_words}} words) differed. Each row applies one filter to the full sample.</p>
+      <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. {{unmatched}} submissions ({{unmatched_words}} words) differed. Each exclusion applies separately to the full sample. Exclusions based on the image reviews were chosen after scoring.</p>
       <p>The 95% intervals use 10,000 samples of whole books drawn with replacement. {{interval_note}}</p>
       {{table:book-cluster-intervals}}
       {{download:book-cluster-intervals}}
@@ -254,6 +271,8 @@
 <h3>Retest procedure</h3>
 <p>The retest rule was added after the first flags. Review covered AI-generated or assisted segments and unexpected headlines or short verdicts. Full-page images and independent Tesseract readings were compared with the submitted text. Restoring omitted prose within the original endpoints took both submissions above 1,000 words. Each was retested intact. The main counts retain the original results.</p>
 <p>After the retests, Claude Opus 5.5 transcribed five crops without seeing Pangram’s output. They covered both flagged areas, a line-end hyphen, a Chinese technical line and a crop with unresolved bleed-through. No Claude text entered the submissions.</p>
+<p>Control selection used Human Written results with no generated or assisted segments. Sorting by SHA-256 of <code>negative-controls-3673/</code> followed by the input ID selected the first {{control_english}} remaining texts from <i>{{retest_title}}</i> after the single-character test and the first text per language and period in the seven-language group. The periods were 1970–1994 and 1995–2020.</p>
+<p>Each control was compared with the original pages and a new Tesseract 5.3.4 reading (PSM 6, up to 2,550 px, tessdata_fast for English and tessdata_best otherwise). Corrections retained the original endpoints. The {{control_changes}} retested inputs contained {{control_before}} words before correction and {{control_after}} after.</p>
 <h3>Page checks</h3>
 <p>RapidOCR processed 10,646 of 17,010 pages in 36 books. Validation covered 565 pages in 61 books, split into 281 ordinary and 284 suspect pages. Of those, 336 used RapidOCR, 123 appeared digital and 106 had embedded OCR. Page classification used image coverage. Book classification also used visual inspection. B40 contained only diagrams.</p>
 <p>Reordering B54’s columns reduced median character disagreement on the same ten pages from 75.61% to 0.58%. The B31 comparison used the original OCR before the separate dialogue check.</p>

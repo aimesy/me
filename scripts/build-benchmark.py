@@ -230,6 +230,15 @@ def render(raw, citation):
     single = records(t['single-character'])[:-1]
     changed, = [r for r in single if int(r['Flagged before'])]
     require(sum(int(x['Words']) for x in single) == int(t['single-character'][-1][1]), 'Retest count')
+    audit = records(t['unflagged-review'])
+    corrected = [r for r in audit if r['Corrected words']]
+    totals = records(t['unflagged-retests'])[-1]
+    before = sum(int(r['Original words']) for r in corrected)
+    after_controls = sum(int(r['Corrected words']) for r in corrected)
+    require([len(audit), len(corrected), after_controls] ==
+            [int(totals[k]) for k in ('Reviewed', 'Retests', 'Retested words')], 'Control counts')
+    require(all(r['Retest'] == 'Human Written' and r['Generated'] == r['Assisted'] == '0'
+                for r in corrected), 'Revisit the control summary')
     final = retests.pop()
     after = int(final['Rechecked words'])
     missed = [r for r in outcomes if int(r['matched_words']) != int(r['words'])]
@@ -255,6 +264,9 @@ def render(raw, citation):
         slash_page=esc(changed['PDF page of edit']), slash_pages=len(single),
         slash_range=esc(changed['Retest word positions']),
         slash_negatives=sum(r['Original classification'] == 'Human Written' for r in single),
+        control_total=len(audit), control_changes=len(corrected), control_clean=len(audit) - len(corrected),
+        control_before=f'{before:,}', control_after=f'{after_controls:,}',
+        control_english=sum(r['Book'] == 'B13' for r in audit),
         retest_title=title, net_added=f'{after - int(final["Original words"]):,}',
         api_words=f'{sum(int(r["API words"]) for r in segments):,}', count_difference=diff,
         edits=sum(int(r['Edits']) for r in records(t['rechecks']) if r['Text'] == 'Corrected'),

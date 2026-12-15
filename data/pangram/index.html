@@ -98,7 +98,7 @@
         <div class="links">
           <a class="hbtn" href="#s3">OCR retests</a>
           <a class="hbtn" href="#s7">Methods</a>
-          <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>87 CSVs · ZIP</a>
+          <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>91 CSVs · ZIP</a>
         </div>
       </div>
     </section>
@@ -284,17 +284,81 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">B13</th><td>220</td><td>5</td><td>High</td><td>951</td><td>966</td><td>16</td><td>16</td></tr>
 </tbody></table></div><div class="dl"><a download="flagged-spans.csv" href="/data/pangram/tables/flagged-spans.csv" aria-label="Download flagged spans CSV">CSV ↓</a></div><p>Word positions start at 1 in each submission. ICU 74 counts 109 words in the flagged segments. Pangram counts 110. The difference is in the segment with 55 ICU words and 56 Pangram words.</p>
 </details>
+      <h3>Unflagged controls</h3>
+      <div class="sheet" tabindex="0" role="region" aria-label="Unflagged retests"><table aria-label="unflagged retests"><thead>
+<tr><th scope="col">Language</th><th scope="col">Reviewed</th><th scope="col">Pages</th><th scope="col">Original words</th><th scope="col">Retests</th><th scope="col">Retested words</th><th scope="col">Words flagged</th></tr>
+</thead><tbody>
+<tr><th scope="row">Arabic</th><td>2</td><td>8</td><td>1,127</td><td>1</td><td>524</td><td>0</td></tr>
+<tr><th scope="row">English</th><td>4</td><td>14</td><td>3,980</td><td>4</td><td>4,523</td><td>0</td></tr>
+<tr><th scope="row">Hindi</th><td>2</td><td>4</td><td>1,690</td><td>2</td><td>1,687</td><td>0</td></tr>
+<tr><th scope="row">Korean</th><td>2</td><td>7</td><td>1,468</td><td>0</td><td>0</td><td>—</td></tr>
+<tr><th scope="row">Persian</th><td>2</td><td>4</td><td>1,392</td><td>2</td><td>1,363</td><td>0</td></tr>
+<tr><th scope="row">Ukrainian</th><td>2</td><td>7</td><td>1,777</td><td>2</td><td>1,771</td><td>0</td></tr>
+<tr><th scope="row">Urdu</th><td>2</td><td>4</td><td>1,060</td><td>0</td><td>0</td><td>—</td></tr>
+<tr><th scope="row">Vietnamese</th><td>2</td><td>7</td><td>1,532</td><td>2</td><td>1,493</td><td>0</td></tr>
+<tr class="total"><th scope="row">Total</th><td>18</td><td>55</td><td>14,026</td><td>13</td><td>11,361</td><td>0</td></tr>
+</tbody></table></div>
+      <div class="dl"><a download="unflagged-retests.csv" href="/data/pangram/tables/unflagged-retests.csv" aria-label="Download unflagged retests CSV">CSV ↓</a></div>
+      <p>Image review found corrections in 13 of 18 controls. Pangram classified all 13 corrected texts as human. The other 5 went unchanged and were not resubmitted. This check cannot estimate how many flags OCR errors may have hidden elsewhere.</p>
+<details>
+<summary>Corrections by book and page</summary><div class="sheet" tabindex="0" role="region" aria-label="Unflagged review"><table aria-label="unflagged review"><thead>
+<tr><th scope="col">Book</th><th scope="col">Language</th><th scope="col">PDF pages</th><th scope="col">Original words</th><th scope="col">Corrected words</th><th scope="col">Generated</th><th scope="col">Assisted</th><th scope="col">Retest</th><th scope="col">Review</th></tr>
+</thead><tbody>
+<tr><th scope="row">B13</th><td>English</td><td>11–13</td><td>996</td><td>1,280</td><td>0</td><td>0</td><td>Human Written</td><td>Omitted lines, bullets and headings</td></tr>
+<tr><th scope="row">B13</th><td>English</td><td>331–334</td><td>998</td><td>1,138</td><td>0</td><td>0</td><td>Human Written</td><td>Omitted lines, headings and OCR character errors</td></tr>
+<tr><th scope="row">B13</th><td>English</td><td>254–257</td><td>995</td><td>974</td><td>0</td><td>0</td><td>Human Written</td><td>Omitted lines, table fragments and OCR character errors</td></tr>
+<tr><th scope="row">B13</th><td>English</td><td>124–126</td><td>991</td><td>1,131</td><td>0</td><td>0</td><td>Human Written</td><td>Omitted lines, equations and OCR character errors</td></tr>
+<tr><th scope="row">ur35</th><td>Urdu</td><td>47–48</td><td>512</td><td></td><td></td><td></td><td>Unchanged</td><td>No additional correction identified after image review</td></tr>
+<tr><th scope="row">ur10</th><td>Urdu</td><td>17–18</td><td>548</td><td></td><td></td><td></td><td>Unchanged</td><td>No additional correction identified after image review</td></tr>
+<tr><th scope="row">vi01</th><td>Vietnamese</td><td>202–203</td><td>544</td><td>542</td><td>0</td><td>0</td><td>Human Written</td><td>Drop capital, page numbers, diacritics and punctuation</td></tr>
+<tr><th scope="row">vi02</th><td>Vietnamese</td><td>1–5</td><td>988</td><td>951</td><td>0</td><td>0</td><td>Human Written</td><td>Title page, drop capital, diacritics and punctuation</td></tr>
+<tr><th scope="row">ar01</th><td>Arabic</td><td>182–185</td><td>524</td><td>524</td><td>0</td><td>0</td><td>Human Written</td><td>Hamza in one word</td></tr>
+<tr><th scope="row">ar12</th><td>Arabic</td><td>206–209</td><td>603</td><td></td><td></td><td></td><td>Unchanged</td><td>No additional correction identified after image review</td></tr>
+<tr><th scope="row">fa07</th><td>Persian</td><td>127–128</td><td>662</td><td>660</td><td>0</td><td>0</td><td>Human Written</td><td>Running header, digits, punctuation and letter errors</td></tr>
+<tr><th scope="row">fa14</th><td>Persian</td><td>291–292</td><td>730</td><td>703</td><td>0</td><td>0</td><td>Human Written</td><td>Direction, ligatures, spacing and digits. Poppler layout extraction and scan review</td></tr>
+<tr><th scope="row">ko03</th><td>Korean</td><td>58–60</td><td>594</td><td></td><td></td><td></td><td>Unchanged</td><td>No additional correction identified after image review</td></tr>
+<tr><th scope="row">ko06</th><td>Korean</td><td>256–259</td><td>874</td><td></td><td></td><td></td><td>Unchanged</td><td>No additional correction identified after image review</td></tr>
+<tr><th scope="row">hi13</th><td>Hindi</td><td>13</td><td>690</td><td>687</td><td>0</td><td>0</td><td>Human Written</td><td>Two-page scan, header, diacritics and glyph errors</td></tr>
+<tr><th scope="row">hi18</th><td>Hindi</td><td>48–50</td><td>1,000</td><td>1,000</td><td>0</td><td>0</td><td>Human Written</td><td>Numeric misreads and punctuation</td></tr>
+<tr><th scope="row">uk01</th><td>Ukrainian</td><td>181–183</td><td>814</td><td>814</td><td>0</td><td>0</td><td>Human Written</td><td>Russian quotation and punctuation in Ukrainian book</td></tr>
+<tr><th scope="row">uk02</th><td>Ukrainian</td><td>89–92</td><td>963</td><td>957</td><td>0</td><td>0</td><td>Human Written</td><td>Repeated running header and folio</td></tr>
+</tbody></table></div><div class="dl"><a download="unflagged-review.csv" href="/data/pangram/tables/unflagged-review.csv" aria-label="Download unflagged review CSV">CSV ↓</a></div>
+</details>
+      <h3>Possible sentence cuts in <i>Corporate Reporting</i></h3>
+      <p>The table filter discarded blocks shorter than 80 characters, including lines of prose. The image review confirmed missing lines in both flagged texts and all 4 random controls from this book.</p>
+      <div class="sheet" tabindex="0" role="region" aria-label="Sentence cuts"><table aria-label="sentence cuts"><thead>
+<tr><th scope="col">Group</th><th scope="col">Inputs</th><th scope="col">Tested words</th><th scope="col">Candidate cuts</th><th scope="col">Flagged words</th></tr>
+</thead><tbody>
+<tr><th scope="row">Possible sentence cut</th><td>126</td><td>122,820</td><td>700</td><td>109</td></tr>
+<tr><th scope="row">No cut detected</th><td>1</td><td>922</td><td>0</td><td>0</td></tr>
+<tr class="total"><th scope="row">Total</th><td>127</td><td>123,742</td><td>700</td><td>109</td></tr>
+</tbody></table></div>
+      <div class="dl"><a download="sentence-cuts.csv" href="/data/pangram/tables/sentence-cuts.csv" aria-label="Download sentence cuts CSV">CSV ↓</a></div>
+<details>
+<summary>How the omissions were counted</summary>
+<p>The filter also rejected blocks of five or more lines averaging fewer than 33 characters per line. A candidate cut occurs when a retained block ends with a letter and the next block, excluded as a table, begins with a lowercase letter and contains at least two whitespace-separated words. The next retained block must be on the same page. The count includes possible cuts that have not been checked against the page.</p>
+<div class="sheet" tabindex="0" role="region" aria-label="Block exclusions"><table aria-label="block exclusions"><thead>
+<tr><th scope="col">Block filter</th><th scope="col">Books</th><th scope="col">Inputs</th><th scope="col">Tested words</th><th scope="col">With internal exclusions</th><th scope="col">With ≥5-word exclusion</th><th scope="col">Words excluded inside pages</th></tr>
+</thead><tbody>
+<tr><th scope="row">Corporate Reporting</th><td>1</td><td>127</td><td>123,742</td><td>127</td><td>127</td><td>24,825</td></tr>
+<tr><th scope="row">Other initial books</th><td>56</td><td>4,105</td><td>3,732,555</td><td>3,058</td><td>2,271</td><td>232,257</td></tr>
+<tr><th scope="row">Chinese expansion</th><td>67</td><td>4,304</td><td>3,916,873</td><td>3,358</td><td>2,393</td><td>247,023</td></tr>
+</tbody></table></div><div class="dl"><a download="block-exclusions.csv" href="/data/pangram/tables/block-exclusions.csv" aria-label="Download block exclusions CSV">CSV ↓</a></div>
+<p>The broader count includes all blocks omitted between two retained blocks on the same page, including genuine tables and captions. The last column counts omitted words outside the denominator.</p>
+</details>
       <h3>Results by exclusion rule</h3>
       <div class="sheet" tabindex="0" role="region" aria-label="Word sensitivity"><table aria-label="word sensitivity"><thead>
 <tr><th scope="col">Included text</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
 </thead><tbody>
 <tr><th scope="row">All main inputs</th><td>292</td><td>8,867,426</td><td>109</td><td>0.00123%</td><td>12.29</td></tr>
 <tr><th scope="row">Exact content match¹</th><td>291</td><td>8,796,162</td><td>109</td><td>0.00124%</td><td>12.39</td></tr>
-<tr><th scope="row">Excluding 19 books with observed defects</th><td>273</td><td>7,169,521</td><td>109</td><td>0.00152%</td><td>15.2</td></tr>
-<tr><th scope="row">Earlier samples without review flags</th><td>42</td><td>3,274,987</td><td>109</td><td>0.00333%</td><td>33.28</td></tr>
+<tr><th scope="row">Excluding books with defects in the first image audit</th><td>273</td><td>7,169,521</td><td>109</td><td>0.00152%</td><td>15.2</td></tr>
+<tr><th scope="row">First two samples without initial screen flags</th><td>42</td><td>3,274,987</td><td>109</td><td>0.00333%</td><td>33.28</td></tr>
+<tr><th scope="row">Excluding Corporate Reporting</th><td>291</td><td>8,743,684</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
+<tr><th scope="row">Excluding all 10 books corrected in the control audit</th><td>282</td><td>8,690,217</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="word-sensitivity.csv" href="/data/pangram/tables/word-sensitivity.csv" aria-label="Download word sensitivity CSV">CSV ↓</a></div>
-      <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. 78 submissions (71,264 words) differed. Each row applies one filter to the full sample.</p>
+      <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. 78 submissions (71,264 words) differed. Each exclusion applies separately to the full sample. Exclusions based on the image reviews were chosen after scoring.</p>
       <p>The 95% intervals use 10,000 samples of whole books drawn with replacement. All flags came from one book. The interval describes this sample only.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Book cluster intervals"><table aria-label="book cluster intervals"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Estimate</th><th scope="col">95% lower</th><th scope="col">95% upper</th></tr>
@@ -2267,7 +2331,8 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">Earlier jobs</th><td>265</td><td>9,336</td><td>27,427</td><td>1,097.08</td></tr>
 <tr><th scope="row">Multilingual extension</th><td>12</td><td>1,289</td><td>10,926</td><td>437.04</td></tr>
 <tr><th scope="row">Single-character checks</th><td>1</td><td>8</td><td>81</td><td>3.24</td></tr>
-<tr><th scope="row">All jobs</th><td>278</td><td>10,633</td><td>38,434</td><td>1,537.36</td></tr>
+<tr><th scope="row">Unflagged OCR checks</th><td>1</td><td>13</td><td>121</td><td>4.84</td></tr>
+<tr><th scope="row">All jobs</th><td>279</td><td>10,646</td><td>38,555</td><td>1,542.20</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="study-billing.csv" href="/data/pangram/tables/study-billing.csv" aria-label="Download study billing CSV">CSV ↓</a></div>
       <p>Billed units equal the credit deduction divided by $0.04. The total includes pilots, additional tests and retests.</p>
@@ -2369,6 +2434,8 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <h3>Retest procedure</h3>
 <p>The retest rule was added after the first flags. Review covered AI-generated or assisted segments and unexpected headlines or short verdicts. Full-page images and independent Tesseract readings were compared with the submitted text. Restoring omitted prose within the original endpoints took both submissions above 1,000 words. Each was retested intact. The main counts retain the original results.</p>
 <p>After the retests, Claude Opus 5.5 transcribed five crops without seeing Pangram’s output. They covered both flagged areas, a line-end hyphen, a Chinese technical line and a crop with unresolved bleed-through. No Claude text entered the submissions.</p>
+<p>Control selection used Human Written results with no generated or assisted segments. Sorting by SHA-256 of <code>negative-controls-3673/</code> followed by the input ID selected the first 4 remaining texts from <i>Corporate Reporting</i> after the single-character test and the first text per language and period in the seven-language group. The periods were 1970–1994 and 1995–2020.</p>
+<p>Each control was compared with the original pages and a new Tesseract 5.3.4 reading (PSM 6, up to 2,550 px, tessdata_fast for English and tessdata_best otherwise). Corrections retained the original endpoints. The 13 retested inputs contained 10,895 words before correction and 11,361 after.</p>
 <h3>Page checks</h3>
 <p>RapidOCR processed 10,646 of 17,010 pages in 36 books. Validation covered 565 pages in 61 books, split into 281 ordinary and 284 suspect pages. Of those, 336 used RapidOCR, 123 appeared digital and 106 had embedded OCR. Page classification used image coverage. Book classification also used visual inspection. B40 contained only diagrams.</p>
 <p>Reordering B54’s columns reduced median character disagreement on the same ten pages from 75.61% to 0.58%. The B31 comparison used the original OCR before the separate dialogue check.</p>
@@ -2377,7 +2444,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
     </section>
     <section class="benchmark-section" aria-labelledby="data">
       <h2 id="data">Study data</h2>
-      <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 87 CSVs ↓</a></div>
+      <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 91 CSVs ↓</a></div>
       <p>The ZIP contains the tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
     </section>
     </div>

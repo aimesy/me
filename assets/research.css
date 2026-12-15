@@ -490,3 +490,12 @@
   .source-heading { justify-content: space-between; }
   .source-score { gap: .1rem .7rem; }
 }
+.benchmark table[aria-label="unflagged review"] tr > :last-child {
+  text-align: left;
+  min-width: 24ch;
+  white-space: normal;
+}
+.benchmark table[aria-label="block exclusions"] thead th {
+  min-width: 9ch;
+  white-space: normal;
+}

@@ -1,5 +1,7 @@
 ﻿Included text,Books,Words,Flagged,Share flagged,Per million
 All main inputs,292,8867426,109,0.00123%,12.29
 Exact content match¹,291,8796162,109,0.00124%,12.39
-Excluding 19 books with observed defects,273,7169521,109,0.00152%,15.2
-Earlier samples without review flags,42,3274987,109,0.00333%,33.28
+Excluding books with defects in the first image audit,273,7169521,109,0.00152%,15.2
+First two samples without initial screen flags,42,3274987,109,0.00333%,33.28
+Excluding Corporate Reporting,291,8743684,0,0.00000%,0.0
+Excluding all 10 books corrected in the control audit,282,8690217,0,0.00000%,0.0

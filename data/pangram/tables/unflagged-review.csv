@@ -1,0 +1,19 @@
+﻿Book,Language,PDF pages,Original words,Corrected words,Generated,Assisted,Retest,Review
+B13,English,11–13,996,1280,0,0,Human Written,"Omitted lines, bullets and headings"
+B13,English,331–334,998,1138,0,0,Human Written,"Omitted lines, headings and OCR character errors"
+B13,English,254–257,995,974,0,0,Human Written,"Omitted lines, table fragments and OCR character errors"
+B13,English,124–126,991,1131,0,0,Human Written,"Omitted lines, equations and OCR character errors"
+ur35,Urdu,47–48,512,,,,Unchanged,No additional correction identified after image review
+ur10,Urdu,17–18,548,,,,Unchanged,No additional correction identified after image review
+vi01,Vietnamese,202–203,544,542,0,0,Human Written,"Drop capital, page numbers, diacritics and punctuation"
+vi02,Vietnamese,1–5,988,951,0,0,Human Written,"Title page, drop capital, diacritics and punctuation"
+ar01,Arabic,182–185,524,524,0,0,Human Written,Hamza in one word
+ar12,Arabic,206–209,603,,,,Unchanged,No additional correction identified after image review
+fa07,Persian,127–128,662,660,0,0,Human Written,"Running header, digits, punctuation and letter errors"
+fa14,Persian,291–292,730,703,0,0,Human Written,"Direction, ligatures, spacing and digits. Poppler layout extraction and scan review"
+ko03,Korean,58–60,594,,,,Unchanged,No additional correction identified after image review
+ko06,Korean,256–259,874,,,,Unchanged,No additional correction identified after image review
+hi13,Hindi,13,690,687,0,0,Human Written,"Two-page scan, header, diacritics and glyph errors"
+hi18,Hindi,48–50,1000,1000,0,0,Human Written,Numeric misreads and punctuation
+uk01,Ukrainian,181–183,814,814,0,0,Human Written,Russian quotation and punctuation in Ukrainian book
+uk02,Ukrainian,89–92,963,957,0,0,Human Written,Repeated running header and folio
