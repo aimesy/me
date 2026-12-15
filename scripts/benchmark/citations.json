@@ -1,0 +1,42 @@
+{
+  "title": "Pangram False Positive Benchmarking",
+  "source": {
+    "B13": {
+      "title": "Corporate Reporting",
+      "publisher": "BPP Learning Media",
+      "year": 2011
+    }
+  },
+  "excerpts": [
+    {
+      "book": "B13",
+      "page": 126,
+      "window": 2,
+      "text": "A further issue concerns the valuation and treatment of the ‘Badex’ brand name."
+    },
+    {
+      "book": "B13",
+      "page": 126,
+      "window": 3,
+      "text": "IAS 38 /ntangible Assets prohibits\n\nthe recognition of internally generated brands and therefore the brand will not be recognised in Badex’s individual\n\nstatement of financial position prior to the acquisition. However, IFRS 3 requires intangible assets of an acquiree\n\nto be recognised in a business combination if they meet the identifiability criteria in IAS 38."
+    },
+    {
+      "book": "B13",
+      "page": 126,
+      "window": 4,
+      "text": "For an intangible to"
+    },
+    {
+      "book": "B13",
+      "page": 220,
+      "window": 4,
+      "text": "This question requires a thorough understanding of IFRS 3 revised and the importance of crossing — or\n\nnot crossing — the ‘control’ boundary."
+    },
+    {
+      "book": "B13",
+      "page": 220,
+      "window": 5,
+      "text": "There is a lot to do: you have a disposal where control is lost (subsidiary to"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+  <main class="app-shell project-index benchmark">
+    <nav class="category-nav" aria-label="Report sections">
+      <div class="category-control">
+        <a class="category-link" href="#overview">Overview</a>
+        <a class="category-link" href="#s1">Words</a>
+        <a class="category-link" href="#s2">Books</a>
+        <a class="category-link" href="#s3">Retests</a>
+        <a class="category-link" href="#s4">Subgroups</a>
+        <a class="category-link" href="#s5">OCR</a>
+        <a class="category-link" href="#s6">Sample</a>
+        <a class="category-link" href="#s7">Methods</a>
+        <a class="category-link" href="#data">Downloads</a>
+      </div>
+    </nav>
+    <div class="benchmark-body">
+    <section class="study-lead" id="overview" aria-label="Benchmark results">
+      <div>
+        <div class="study-edition">{{model}} · BOOKS PUBLISHED {{years}}</div>
+        <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>{{flagged}}</b> out of {{words}} words</div><div><b>{{affected}}</b> out of {{books}} books</div></div>
+      </div>
+      <div class="study-context">
+        <p>{{source_note}}</p>
+        <p>{{per_million}} flagged words per million · {{languages}} languages · {{book_rate}} of books</p>
+        <div class="links">
+          <a class="hbtn" href="#s3">OCR retests</a>
+          <a class="hbtn" href="#s7">Methods</a>
+          <a class="hbtn" href="{{archive}}" download>{{downloads}} · ZIP</a>
+        </div>
+      </div>
+    </section>
+    {{examples}}
+    <div class="language-comparison">
+    <section class="benchmark-section language-table" aria-labelledby="s1">
+      <div class="table-heading"><h2 id="s1"><span>01</span>Words flagged by language</h2>{{download:words-by-language}}</div>
+      {{table:words-by-language}}
+    </section>
+    <section class="benchmark-section language-table" aria-labelledby="s2">
+      <div class="table-heading"><h2 id="s2"><span>02</span>Books flagged by language</h2>{{download:books-by-language}}</div>
+      {{table:books-by-language}}
+    </section>
+    </div>
+    <div class="comparison-note"><p>A book counts once if Pangram flagged any of its text. Chinese accounts for {{chinese_share}} of the words tested.</p></div>
+    <section class="benchmark-section" aria-labelledby="s3">
+      <h2 id="s3"><span>03</span>OCR corrections and retests</h2>
+      <h3>{{retest_title}} · flagged words by PDF page</h3>
+      <div class="legend"><span>Original OCR</span>   <strong>Image-checked transcription</strong></div>
+      {{retest_bars}}
+      {{table:ocr-before-after}}
+      {{download:ocr-before-after}}
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added {{net_added}} words in total. Only the two flagged submissions were retested, so the comparison cannot isolate the effect of any one edit.</p>
+<details>
+<summary>Flagged segments by word position</summary>{{table:flagged-spans}}{{download:flagged-spans}}<p>Word positions start at 1 in each submission. ICU 74 counts {{flagged}} words in the flagged segments. Pangram counts {{api_words}}. {{count_difference}}</p>
+</details>
+      <h3>Results by exclusion rule</h3>
+      {{table:word-sensitivity}}
+      {{download:word-sensitivity}}
+      <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. {{unmatched}} submissions ({{unmatched_words}} words) differed. Each row applies one filter to the full sample.</p>
+      <p>The 95% intervals use 10,000 samples of whole books drawn with replacement. {{interval_note}}</p>
+      {{table:book-cluster-intervals}}
+      {{download:book-cluster-intervals}}
+      <p>Equal weighting gives each book the same weight regardless of length. The estimate is the mean of the flagged percentages for individual books.</p>
+      {{table:word-summary}}
+      {{download:word-summary}}
+      <p>Pangram classified {{full}} of {{submissions}} submissions as entirely AI-generated. {{segment_note}}</p>
+<details>
+<summary>Classifications by sample</summary>{{table:sampling-round}}{{download:sampling-round}}<p>A submission can contain both AI-generated and AI-assisted text.</p>
+</details>
+<details>
+<summary>Source checks after scoring</summary><h3>Initial and Chinese samples</h3>{{table:quality-sensitivity}}{{download:quality-sensitivity}}<p>These checks cover the first two samples. The original results include all {{observed_defects}} books with documented defects.</p>
+{{table:quality-coverage}}{{download:quality-coverage}}{{table:quality-defects}}{{download:quality-defects}}<p>For each of the first 50 Chinese books, the image review covered the sampled page with the greatest OCR disagreement among pages submitted. A single defect put the entire book in the affected group.</p>
+<details>
+<summary>Quality checks by book and passage</summary><p>A book qualified for review if it had a documented defect, fewer than three sampled pages in the submissions, median page disagreement above 15%, or any page above 40%.</p>
+<p>Other triggers included a mismatch in the returned text, fewer than four sentence endings (。！？) in a Chinese submission, or a control, format, private-use, unassigned or replacement character. Tabs and line breaks were exempt.</p>
+<p>Text comparisons ignored whitespace, Unicode controls and format characters. The Chinese checks also compared the joined scoring windows. Coverage counts include the original page sample only.</p>
+{{table:quality-books}}{{download:quality-books}}{{table:c0474-font-recovery}}{{download:c0474-font-recovery}}<p>For C0474, embedded TrueType character maps supplied the missing Unicode mappings. The comparison covers pages with text in both the original layer and Tesseract. The new extraction stayed out of the submissions.</p>
+</details>
+<details>
+<summary>Image checks by Chinese book</summary>{{table:visual-sample}}{{download:visual-sample}}<p>The crops start 42 pixels from the top of each page, scaled to fit 390 × 600 pixels, and extend 175 pixels down. Disagreement uses the full page. The crops were selected for high disagreement.</p>
+</details></details>
+<details>
+<summary>Chinese OCR and book selection</summary><h3>Chinese OCR recovery</h3>{{table:screen-diagnosis}}{{download:screen-diagnosis}}<p>Of 1,981 candidate passages from 23 extractions of 20 books, 56 passed the first screen (2.83%). A single page above 3.8% disagreement on Han characters or 8.5% on all text excluded the passage. The omission check counted skipped blocks of at least five words, including numeric prose. Reasons overlap.</p>
+{{table:body-checks}}{{download:body-checks}}<p>Both comparisons use the same pages. Two engines may make the same error. C0053 uses vertical traditional Chinese.</p>
+{{table:block-retry}}{{download:block-retry}}<p>For this check, gaps, overlaps, captions and short labels split a page into blocks. Tesseract chi_sim (tessdata_best, PSM 6, 2,400 px) reread blocks of at least three lines and 65 Han characters. The limits were 3.8% Han and 5.5% adjusted disagreement. Passing a block did not trigger a submission.</p>
+{{table:page-reasons}}{{download:page-reasons}}<p>Each unused page counts once under its first exclusion reason. The screen used one extraction per book, preferring the replacement when available. The remaining pages still had to form continuous prose.</p>
+{{table:ocr-line-test}}{{download:ocr-line-test}}<p>The comparison used 32 crops from eight books (seed 3673), with extra weight on OCR disagreements. One vertical crop was excluded. Codex transcribed the reference from the scans and restored one missing 旧 after rechecking the image.</p>
+<p>PP-OCRv5 supplied the line boxes and initial readings. PP-OCRv6 and Tesseract reread the crops. The distance counts Han characters only. Shared layout errors, punctuation, numbers and omitted lines need separate checks.</p>
+<p>R0020, PDF pages 20–22 (650 words). The scans confirmed four Han character changes proposed by PP-OCRv6. Footnote markers stayed in the text and the notes were kept separate.</p>
+{{table:body-recovery}}{{download:body-recovery}}<p>The recovery sample excludes pages from all earlier submissions for the same book. It is separate from the main estimates.</p>
+<p>RapidOCR supplied the body text, including numeric prose. Tesseract chi_sim (PSM 6) reread body crops at 2,180 px. The limits were 3.8% Han and 5.5% adjusted disagreement per page, with at most 2.5% mean Han disagreement per run. Minimum and mean line confidence had to reach 0.93 and 0.975. Vertical pages received a separate chi_tra_vert check (PSM 5).</p>
+<p>Tesseract tessdata_best reread up to five randomly selected pages and the five with the highest disagreement per batch at 1,850 px. Pages above 4.5% Han or 8% adjusted disagreement split the run. Exceptions and glyph corrections required a check against the scan.</p>
+<h3>Chinese sampling frame</h3>{{table:s3-coverage}}{{download:s3-coverage}}<p>The catalog lists 1,350 Chinese titles. Each book counts once. The broader count includes titles represented only in replacement or recovery tests. Subject and decade come from the catalog.</p>
+{{table:prospective-screen}}{{download:prospective-screen}}{{table:prospective-results}}{{download:prospective-results}}{{table:replacement-results}}{{download:replacement-results}}{{table:replacement-window-checks}}{{download:replacement-window-checks}}<p>The returned text and the joined scoring windows must both reproduce the submission after removing whitespace and Unicode control and format characters.</p>
+<p>IDs beginning with R identify new extractions. R0581 replaced an unsent candidate. Other replacements may overlap earlier submissions. Replacement results are excluded from the main estimates.</p>
+{{table:retranscription}}{{download:retranscription}}<p>Both medians use the same Tesseract reading of each nonempty page. The last three columns count Chinese full stops. Some pages also appear in passages withheld from testing.</p>
+{{table:font-vs-rapid}}{{download:font-vs-rapid}}<p>The C0474 follow-up covered pages 18–206. RapidOCR had to agree with the restored text layer within 1% for Han characters and 2.5% for all text, in addition to the image checks.</p>
+<details>
+<summary>Chinese screening rules after the first submissions</summary><p>The screen excluded front matter, contents and running headers, then checked the text and offsets against the extracted blocks. Tesseract chi_sim+eng reread every contributing page at up to 1,850 px on the long edge and 4× scale. Disagreement equals character edit distance divided by the longer reading after removing whitespace.</p>
+<p>Exclusions included missing comparisons, disagreement above 15%, unembedded fonts, line confidence below 0.93, invalid characters, fewer than four sentence endings, and markers for contents, bibliographies or dot leaders. The patterns are in sourcecheck.py.</p>
+<p>Each book required complete comparisons. Checks for prose, punctuation, omissions and reading order covered the five worst remaining pages and five random pages per book (seed 3673 plus book number, overlap allowed). The record links accepted IDs to hashes of the PDF, extraction and comparisons.</p>
+<p>C0043 had a 7% disagreement limit and a visual check. Later screens used 8.5% for full text, 3.8% for Han characters per page and 2.5% for Han characters per passage. They also checked layout, omissions, substitutions and line confidence. The body began at page 12 or 5%, whichever came later. The last three pages or 2.5%, whichever was longer, were excluded.</p>
+<p>Tesseract initially misordered lines in C0474. A second reading covered 46 pages (chi_sim, PSM 6, 2,400 px). Sample checks used a separate render at up to 2,250 px with PSM 6. Pages above 4.5% Han or 9.5% full disagreement and their overlapping passages were removed before resampling.</p>
+<p>Image checks covered C0474 pages 20, 22, 23, 28, 29, 32, 43, 111, 113, 158, 159, 190 and 191. C0581 had ten crop checks plus pages 14, 26, 36, 46 and 59. The first three pages were withheld. Page 46 matched the print. Re-extractions used RapidOCR PP-OCRv5 at up to 2,150 px.</p>
+</details></details>
+<details>
+<summary>Original classification rules and weighting</summary><h3>Original classifications</h3>{{table:classifications}}{{download:classifications}}{{table:headlines}}{{download:headlines}}<h3>False-positive rates by weighting</h3>{{table:weighting}}{{download:weighting}}<p>Scale 0–{{interval_scale}}%. With zero events, every bootstrap sample also gives zero.</p>
+<h3>OCR rechecks · model scores</h3>{{table:rechecks}}{{download:rechecks}}<p>Pangram returned “Human Written” on both corrected submissions.</p>
+</details>
+    </section>
+    <section class="benchmark-section" aria-labelledby="s4">
+      <h2 id="s4"><span>04</span>Word counts by subgroup</h2>
+      <p>Bars show words tested. A book can contribute text from more than one extraction method.</p>
+<details>
+<summary>Extraction method</summary>{{table:method}}{{download:method}}</details>
+<details>
+<summary>Genre</summary>{{table:genre}}{{download:genre}}</details>
+<details>
+<summary>Publication decade</summary>{{table:sample_decade}}{{download:sample_decade}}</details>
+<details>
+<summary>Sampling period</summary>{{table:sample_period}}{{download:sample_period}}</details>
+<details>
+<summary>Publication year</summary>{{table:sample_year}}{{download:sample_year}}</details>
+<details>
+<summary>Subject</summary>{{table:subject}}{{download:subject}}</details>
+<details>
+<summary>Book ID</summary>{{table:book}}{{download:book}}</details>
+<details>
+<summary>Credited author or organization</summary>{{table:author}}{{download:author}}</details>
+      <p>For the additional books, catalog codes identify textbooks and manuals. Subject labels identify fiction in the multilingual sample. Other genres remain unclassified.</p>
+<details>
+<summary>English text characteristics</summary><h3>Means by classification</h3>{{table:english-features}}{{download:english-features}}<h3>Coverage of English OCR checks</h3>{{table:ocr-feature-coverage}}{{download:ocr-feature-coverage}}<p>The OCR validation sample missed both flagged submissions.</p>
+</details>
+    </section>
+    <section class="benchmark-section" aria-labelledby="s5">
+      <h2 id="s5"><span>05</span>OCR and image verification</h2>
+      <h3>Multilingual extension · 880 candidate books</h3>
+      {{table:cohort-words}}
+      {{download:cohort-words}}
+      {{table:extension-selection}}
+      {{download:extension-selection}}
+      <p>The catalog supplied 40 titles per language. The sample favors books processed earlier and those with long runs of legible prose. Each word has equal weight.</p>
+<details>
+<summary>OCR engines and page selection</summary>{{table:extension-local-checks}}{{download:extension-local-checks}}{{table:extension-readers}}{{download:extension-readers}}<p>PDF text layers may contain OCR from an earlier scan. Fast and best are Tesseract models. Codex transcribed four Arabic and Urdu submissions directly from the images.</p>
+<p>The first run finished 213 of 880 books. Later checks covered all 40 titles in each of six languages. The remaining languages used the books completed in the first run.</p>
+<p><strong>Japanese</strong></p>
+<p>Two ten-page windows per book started in the 8–47% and 50–92% ranges, leaving ten pages at each upper bound. Python random.Random used the seed “jpr1-” plus the source MD5.</p>
+<p>NDL OCR-Lite DEIM located lines in grayscale scans scaled to 2,250 px. PARSeq models read lines of up to 30, 50 or 100 characters. Vertical columns ran right to left within each tier. Horizontal lines ran top to bottom within each column.</p>
+<p>Tesseract jpn_vert (PSM 5) or jpn (PSM 3) checked the same images with the margins masked. Low agreement triggered a contrast-adjusted crop. Multicolumn pages also received region checks. The best valid comparison determined eligibility. Native text took priority at ≥99% agreement with NDL and ≥94% with the image check.</p>
+<p>Pages required ≥94% similarity, ≥98% length-weighted PARSeq confidence, ≥160 characters, ≥2 sentence marks and ≥16% hiragana. Similarity was 1 minus normalized Levenshtein distance after NFKC, case folding and removal of punctuation and spaces for comparison only.</p>
+<p>Exclusions covered lists, code, mixed directions, duplicate or truncated lines and nonprose. Visual checks excluded misread voicing marks on ja15 p. 116 and numbered duties on ja01 p. 200.</p>
+<p><strong>Diacritics and damaged glyphs</strong></p>
+<p>Books with repeated accent loss or unusual glyphs received up to two seeded six-page checks on eligible text. Language-specific Tesseract (PSM 3) had to reach 90% length-weighted word confidence and 94% agreement with the first reading. Language, glyph and prose checks still applied.</p>
+<p><strong>Arabic, Hindi, Korean, Persian and Urdu</strong></p>
+<p>Ten pages per title determined processing order within each language and period. Priority went to books with a median of at least 100 characters in the expected script, then to agreement and coverage. Two eight-page windows used the Japanese ranges with eight pages reserved and seed “five1-” plus the source MD5. The longest checks included two Urdu books printed in Nastaliq.</p>
+<p>Tesseract 5 (PSM 3) used contrast-adjusted grayscale images up to 2,100 px for fast and 2,500 px for best. Selected Arabic and Persian pages had a second fast reading at 1,800 px.</p>
+<p>The threshold was 96% normalized Levenshtein similarity on NFKC letters, marks and numbers, allowing up to 70 extra margin characters. Native PDF text required ≥78% Tesseract confidence. Tesseract text required ≥84% and agreement with RapidOCR, a reversed right-to-left layer or the other Tesseract model at ≥80%. The two Tesseract models can share errors.</p>
+<p>Korean retained native spacing. A second option used Korean PP-OCRv5 mobile line checks with ≥97% coverage and ≥96% agreement. Line breaks can split words.</p>
+<p>Automated checks required consecutive pages, ≥170 comparison characters, ≥76% in the expected script, ≤7.5% digits, sentence punctuation and a Lingua language match. The screen removed repeated margins and checked spacing, lists, glyphs, repeated lines, symbol clusters, seven-digit runs and possible page numbers. Random interior crops covered each language and period except Urdu.</p>
+<p>Codex transcribed ar01 pp. 182–185 and ar12 pp. 206–209 from the images, excluding folios, footnotes and running heads. Codex also transcribed ur35 pp. 47–48 and ur10 pp. 17–18, checked against OmgItsAmmer Urdu Nastaliq OCR Qwen3-VL 2B v3 Q8_0 at temperature 0. Agreement on these 12 pages includes margin differences. The reference was another reading of the image.</p>
+<p><strong>Selection within each language and period</strong></p>
+<p>The target was 31,250 words, divided equally among eligible books. Shortfalls went to books with unused text. The number of draws was the nearest whole number of average-length submissions per book, with a minimum of one. Each submission contained 500–1,000 ICU 74 words of consecutive prose. Deduplication ignored differences in whitespace.</p>
+<p>For n eligible submissions and k draws in source order, the zero-based indices were floor((offset + i × n) / k) for i = 0 through k − 1. The offset was the big-endian SHA-256 integer of UTF-8 “courtproj-round2-880-v1&#124;” followed by the lowercase source MD5, modulo n.</p>
+</details>
+<details>
+<summary>Scoring coverage by language</summary>{{table:scoring-coverage}}{{download:scoring-coverage}}<p>An unmatched submission differs from its returned text or joined scoring windows after removing whitespace and Unicode control and format characters.</p>
+</details>
+<details>
+<summary>Extraction, sampling and model checks</summary><h3>Chinese expansion · source inventory</h3>{{table:expansion-inventory}}{{download:expansion-inventory}}<p>All 1,350 PDFs matched the catalog MD5 hashes. Page density and the share of Chinese characters determined the extraction method.</p>
+<h3>Chinese expansion · completed books</h3>{{table:expansion-ocr}}{{download:expansion-ocr}}<h3>Chinese submissions selected for review</h3>{{table:flagged-expansion}}{{download:flagged-expansion}}<p>Tesseract 5.3.4 checked up to five ordinary and five suspect pages per book. Review covered unexpected verdicts, AI-generated or assisted segments and text mismatches.</p>
+<details>
+<summary>Expansion · OCR and exclusions</summary>{{table:expansion-exclusions}}{{download:expansion-exclusions}}</details><p>In C0112, 57 of 79 submissions differed after removing whitespace. All 79 matched after also removing Unicode control and format characters.</p>
+<h3>Initial sample · 62 books</h3>{{table:extraction}}{{download:extraction}}<h3>Page counts by source language</h3>{{table:ocr-by-language}}{{download:ocr-by-language}}<h3>All samples · final extraction method</h3>{{table:words-by-method}}{{download:words-by-method}}<p>A page may have multiple OCR checks. The final extraction table assigns each submission to one method.</p>
+<h3>Initial sample · verification by model</h3>{{table:verification}}{{download:verification}}<h3>Median disagreement with Tesseract</h3>{{table:validation}}{{download:validation}}<h3>Corrections before submission</h3>{{table:corrections}}{{download:corrections}}<p>Word totals cover the entire corrected submission. Claude Opus 5.5 checked five image crops after the retests.</p>
+</details>
+    </section>
+    <section class="benchmark-section" aria-labelledby="s6">
+      <h2 id="s6"><span>06</span>Sample selection</h2>
+<details>
+<summary>Selection, exclusions and submitted inputs</summary>{{table:submission-totals}}{{download:submission-totals}}<p>Submission totals exclude retests. The main sample also excludes pilots and unsupported languages.</p>
+<h3>Chinese scoring coverage</h3>{{table:chinese-window-audit}}{{download:chinese-window-audit}}<p>The comparison joins all scoring windows in order and ignores whitespace and Unicode control and format characters. Pilots and retests are excluded.</p>
+<h3>Estimated credits by language</h3>{{table:usage-by-language}}{{download:usage-by-language}}<p>Estimated cost per submission is $0.04 per 100 whitespace-separated words, rounded up to a whole block. The study counts words with ICU 74. Chinese retained the spacing in the extracted text.</p>
+<h3>Initial sample</h3>{{table:sample}}{{download:sample}}<p>The first sample excluded five pilot submissions and 12 additional Bengali submissions. Pangram 4.1 did not list Bengali as a supported language.</p>
+<details>
+<summary>Exclusions by reason</summary>{{table:exclusions}}{{download:exclusions}}</details>
+<details>
+<summary>Alternative classification thresholds</summary>{{table:thresholds}}{{download:thresholds}}<p>¹ Books and words count every submission that meets the rule. A positive fraction can be too small to produce a flagged segment. The rules overlap.</p>
+</details><h3>Chinese pilot</h3>{{table:chinese-extension-pilot}}{{download:chinese-extension-pilot}}<p>Pangram collapsed 11 double line breaks. All other characters matched. Pilot results are excluded from the main estimates.</p>
+<details>
+<summary>Chinese pilot selection and verification</summary><p>The pilot used one continuous selection per source type. C0009 p. 11 had native text. C0001 pp. 11–12 used RapidOCR PP-OCRv5 with Tesseract and image checks. C0016 pp. 8–9 had an existing OCR layer checked against the scans.</p>
+</details></details>
+    </section>
+    <section class="benchmark-section" aria-labelledby="s7">
+      <h2 id="s7"><span>07</span>Methods</h2>
+      <h3>Counting flagged words</h3>
+      <p>The original rule counted a false positive when Pangram classified a whole submission as AI-generated. The word count was added after scoring.</p>
+<p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
+      <p>The 95% interval uses the 2.5th and 97.5th percentiles of 10,000 draws of {{books}} whole books with replacement (seed 3673). The analysis uses the original classifications and excludes pilots, retests and separate recovery trials.</p>
+      {{table:word-accounting}}
+      {{download:word-accounting}}
+      {{table:extension-billing}}
+      {{download:extension-billing}}
+      {{table:study-billing}}
+      {{download:study-billing}}
+      <p>Billed units equal the credit deduction divided by $0.04. The total includes pilots, additional tests and retests.</p>
+      <p><a href="https://www.pangram.com/research/model-card/pangram-4-1">Model and supported languages</a> · <a href="https://docs.pangram.com/api-reference/bulk-api">Bulk API</a></p>
+<details>
+<summary>OCR settings, sampling and analysis</summary><p>The initial sample paired 62 books by subject and period. The Chinese collection contained 1,350 titles, and the multilingual collection contained 880. The same detector version and word counting rules applied throughout.</p>
+<h3>Initial sample protocol</h3>
+<details>
+<summary>Initial sample · model settings and decision rules</summary>{{table:parameters}}{{download:parameters}}</details>
+<details>
+<summary>Initial sample · word counts, OCR confidence and API processing</summary>{{table:word-counts}}{{download:word-counts}}<h3>RapidOCR line confidence</h3>{{table:confidence}}{{download:confidence}}<h3>Bulk API processing</h3>{{table:bulk}}{{download:bulk}}</details>
+<details>
+<summary>Initial sample · detailed methods</summary><div class="methods"><h3>Sampling and dates</h3>
+<p>Each of 31 subjects had one book dated 1970–1994 and one dated 1995–2020. The supplied sample excluded reference works. The original sampling frame and random draw were unavailable for verification. The study assumes human authorship based on publication dates.</p>
+<p>The ZIP contained 2,023,533,316 bytes. Its SHA-256 was 48b2b50f93a113cff69dd73ce07b4076a575f516de700777164e8280a24f96c7. All 62 PDF MD5 hashes matched the catalog, which arrived after scoring began and confirmed the pairs in ZIP order.</p>
+<p>The author field gives the credit for the volume, including editors and organizations. Chapter authors were not coded separately. Genre describes the book. A poetry volume, for example, may contribute prose commentary.</p>
+<p><strong>Dates and editions</strong></p>
+<p>B19 has print and digital copyrights of 2001 and 2003. B46 uses the 1992 copyright for sampling and 1995 for the softcover edition. B32 is a 1990 printing of the 1987 seventh edition. B44 is a 1970 edition of an earlier work. B47 is a 2019 reissue. B49 has a 2002 preface. B55 relies on the catalog date.</p>
+<p>B14 includes historical reproductions and repeated teaching material. B25 contributed a Chinese translation. B31 contributed English dialogue from a PDF marked Level 2D, listed as Level 3 in the catalog. The screen excluded archive notices dated 2023–24. Publication dates alone cannot rule out later edits.</p>
+<h3>Text recovery</h3>
+<p>PyMuPDF 1.28.2 extracted text and coordinates and rendered the pages. RapidOCR handled books with fewer than 100 extracted characters on over 90% of pages, plus B14 (page orientation) and B27 (reversed Arabic). Other books retained their embedded text, including existing OCR. B42 and B44 appear to be reflowed editions and may contain earlier OCR errors.</p>
+<p>RapidOCR 3.10.1 used PP-OCRv5 mobile detection, script-specific recognition and ONNX Runtime 1.32.0 on CPUs and a Colab T4. Grayscale JPEG renders used quality 92, a maximum side of 1,700 px and a 4× scale limit. The first B02 p. 43 test used a larger image.</p>
+<p>Qwen/Qwen2.5-VL-7B-Instruct-AWQ ran on an L4 with vLLM 0.35.0 in half precision. Revision 536a35794df8831aa814970ee8f89eff577e7718 used one image, temperature 0, a 6,144-token context and a 384-token output limit. The transcription prompt follows.</p>
+<blockquote>
+<p>Transcribe only visible print exactly as it appears, including errors, punctuation and spacing. Never complete, rewrite, translate or guess. Use [illegible] for uncertain marks. Return only the transcription.</p>
+</blockquote>
+<p>Line confidence below 0.93, missing characters, unusual strings, mixed scripts, layout and OCR disagreements triggered review. Review began in file order and later prioritized longer prose. Some flagged lines received no vision check.</p>
+<p>Each accepted substitution was checked against a crop. On B00 p. 32, Qwen completed a word split across two lines. The transcription kept the printed fragment. The correction count includes verified Qwen readings and direct image corrections.</p>
+<p>B54 required reordering two columns by horizontal position. B31 columns were rendered separately at up to 2,200 px, read left to right and split at language changes. Both column images confirmed the English dialogue.</p>
+<p>Grayscale lost red characters in B15. A second pass used minimum-channel contrast, Qwen on the upper story region and Tesseract. Songs and vocabulary lists split each story into fewer than 500 consecutive prose words. B15 contributed no text.</p>
+<h3>Quality checks and selection</h3>
+<p>The page sample separated ordinary and suspect pages by confidence, unusual characters, line patterns and text density. Python drew up to five pages per available group without replacement (seed 3673 plus ZIP index). The draw included later exclusions such as bibliographies. Some books had no ordinary pages.</p>
+<p>Tesseract 5.3.4 reread the images with language-specific models. Character comparisons used NFC without whitespace. Word comparisons used ICU tokens. Each edit distance was divided by the longer sequence length. Differences can come from either OCR engine or from reading order.</p>
+<p>Selection rules were set before scoring and refined before the main batches. The page and block filters excluded titles, running heads, nonnarrative front and back matter, captions, formulas, code, diagrams, tables, answer keys, vocabulary lists, verse, exercises, bibliographies and indexes. Dialogue and narrative explanations could qualify.</p>
+<p>The front matter category also counts pages outside the selected ranges. The filters sometimes dropped prose or retained headers, footnotes, table fragments and equations. The B13 retests restore omitted prose.</p>
+<p>Retained blocks follow page order after column correction. An excluded page or long low-confidence gap ended a run. Short excluded blocks could leave two adjacent fragments. Within blocks, repeated whitespace became a single space. RapidOCR lines were joined with a space except in Chinese.</p>
+<p>The assembler removed discretionary line breaks. It joined visible hyphenations only if the joined word occurred elsewhere in the book. This automated rule replaced individual checks of each join.</p>
+<h3>Text boundaries and API requests</h3>
+<p>ICU 74 counted lexical tokens and numbers across scripts using locale zh and break status ≥100. Each submission has a SHA-256 hash and zero-based Unicode offsets with an exclusive end.</p>
+<p>A run split at the last paragraph break between 900 and 1,000 words, then at a sentence break in that range, then at the limit. With 1,001–1,499 words left, the split fell near the midpoint. Each part required at least 500 words. Hashes removed exact duplicates in processing order. Similar editions can share wording.</p>
+<p>The pilot used B29 (English), B56 (Russian), B02 (Chinese), B48 (Bengali) and B27 (Arabic). The lowest SHA-256 hash of a candidate ID within each checked range determined selection. The five submissions used 3,868 words and 34 units. All pages they touched were excluded from the main sample.</p>
+<p>The <a href="https://docs.pangram.com/api-reference/bulk-api">Bulk API</a> requests used pangram-4.1 with public links disabled. Jobs contained up to 80 items and 850 estimated units against the 1,000-unit maximum.</p>
+<p>Each request body was saved before POST /bulk. Polling used GET /bulk/{bulk_id} and GET /bulk/{bulk_id}/results. Requests with an uncertain response required reconciliation before any retry. Completed jobs were downloaded within the 48-hour retention period.</p>
+<h3>Analysis</h3>
+<p>Under the <a href="https://www.pangram.com/research/model-card/pangram-4-1">4.1 model card</a>, the initial sample included English, Chinese, Russian and Arabic results with consistent versions, fractions and labels. Bengali results appear separately. The Lithuanian volume contained verse and yielded no eligible prose. Missing, failed, ambiguous and unsupported responses were excluded from the rates.</p>
+<p>The original rule required an AI-generated fraction of 1, human and assisted fractions of 0 and a consistent label. Fractions had to sum to 1 within 10⁻⁶. Alternative rules used ≥50%, any positive fraction, a fraction above 10⁻¹² or a labeled segment. Very small positive fractions can occur without a flagged segment.</p>
+<p>Submission weighting counts each submission once. Book weighting averages within-book rates. The word-weighted submission rate includes every word in qualifying submissions, whereas the headline count includes only words in flagged segments.</p>
+<p>The initial bootstrap used NumPy default_rng with seed 3673 and 10,000 draws. A second calculation resampled subjects with their books together. With a single book or no events, the observed sample gives little information about uncertainty.</p>
+<p>The text comparison covered low-confidence lines, OCR disagreement, word types, rare words, sentence length, digits, mixed scripts and line-end hyphens. Rare words occurred at most once outside the book in its language sample. Sentence boundaries used punctuation and can be affected by abbreviations or OCR loss.</p>
+<h3>Retest procedure</h3>
+<p>The retest rule was added after the first flags. Review covered AI-generated or assisted segments and unexpected headlines or short verdicts. Full-page images and independent Tesseract readings were compared with the submitted text. Restoring omitted prose within the original endpoints took both submissions above 1,000 words. Each was retested intact. The main counts retain the original results.</p>
+<p>After the retests, Claude Opus 5.5 transcribed five crops without seeing Pangram’s output. They covered both flagged areas, a line-end hyphen, a Chinese technical line and a crop with unresolved bleed-through. No Claude text entered the submissions.</p>
+<h3>Page checks</h3>
+<p>RapidOCR processed 10,646 of 17,010 pages in 36 books. Validation covered 565 pages in 61 books, split into 281 ordinary and 284 suspect pages. Of those, 336 used RapidOCR, 123 appeared digital and 106 had embedded OCR. Page classification used image coverage. Book classification also used visual inspection. B40 contained only diagrams.</p>
+<p>Reordering B54’s columns reduced median character disagreement on the same ten pages from 75.61% to 0.58%. The B31 comparison used the original OCR before the separate dialogue check.</p>
+<p>For B13, Tesseract English (PSM 6) read grayscale pages at 3× scale. Word alignment identified differences for comparison against the print. The review paired pages 126–128 and 220–222 with the following submissions crossing pages 128 and 222. Only the two flagged submissions went back to Pangram.</p>
+</div></details></details>
+    </section>
+    <section class="benchmark-section" aria-labelledby="data">
+      <h2 id="data">Study data</h2>
+      <div class="zip"><a download="pangram-study-tables.zip" href="{{archive}}" class="hbtn">Download all {{downloads}} ↓</a></div>
+      <p>The ZIP contains the tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
+    </section>
+    </div>
+  </main>

@@ -9,19 +9,19 @@
     content="default-src 'self'; script-src 'self' https://aimesy.github.io https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://aimesy.github.io; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://cloudflareinsights.com"
   >
   <title>Pangram False Positive Benchmarking | AMYC.US</title>
-  <meta name="description" content="Pangram 4.1 flagged 109 of 8,867,426 words in one of 292 books. The study covers 24 languages and includes OCR retests.">
+  <meta name="description" content="Performed Pangram testing on 292 books containing 8,867,426 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
   <link rel="canonical" href="https://amyc.us/data/pangram/">
   <meta property="og:site_name" content="AMYC.US">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Pangram False Positive Benchmarking | AMYC.US">
-  <meta property="og:description" content="Pangram 4.1 flagged 109 of 8,867,426 words in one of 292 books. The study covers 24 languages and includes OCR retests.">
+  <meta property="og:description" content="Performed Pangram testing on 292 books containing 8,867,426 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
   <meta property="og:url" content="https://amyc.us/data/pangram/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Pangram False Positive Benchmarking | AMYC.US">
-  <meta name="twitter:description" content="Pangram 4.1 flagged 109 of 8,867,426 words in one of 292 books. The study covers 24 languages and includes OCR retests.">
+  <meta name="twitter:description" content="Performed Pangram testing on 292 books containing 8,867,426 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
   <meta name="theme-color" content="#24211d">
   <link rel="stylesheet" href="/assets/styles.css?v=data-navigation-1">
-  <link rel="stylesheet" href="/assets/research.css">
+  <link rel="stylesheet" href="/assets/research.css?v=examples-1">
   <link rel="stylesheet" href="https://aimesy.github.io/themes/src/theme.css">
   <link rel="stylesheet" href="https://aimesy.github.io/themes/src/theme-bar.css">
   <link rel="stylesheet" href="https://aimesy.github.io/themes/src/bug-report.css">
@@ -94,7 +94,7 @@
         <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>109</b> out of 8,867,426 words</div><div><b>1</b> out of 292 books</div></div>
       </div>
       <div class="study-context">
-        <p>All 109 words came from <em>Corporate Reporting</em> (BPP Learning Media, 2011). After OCR correction, Pangram flagged 0 of 2,177 words in the two retests.</p>
+        <p><em>Corporate Reporting</em> (BPP Learning Media, 2011). After OCR correction, Pangram flagged 0 of 2,177 words in the 2 retests.</p>
         <p>12.29 flagged words per million · 24 languages · 0.34% of books</p>
         <div class="links">
           <a class="hbtn" href="#s3">OCR retests</a>
@@ -103,13 +103,49 @@
         </div>
       </div>
     </section>
+    <section id="flagged-text" class="flag-examples" aria-label="Flagged text as submitted">
+      <figure class="flag-example">
+        <figcaption><b>PDF pp. 126–128</b><span>Words 912–924</span></figcaption>
+        <blockquote dir="auto"><mark>A further issue concerns the valuation and treatment of the ‘Badex’ brand name.</mark></blockquote>
+        <div class="flag-size"><b>13 words</b><span>High confidence</span></div>
+      </figure>
+      <figure class="flag-example">
+        <figcaption><b>PDF pp. 126–128</b><span>Words 925–979</span></figcaption>
+        <blockquote dir="auto"><mark>IAS 38 /ntangible Assets prohibits
+
+the recognition of internally generated brands and therefore the brand will not be recognised in Badex’s individual
+
+statement of financial position prior to the acquisition. However, IFRS 3 requires intangible assets of an acquiree
+
+to be recognised in a business combination if they meet the identifiability criteria in IAS 38.</mark></blockquote>
+        <div class="flag-size"><b>55 words</b><span>Medium confidence</span></div>
+      </figure>
+      <figure class="flag-example">
+        <figcaption><b>PDF pp. 126–128</b><span>Words 980–983</span></figcaption>
+        <blockquote dir="auto"><mark>For an intangible to</mark></blockquote>
+        <div class="flag-size"><b>4 words</b><span>Low confidence</span></div>
+      </figure>
+      <figure class="flag-example">
+        <figcaption><b>PDF pp. 220–222</b><span>Words 930–950</span></figcaption>
+        <blockquote dir="auto"><mark>This question requires a thorough understanding of IFRS 3 revised and the importance of crossing — or
+
+not crossing — the ‘control’ boundary.</mark></blockquote>
+        <div class="flag-size"><b>21 words</b><span>Medium confidence</span></div>
+      </figure>
+      <figure class="flag-example">
+        <figcaption><b>PDF pp. 220–222</b><span>Words 951–966</span></figcaption>
+        <blockquote dir="auto"><mark>There is a lot to do: you have a disposal where control is lost (subsidiary to</mark></blockquote>
+        <div class="flag-size"><b>16 words</b><span>High confidence</span></div>
+      </figure>
+    </section>
     <div class="language-comparison">
     <section class="benchmark-section language-table" aria-labelledby="s1">
       <div class="table-heading"><h2 id="s1"><span>01</span>Words flagged by language</h2><div class="dl"><a download="words-by-language.csv" href="/data/pangram/tables/words-by-language.csv" aria-label="Download words by language CSV">CSV ↓</a></div></div>
       <div class="sheet" tabindex="0" role="region" aria-label="Words by language"><table aria-label="words by language" style="--number-width:9ch"><thead>
 <tr><th scope="col">Language</th><th scope="col">Books</th><th scope="col">Words submitted</th><th scope="col">Words flagged</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
 </thead><tbody>
-<tr><th scope="row">Chinese</th><td>94</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="80.04033639525156" height="8" fill="currentColor"></rect></svg><span class="bar-number">5,914,598</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr><tr class="has-flag"><th scope="row">English</th><td>25</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="23.178807469044568" height="8" fill="currentColor"></rect></svg><span class="bar-number">1,712,803</span></td><td class="flagged">109</td><td>0.00636%</td><td>63.64</td></tr>
+<tr><th scope="row">Chinese</th><td>94</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="80.04033639525156" height="8" fill="currentColor"></rect></svg><span class="bar-number">5,914,598</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
+<tr class="has-flag"><th scope="row">English</th><td>25</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="23.178807469044568" height="8" fill="currentColor"></rect></svg><span class="bar-number">1,712,803</span></td><td class="flagged">109</td><td>0.00636%</td><td>63.64</td></tr>
 <tr><th scope="row">Russian</th><td>10</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="2.6041469080204336" height="8" fill="currentColor"></rect></svg><span class="bar-number">192,434</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">French</th><td>8</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.8592031103501737" height="8" fill="currentColor"></rect></svg><span class="bar-number">63,491</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">Dutch</th><td>6</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.8560770622726369" height="8" fill="currentColor"></rect></svg><span class="bar-number">63,260</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
@@ -131,7 +167,8 @@
 <tr><th scope="row">Korean</th><td>7</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.2204066884798362" height="8" fill="currentColor"></rect></svg><span class="bar-number">16,287</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">Arabic</th><td>3</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.2027330140674419" height="8" fill="currentColor"></rect></svg><span class="bar-number">14,981</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">Persian</th><td>8</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.1697674161588718" height="8" fill="currentColor"></rect></svg><span class="bar-number">12,545</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
-<tr><th scope="row">Urdu</th><td>2</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.0143446361999525" height="8" fill="currentColor"></rect></svg><span class="bar-number">1,060</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr><tr class="total"><th scope="row">Total</th><td>292</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">8,867,426</span></td><td>109</td><td>0.00123%</td><td>12.29</td></tr>
+<tr><th scope="row">Urdu</th><td>2</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.0143446361999525" height="8" fill="currentColor"></rect></svg><span class="bar-number">1,060</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
+<tr class="total"><th scope="row">Total</th><td>292</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">8,867,426</span></td><td>109</td><td>0.00123%</td><td>12.29</td></tr>
 </tbody></table></div>
     </section>
     <section class="benchmark-section language-table" aria-labelledby="s2">
@@ -139,7 +176,8 @@
       <div class="sheet" tabindex="0" role="region" aria-label="Books by language"><table aria-label="books by language" style="--number-width:3ch"><thead>
 <tr><th scope="col">Language</th><th scope="col">Books tested</th><th scope="col">Books flagged</th><th scope="col">No flags</th><th scope="col">Share flagged</th></tr>
 </thead><tbody>
-<tr><th scope="row">Chinese</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="38.63013698630137" height="8" fill="currentColor"></rect></svg><span class="bar-number">94</span></td><td>0</td><td>94</td><td>0.00%</td></tr><tr class="has-flag"><th scope="row">English</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="10.273972602739725" height="8" fill="currentColor"></rect></svg><span class="bar-number">25</span></td><td class="flagged">1</td><td>24</td><td>4.00%</td></tr>
+<tr><th scope="row">Chinese</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="38.63013698630137" height="8" fill="currentColor"></rect></svg><span class="bar-number">94</span></td><td>0</td><td>94</td><td>0.00%</td></tr>
+<tr class="has-flag"><th scope="row">English</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="10.273972602739725" height="8" fill="currentColor"></rect></svg><span class="bar-number">25</span></td><td class="flagged">1</td><td>24</td><td>4.00%</td></tr>
 <tr><th scope="row">Russian</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="4.109589041095891" height="8" fill="currentColor"></rect></svg><span class="bar-number">10</span></td><td>0</td><td>10</td><td>0.00%</td></tr>
 <tr><th scope="row">French</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="3.287671232876712" height="8" fill="currentColor"></rect></svg><span class="bar-number">8</span></td><td>0</td><td>8</td><td>0.00%</td></tr>
 <tr><th scope="row">Dutch</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="2.4657534246575343" height="8" fill="currentColor"></rect></svg><span class="bar-number">6</span></td><td>0</td><td>6</td><td>0.00%</td></tr>
@@ -161,28 +199,29 @@
 <tr><th scope="row">Korean</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="2.8767123287671232" height="8" fill="currentColor"></rect></svg><span class="bar-number">7</span></td><td>0</td><td>7</td><td>0.00%</td></tr>
 <tr><th scope="row">Arabic</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="1.2328767123287672" height="8" fill="currentColor"></rect></svg><span class="bar-number">3</span></td><td>0</td><td>3</td><td>0.00%</td></tr>
 <tr><th scope="row">Persian</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="3.287671232876712" height="8" fill="currentColor"></rect></svg><span class="bar-number">8</span></td><td>0</td><td>8</td><td>0.00%</td></tr>
-<tr><th scope="row">Urdu</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.821917808219178" height="8" fill="currentColor"></rect></svg><span class="bar-number">2</span></td><td>0</td><td>2</td><td>0.00%</td></tr><tr class="total"><th scope="row">Total</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">292</span></td><td>1</td><td>291</td><td>0.34%</td></tr>
+<tr><th scope="row">Urdu</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.821917808219178" height="8" fill="currentColor"></rect></svg><span class="bar-number">2</span></td><td>0</td><td>2</td><td>0.00%</td></tr>
+<tr class="total"><th scope="row">Total</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">292</span></td><td>1</td><td>291</td><td>0.34%</td></tr>
 </tbody></table></div>
     </section>
     </div>
-    <div class="comparison-note"><p>A book counts once if any tested text was labeled AI-generated. Bars show sample size. Chinese accounts for 66.7% of words. These figures describe the sample only.</p></div>
+    <div class="comparison-note"><p>A book counts once if Pangram flagged any of its text. Chinese accounts for 66.7% of the words tested.</p></div>
     <section class="benchmark-section" aria-labelledby="s3">
-      <h2 id="s3"><span>03</span>OCR corrections and retest</h2>
+      <h2 id="s3"><span>03</span>OCR corrections and retests</h2>
       <h3>Corporate Reporting · flagged words by PDF page</h3>
       <div class="legend"><span>Original OCR</span>   <strong>Image-checked transcription</strong></div>
-      <div class="pair" role="img" aria-label="PDF pp. 126–128, flagged before OCR correction 72 words, after correction 0 words."><b>pp. 126–128</b><div><div class="track"><div style="width:90.00%"></div><strong>72</strong></div><div class="track after"><strong>0</strong></div></div></div>
-      <div class="pair" role="img" aria-label="PDF pp. 220–222, flagged before OCR correction 37 words, after correction 0 words."><b>pp. 220–222</b><div><div class="track"><div style="width:46.25%"></div><strong>37</strong></div><div class="track after"><strong>0</strong></div></div></div>
+      <div class="pair" role="img" aria-label="PDF pp. 126–128, flagged before OCR correction 72 words, after correction 0 words."><b>pp. 126–128</b><div><div class="track"><div style="width:90.00%"></div><strong>72</strong></div><div class="track after"><div style="width:0.00%"></div><strong>0</strong></div></div></div>
+      <div class="pair" role="img" aria-label="PDF pp. 220–222, flagged before OCR correction 37 words, after correction 0 words."><b>pp. 220–222</b><div><div class="track"><div style="width:46.25%"></div><strong>37</strong></div><div class="track after"><div style="width:0.00%"></div><strong>0</strong></div></div></div>
       <div class="sheet" tabindex="0" role="region" aria-label="Ocr before after"><table aria-label="ocr before after"><thead>
 <tr><th scope="col">PDF pages</th><th scope="col">Original words</th><th scope="col">Flagged</th><th scope="col">Rechecked words</th><th scope="col">Flagged after</th></tr>
 </thead><tbody>
 <tr><th scope="row">126–128</th><td>983</td><td>72</td><td>1,081</td><td>0</td></tr>
-<tr><th scope="row">220–222</th><td>966</td><td>37</td><td>1,096</td><td>0</td></tr><tr class="total"><th scope="row">Total</th><td>1,949</td><td>109</td><td>2,177</td><td>0</td></tr>
+<tr><th scope="row">220–222</th><td>966</td><td>37</td><td>1,096</td><td>0</td></tr>
+<tr class="total"><th scope="row">Total</th><td>1,949</td><td>109</td><td>2,177</td><td>0</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="ocr-before-after.csv" href="/data/pangram/tables/ocr-before-after.csv" aria-label="Download ocr before after CSV">CSV ↓</a></div>
-      <p>Tesseract 5.3.4 and direct image review found missing prose and recognition errors. Restoring the text added 228 words on balance. The two reruns are separate from the original totals. This comparison cannot establish which change affected the verdicts.</p>
-
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added 228 words in total. Only the two flagged submissions were retested, so the comparison cannot isolate the effect of any one edit.</p>
 <details>
-<summary>Five detector segments · exact word boundaries</summary><div class="sheet" tabindex="0" role="region" aria-label="Flagged spans"><table aria-label="flagged spans"><thead>
+<summary>Flagged segments by word position</summary><div class="sheet" tabindex="0" role="region" aria-label="Flagged spans"><table aria-label="flagged spans"><thead>
 <tr><th scope="col">Book</th><th scope="col">First PDF page of input</th><th scope="col">Window</th><th scope="col">Confidence</th><th scope="col">First word</th><th scope="col">Last word</th><th scope="col">ICU words</th><th scope="col">API words</th></tr>
 </thead><tbody>
 <tr><th scope="row">B13</th><td>126</td><td>2</td><td>High</td><td>912</td><td>924</td><td>13</td><td>13</td></tr>
@@ -190,9 +229,9 @@
 <tr><th scope="row">B13</th><td>126</td><td>4</td><td>Low</td><td>980</td><td>983</td><td>4</td><td>4</td></tr>
 <tr><th scope="row">B13</th><td>220</td><td>4</td><td>Medium</td><td>930</td><td>950</td><td>21</td><td>21</td></tr>
 <tr><th scope="row">B13</th><td>220</td><td>5</td><td>High</td><td>951</td><td>966</td><td>16</td><td>16</td></tr>
-</tbody></table></div><div class="dl"><a download="flagged-spans.csv" href="/data/pangram/tables/flagged-spans.csv" aria-label="Download flagged spans CSV">CSV ↓</a></div><p>Word positions are one-based within each input. The study counts words with ICU 74. Pangram reports 110 words in the same five windows. One window contains 55 ICU words and 56 API words. Neither count uses the model’s estimated AI fraction.</p>
+</tbody></table></div><div class="dl"><a download="flagged-spans.csv" href="/data/pangram/tables/flagged-spans.csv" aria-label="Download flagged spans CSV">CSV ↓</a></div><p>Word positions start at 1 in each submission. ICU 74 counts 109 words in the flagged segments. Pangram counts 110. The difference is in the segment with 55 ICU words and 56 Pangram words.</p>
 </details>
-      <h3>Sensitivity to transcription and scoring coverage</h3>
+      <h3>Results by exclusion rule</h3>
       <div class="sheet" tabindex="0" role="region" aria-label="Word sensitivity"><table aria-label="word sensitivity"><thead>
 <tr><th scope="col">Included text</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
 </thead><tbody>
@@ -202,8 +241,8 @@
 <tr><th scope="row">Earlier samples without review flags</th><td>42</td><td>3,274,987</td><td>109</td><td>0.00333%</td><td>33.28</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="word-sensitivity.csv" href="/data/pangram/tables/word-sensitivity.csv" aria-label="Download word sensitivity CSV">CSV ↓</a></div>
-      <p>¹ Returned text and scoring windows match after removing whitespace, control and format characters. 78 inputs totaling 71,264 words fail this check. Each filter applies separately.</p>
-      <p>Book-clustered 95% bootstrap interval · 0.00–39.98 flagged words per million. With every flag in one book, the interval is sensitive to that single title. The sample cannot support a population-wide error rate.</p>
+      <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. 78 submissions (71,264 words) differed. Each row applies one filter to the full sample.</p>
+      <p>The 95% intervals use 10,000 samples of whole books drawn with replacement. All flags came from one book. The interval describes this sample only.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Book cluster intervals"><table aria-label="book cluster intervals"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Estimate</th><th scope="col">95% lower</th><th scope="col">95% upper</th></tr>
 </thead><tbody>
@@ -212,7 +251,7 @@
 <tr><th scope="row">Books flagged (%)</th><td>0.342</td><td>0.000</td><td>1.027</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="book-cluster-intervals.csv" href="/data/pangram/tables/book-cluster-intervals.csv" aria-label="Download book cluster intervals CSV">CSV ↓</a></div>
-      <p>Equal book weight averages each book’s flagged share, regardless of how many words were tested. The book flag rate counts books with at least one generated segment.</p>
+      <p>Equal weighting gives each book the same weight regardless of length. The estimate is the mean of the flagged percentages for individual books.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Word summary"><table aria-label="word summary"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Value</th></tr>
 </thead><tbody>
@@ -227,28 +266,26 @@
 <tr><th scope="row">AI-assisted segments</th><td>0</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="word-summary.csv" href="/data/pangram/tables/word-summary.csv" aria-label="Download word summary CSV">CSV ↓</a></div>
-      <p>The prespecified endpoint was an entirely AI-generated input. None met it. The word-level analysis counts the exact spans labeled AI-generated within otherwise human-written text.</p>
-
+      <p>Pangram classified 0 of 9,825 submissions as entirely AI-generated. The 109 flagged words fall in 5 segments across 2 submissions.</p>
 <details>
-<summary>Detector classifications and original analysis by input</summary><div class="sheet" tabindex="0" role="region" aria-label="Sampling round"><table aria-label="sampling round"><thead>
+<summary>Classifications by sample</summary><div class="sheet" tabindex="0" role="region" aria-label="Sampling round"><table aria-label="sampling round"><thead>
 <tr><th scope="col">Round</th><th scope="col">Books</th><th scope="col">Passages</th><th scope="col">Words</th><th scope="col">Full</th><th scope="col">Partial</th><th scope="col">Assisted</th><th scope="col">Any generated</th></tr>
 </thead><tbody>
 <tr><th scope="row">Initial sample</th><td>57</td><td>4,232</td><td>3,856,297</td><td>0</td><td>2</td><td>0</td><td>0.047%</td></tr>
 <tr><th scope="row">Chinese expansion</th><td>67</td><td>4,304</td><td>3,916,873</td><td>0</td><td>0</td><td>0</td><td>0.000%</td></tr>
 <tr><th scope="row">Multilingual extension</th><td>168</td><td>1,289</td><td>1,094,256</td><td>0</td><td>0</td><td>0</td><td>0.000%</td></tr>
 <tr><th scope="row">Combined</th><td>292</td><td>9,825</td><td>8,867,426</td><td>0</td><td>2</td><td>0</td><td>0.020%</td></tr>
-</tbody></table></div><div class="dl"><a download="sampling-round.csv" href="/data/pangram/tables/sampling-round.csv" aria-label="Download sampling round CSV">CSV ↓</a></div><p>The pooled rate describes this sample only. Partial and assisted flags can overlap.</p>
+</tbody></table></div><div class="dl"><a download="sampling-round.csv" href="/data/pangram/tables/sampling-round.csv" aria-label="Download sampling round CSV">CSV ↓</a></div><p>A submission can contain both AI-generated and AI-assisted text.</p>
 </details>
-
 <details>
-<summary>Initial and Chinese samples · retrospective checks</summary><h3>Source quality · sensitivity analysis</h3><div class="sheet" tabindex="0" role="region" aria-label="Quality sensitivity"><table aria-label="quality sensitivity"><thead>
+<summary>Source checks after scoring</summary><h3>Initial and Chinese samples</h3><div class="sheet" tabindex="0" role="region" aria-label="Quality sensitivity"><table aria-label="quality sensitivity"><thead>
 <tr><th scope="col">Sample</th><th scope="col">Books</th><th scope="col">Passages</th><th scope="col">Words</th><th scope="col">Full</th><th scope="col">Partial</th><th scope="col">Assisted</th><th scope="col">Any generated</th></tr>
 </thead><tbody>
 <tr><th scope="row">As submitted</th><td>124</td><td>8,536</td><td>7,773,170</td><td>0</td><td>2</td><td>0</td><td>0.023%</td></tr>
 <tr><th scope="row">Books with observed issues</th><td>19</td><td>1,834</td><td>1,697,905</td><td>0</td><td>0</td><td>0</td><td>0.000%</td></tr>
 <tr><th scope="row">Excluding those books</th><td>105</td><td>6,702</td><td>6,075,265</td><td>0</td><td>2</td><td>0</td><td>0.030%</td></tr>
 <tr><th scope="row">No retrospective screen flag</th><td>42</td><td>3,600</td><td>3,274,987</td><td>0</td><td>2</td><td>0</td><td>0.056%</td></tr>
-</tbody></table></div><div class="dl"><a download="quality-sensitivity.csv" href="/data/pangram/tables/quality-sensitivity.csv" aria-label="Download quality sensitivity CSV">CSV ↓</a></div><p>These exclusions were defined after scoring. Every original verdict remains in the as-submitted tables. No screen flag means the sampled checks raised none of the listed issues. Errors can remain on any page.</p>
+</tbody></table></div><div class="dl"><a download="quality-sensitivity.csv" href="/data/pangram/tables/quality-sensitivity.csv" aria-label="Download quality sensitivity CSV">CSV ↓</a></div><p>These checks cover the first two samples. The original results include all 19 books with documented defects.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Quality coverage"><table aria-label="quality coverage"><thead>
 <tr><th scope="col">Round</th><th scope="col">Books</th><th scope="col">Flagged books</th><th scope="col">Pages used</th><th scope="col">Pages sampled</th><th scope="col">Coverage</th><th scope="col">Passages touching a sample</th><th scope="col">Passages with control or invalid codes</th><th scope="col">Returned text mismatch</th></tr>
 </thead><tbody>
@@ -276,9 +313,11 @@
 <tr><th scope="row">C0475</th><td>5</td><td>Contributor list</td><td>113</td><td>99,966</td></tr>
 <tr><th scope="row">C0490</th><td>276</td><td>Punctuation rendered as Han characters</td><td>132</td><td>128,893</td></tr>
 <tr><th scope="row">C0524</th><td>323</td><td>Table fragments</td><td>150</td><td>125,911</td></tr>
-</tbody></table></div><div class="dl"><a download="quality-defects.csv" href="/data/pangram/tables/quality-defects.csv" aria-label="Download quality defects CSV">CSV ↓</a></div><p>Visual review covered one image excerpt per book in the first 50 expansion books from the sampled pages used in submissions, selecting the highest disagreement in each book. Additional pages were examined for specific issues. Counts cover the whole book. An observed issue can be confined to a single passage.</p>
+</tbody></table></div><div class="dl"><a download="quality-defects.csv" href="/data/pangram/tables/quality-defects.csv" aria-label="Download quality defects CSV">CSV ↓</a></div><p>For each of the first 50 Chinese books, the image review covered the sampled page with the greatest OCR disagreement among pages submitted. A single defect put the entire book in the affected group.</p>
 <details>
-<summary>Quality checks by book and passage</summary><p>A book is flagged for a documented defect, fewer than three sampled source pages used, median page disagreement above 15%, any page above 40%, any control, format, private, unassigned or replacement character other than CR, LF and tab, a Chinese expansion passage with fewer than four 。！？ marks, or a returned text mismatch. The comparison ignores whitespace and Unicode controls and format characters. Expansion checks also compare concatenated scoring windows. Sample counts measure overlap with original page checks. They exclude later rechecks. Disagreement includes mistakes by the independent reader and differences in layout.</p>
+<summary>Quality checks by book and passage</summary><p>A book qualified for review if it had a documented defect, fewer than three sampled pages in the submissions, median page disagreement above 15%, or any page above 40%.</p>
+<p>Other triggers included a mismatch in the returned text, fewer than four sentence endings (。！？) in a Chinese submission, or a control, format, private-use, unassigned or replacement character. Tabs and line breaks were exempt.</p>
+<p>Text comparisons ignored whitespace, Unicode controls and format characters. The Chinese checks also compared the joined scoring windows. Coverage counts include the original page sample only.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Quality books"><table aria-label="quality books"><thead>
 <tr><th scope="col">Book</th><th scope="col">Passages</th><th scope="col">Words</th><th scope="col">Pages</th><th scope="col">Sampled</th><th scope="col">Passages touching sample</th><th scope="col">Median disagreement</th><th scope="col">With codes</th><th scope="col">Mismatch</th><th scope="col">Screen</th></tr>
 </thead><tbody>
@@ -418,10 +457,10 @@
 <tr><th scope="row">6</th><td>suspicious</td><td>52.94%</td><td>20.59%</td></tr>
 <tr><th scope="row">252</th><td>suspicious</td><td>24.24%</td><td>3.03%</td></tr>
 <tr><th scope="row">138</th><td>suspicious</td><td>100.00%</td><td>100.00%</td></tr>
-</tbody></table></div><div class="dl"><a download="c0474-font-recovery.csv" href="/data/pangram/tables/c0474-font-recovery.csv" aria-label="Download c0474 font recovery CSV">CSV ↓</a></div><p>C0474. Embedded TrueType character maps restored missing Unicode mappings in a separate extraction. The table covers originally sampled pages with text in both the old layer and Tesseract. No revised passage was sent.</p>
+</tbody></table></div><div class="dl"><a download="c0474-font-recovery.csv" href="/data/pangram/tables/c0474-font-recovery.csv" aria-label="Download c0474 font recovery CSV">CSV ↓</a></div><p>For C0474, embedded TrueType character maps supplied the missing Unicode mappings. The comparison covers pages with text in both the original layer and Tesseract. The new extraction stayed out of the submissions.</p>
 </details>
 <details>
-<summary>Image excerpts inspected · Chinese expansion</summary><div class="sheet" tabindex="0" role="region" aria-label="Visual sample"><table aria-label="visual sample"><thead>
+<summary>Image checks by Chinese book</summary><div class="sheet" tabindex="0" role="region" aria-label="Visual sample"><table aria-label="visual sample"><thead>
 <tr><th scope="col">Book</th><th scope="col">PDF page</th><th scope="col">Original sample</th><th scope="col">Full-page disagreement</th></tr>
 </thead><tbody>
 <tr><th scope="row">C0001</th><td>82</td><td>suspicious</td><td>18.40%</td></tr>
@@ -474,11 +513,10 @@
 <tr><th scope="row">C0490</th><td>323</td><td>suspicious</td><td>68.75%</td></tr>
 <tr><th scope="row">C0524</th><td>323</td><td>ordinary</td><td>37.84%</td></tr>
 <tr><th scope="row">C0566</th><td>49</td><td>suspicious</td><td>61.54%</td></tr>
-</tbody></table></div><div class="dl"><a download="visual-sample.csv" href="/data/pangram/tables/visual-sample.csv" aria-label="Download visual sample CSV">CSV ↓</a></div><p>Each excerpt starts 42 pixels from the top of a page scaled to fit 390 × 600 pixels. Height 175 pixels. The page comparison uses the entire extraction. These targeted excerpts cannot estimate an OCR error rate.</p>
+</tbody></table></div><div class="dl"><a download="visual-sample.csv" href="/data/pangram/tables/visual-sample.csv" aria-label="Download visual sample CSV">CSV ↓</a></div><p>The crops start 42 pixels from the top of each page, scaled to fit 390 × 600 pixels, and extend 175 pixels down. Disagreement uses the full page. The crops were selected for high disagreement.</p>
 </details></details>
-
 <details>
-<summary>Chinese OCR, recovery and sampling frame</summary><h3>Chinese OCR recovery</h3><div class="sheet" tabindex="0" role="region" aria-label="Screen diagnosis"><table aria-label="screen diagnosis"><thead>
+<summary>Chinese OCR and book selection</summary><h3>Chinese OCR recovery</h3><div class="sheet" tabindex="0" role="region" aria-label="Screen diagnosis"><table aria-label="screen diagnosis"><thead>
 <tr><th scope="col">Extraction</th><th scope="col">Candidates</th><th scope="col">Submitted</th><th scope="col">Page mismatch</th><th scope="col">Omission flag</th><th scope="col">Mixed pages</th></tr>
 </thead><tbody>
 <tr><th scope="row">C0018</th><td>108</td><td>16</td><td>76</td><td>39</td><td>70</td></tr>
@@ -504,7 +542,7 @@
 <tr><th scope="row">R0474</th><td>90</td><td>6</td><td>80</td><td>60</td><td>30</td></tr>
 <tr><th scope="row">R0490</th><td>92</td><td>0</td><td>92</td><td>91</td><td>0</td></tr>
 <tr><th scope="row">R0581</th><td>52</td><td>5</td><td>41</td><td>15</td><td>41</td></tr>
-</tbody></table></div><div class="dl"><a download="screen-diagnosis.csv" href="/data/pangram/tables/screen-diagnosis.csv" aria-label="Download screen diagnosis CSV">CSV ↓</a></div><p>Initial screen · 20 books · 23 extractions · 56 of 1,981 candidates submitted (2.83%). Flags overlap. An entire candidate failed if one page exceeded 3.8% Han or 8.5% full-text disagreement. The omission rule counted excluded blocks of five words or more, including numeric prose. A candidate can contain both passing and failing pages.</p>
+</tbody></table></div><div class="dl"><a download="screen-diagnosis.csv" href="/data/pangram/tables/screen-diagnosis.csv" aria-label="Download screen diagnosis CSV">CSV ↓</a></div><p>Of 1,981 candidate passages from 23 extractions of 20 books, 56 passed the first screen (2.83%). A single page above 3.8% disagreement on Han characters or 8.5% on all text excluded the passage. The omission check counted skipped blocks of at least five words, including numeric prose. Reasons overlap.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Body checks"><table aria-label="body checks"><thead>
 <tr><th scope="col">Extraction</th><th scope="col">Paired pages</th><th scope="col">Median Han disagreement (%)</th><th scope="col">Body only (%)</th></tr>
 </thead><tbody>
@@ -573,7 +611,7 @@
 <tr><th scope="row">R0474</th><td>25</td><td>80.61</td><td>1.77</td></tr>
 <tr><th scope="row">R0490</th><td>2</td><td>54.47</td><td>18.8</td></tr>
 <tr><th scope="row">R0581</th><td>184</td><td>2.11</td><td>0.79</td></tr>
-</tbody></table></div><div class="dl"><a download="body-checks.csv" href="/data/pangram/tables/body-checks.csv" aria-label="Download body checks CSV">CSV ↓</a></div><p>Same pages, two OCR comparisons. Disagreement between engines measures consistency. Both can misread a glyph. The vertical traditional Chinese volume C0053 requires separate review.</p>
+</tbody></table></div><div class="dl"><a download="body-checks.csv" href="/data/pangram/tables/body-checks.csv" aria-label="Download body checks CSV">CSV ↓</a></div><p>Both comparisons use the same pages. Two engines may make the same error. C0053 uses vertical traditional Chinese.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Block retry"><table aria-label="block retry"><thead>
 <tr><th scope="col">Source</th><th scope="col">Pages revisited</th><th scope="col">Prose blocks</th><th scope="col">Within OCR limits</th></tr>
 </thead><tbody>
@@ -615,7 +653,7 @@
 <tr><th scope="row">R0474</th><td>20</td><td>67</td><td>45</td></tr>
 <tr><th scope="row">R0490</th><td>2</td><td>3</td><td>0</td></tr>
 <tr><th scope="row">R0581</th><td>27</td><td>38</td><td>31</td></tr>
-</tbody></table></div><div class="dl"><a download="block-retry.csv" href="/data/pangram/tables/block-retry.csv" aria-label="Download block retry CSV">CSV ↓</a></div><p>Diagnostic only. Pages failing the body check are split at gaps, overlapping lines, captions and short labels. Tesseract chi_sim tessdata_best PSM 6 rereads blocks of at least three lines and 65 Han characters at 2,400 px. Limits · 3.8% Han and 5.5% adjusted disagreement. No automatic submissions from this test.</p>
+</tbody></table></div><div class="dl"><a download="block-retry.csv" href="/data/pangram/tables/block-retry.csv" aria-label="Download block retry CSV">CSV ↓</a></div><p>For this check, gaps, overlaps, captions and short labels split a page into blocks. Tesseract chi_sim (tessdata_best, PSM 6, 2,400 px) reread blocks of at least three lines and 65 Han characters. The limits were 3.8% Han and 5.5% adjusted disagreement. Passing a block did not trigger a submission.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Page reasons"><table aria-label="page reasons"><thead>
 <tr><th scope="col">Initial body check · 20 books</th><th scope="col">Pages</th><th scope="col">Share</th></tr>
 </thead><tbody>
@@ -632,7 +670,7 @@
 <tr><th scope="row">structure</th><td>9</td><td>0.25%</td></tr>
 <tr><th scope="row">fragmented</th><td>7</td><td>0.19%</td></tr>
 <tr><th scope="row">no crop</th><td>2</td><td>0.06%</td></tr>
-</tbody></table></div><div class="dl"><a download="page-reasons.csv" href="/data/pangram/tables/page-reasons.csv" aria-label="Download page reasons CSV">CSV ↓</a></div><p>One candidate extraction per book, preferring a replacement when available in the initial screen. Each page counted once. Excludes pages from earlier original or replacement submissions. First failing condition only. Eligible pages still require continuous prose and passage checks.</p>
+</tbody></table></div><div class="dl"><a download="page-reasons.csv" href="/data/pangram/tables/page-reasons.csv" aria-label="Download page reasons CSV">CSV ↓</a></div><p>Each unused page counts once under its first exclusion reason. The screen used one extraction per book, preferring the replacement when available. The remaining pages still had to form continuous prose.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Ocr line test"><table aria-label="ocr line test"><thead>
 <tr><th scope="col">Sample</th><th scope="col">Reader</th><th scope="col">Lines</th><th scope="col">Han characters</th><th scope="col">Edits</th><th scope="col">Exact Han lines</th></tr>
 </thead><tbody>
@@ -642,8 +680,9 @@
 <tr><th scope="row">Disagreement pages</th><td>PP-OCRv5 mobile</td><td>25</td><td>569</td><td>3</td><td>22</td></tr>
 <tr><th scope="row">Disagreement pages</th><td>PP-OCRv6 small</td><td>25</td><td>569</td><td>0</td><td>25</td></tr>
 <tr><th scope="row">Disagreement pages</th><td>Tesseract chi_sim PSM 7</td><td>25</td><td>569</td><td>25</td><td>16</td></tr>
-</tbody></table></div><div class="dl"><a download="ocr-line-test.csv" href="/data/pangram/tables/ocr-line-test.csv" aria-label="Download ocr line test CSV">CSV ↓</a></div><p>Diagnostic sample · 8 books · 32 crops · 1 vertical crop excluded. Seed 3673. Sample favors pages with OCR disagreement. Reference read from the scans by Codex. One omitted 旧 restored after comparison and image recheck. Edit distances count Han characters only. Numbers, notation, punctuation and missing lines require separate review. PP-OCRv5 supplied the line boxes and original readings. PP-OCRv6 and Tesseract read new crops. These are related readings, with shared layout errors possible.</p>
-<p>R0020 · PDF pages 20–22 · 650 words. Direct image review confirmed four Han substitutions from the PP-OCRv6 rereading. Footnotes separated from the main text, note markers preserved. Original readings retained.</p>
+</tbody></table></div><div class="dl"><a download="ocr-line-test.csv" href="/data/pangram/tables/ocr-line-test.csv" aria-label="Download ocr line test CSV">CSV ↓</a></div><p>The comparison used 32 crops from eight books (seed 3673), with extra weight on OCR disagreements. One vertical crop was excluded. Codex transcribed the reference from the scans and restored one missing 旧 after rechecking the image.</p>
+<p>PP-OCRv5 supplied the line boxes and initial readings. PP-OCRv6 and Tesseract reread the crops. The distance counts Han characters only. Shared layout errors, punctuation, numbers and omitted lines need separate checks.</p>
+<p>R0020, PDF pages 20–22 (650 words). The scans confirmed four Han character changes proposed by PP-OCRv6. Footnote markers stayed in the text and the notes were kept separate.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Body recovery"><table aria-label="body recovery"><thead>
 <tr><th scope="col">Book</th><th scope="col">Earlier items</th><th scope="col">Added</th><th scope="col">New pages</th><th scope="col">Added words</th><th scope="col">Echo + windows match</th><th scope="col">Unclassified</th><th scope="col">Full</th><th scope="col">Partial</th><th scope="col">Assisted</th></tr>
 </thead><tbody>
@@ -670,9 +709,9 @@
 <tr><th scope="row">C0115</th><td>0</td><td>35</td><td>97</td><td>24,837</td><td>35</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">C0117</th><td>0</td><td>11</td><td>28</td><td>7,325</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">C0581</th><td>5</td><td>38</td><td>121</td><td>29,002</td><td>38</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
-</tbody></table></div><div class="dl"><a download="body-recovery.csv" href="/data/pangram/tables/body-recovery.csv" aria-label="Download body recovery CSV">CSV ↓</a></div><p>Additional results stay separate from primary estimates. Each recovered page is absent from all earlier requests for that book. Earlier items include replacement trials. Echo and scoring-window checks test API coverage.</p>
-<p>RapidOCR body lines in reading order, including numeric prose. Separate Tesseract chi_sim PSM 6 reading on body crops from 2,180 px renders. Automatic limits per page · 3.8% Han and 5.5% punctuation-adjusted disagreement · 2.5% mean Han per run · minimum line confidence 0.93 · mean 0.975. Vertical pages use chi_tra_vert PSM 5 for diagnosis only.</p>
-<p>Contiguous runs only. Up to five seeded random pages plus five highest-disagreement pages per batch receive another Tesseract reading with tessdata_best at 1,850 px. Limits · 4.5% Han and 8% adjusted text. Failed pages split runs. Image-verified exceptions and glyph corrections retain their original readings. No model rewrites prose.</p>
+</tbody></table></div><div class="dl"><a download="body-recovery.csv" href="/data/pangram/tables/body-recovery.csv" aria-label="Download body recovery CSV">CSV ↓</a></div><p>The recovery sample excludes pages from all earlier submissions for the same book. It is separate from the main estimates.</p>
+<p>RapidOCR supplied the body text, including numeric prose. Tesseract chi_sim (PSM 6) reread body crops at 2,180 px. The limits were 3.8% Han and 5.5% adjusted disagreement per page, with at most 2.5% mean Han disagreement per run. Minimum and mean line confidence had to reach 0.93 and 0.975. Vertical pages received a separate chi_tra_vert check (PSM 5).</p>
+<p>Tesseract tessdata_best reread up to five randomly selected pages and the five with the highest disagreement per batch at 1,850 px. Pages above 4.5% Han or 8% adjusted disagreement split the run. Exceptions and glyph corrections required a check against the scan.</p>
 <h3>Chinese sampling frame</h3><div class="sheet" tabindex="0" role="region" aria-label="S3 coverage"><table aria-label="s3 coverage"><thead>
 <tr><th scope="col">Dimension</th><th scope="col">Group</th><th scope="col">S3 titles</th><th scope="col">Primary titles</th><th scope="col">Any scored title count</th><th scope="col">Untested</th><th scope="col">S3 %</th><th scope="col">Primary %</th></tr>
 </thead><tbody>
@@ -718,7 +757,7 @@
 <tr><th scope="row">book_subtype</th><td>Unclassified</td><td>812</td><td>38</td><td>47</td><td>765</td><td>60.15</td><td>56.72</td></tr>
 <tr><th scope="row">book_subtype</th><td>Manual or practical guide</td><td>209</td><td>16</td><td>16</td><td>193</td><td>15.48</td><td>23.88</td></tr>
 <tr><th scope="row">book_subtype</th><td>Textbook or course material</td><td>329</td><td>13</td><td>14</td><td>315</td><td>24.37</td><td>19.4</td></tr>
-</tbody></table></div><div class="dl"><a download="s3-coverage.csv" href="/data/pangram/tables/s3-coverage.csv" aria-label="Download s3 coverage CSV">CSV ↓</a></div><p>All 1,350 titles in the supplied bucket carry Chinese language codes. Counts include each source book once. The broader count includes books represented only by replacement or recovery passages. Publication decade and subject follow the supplied catalog. Coverage of this collection cannot establish multilingual representativeness.</p>
+</tbody></table></div><div class="dl"><a download="s3-coverage.csv" href="/data/pangram/tables/s3-coverage.csv" aria-label="Download s3 coverage CSV">CSV ↓</a></div><p>The catalog lists 1,350 Chinese titles. Each book counts once. The broader count includes titles represented only in replacement or recovery tests. Subject and decade come from the catalog.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Prospective screen"><table aria-label="prospective screen"><thead>
 <tr><th scope="col">Book</th><th scope="col">Pages used</th><th scope="col">Compared</th><th scope="col">Candidates</th><th scope="col">Approved</th><th scope="col">Sent</th><th scope="col">Words</th><th scope="col">Review</th></tr>
 </thead><tbody>
@@ -860,8 +899,8 @@
 <tr><th scope="row">R0292</th><td>161</td><td>161</td><td>3</td><td>3</td></tr>
 <tr><th scope="row">R0474</th><td>78</td><td>0</td><td>6</td><td>6</td></tr>
 <tr><th scope="row">R0581</th><td>0</td><td>0</td><td>5</td><td>5</td></tr>
-</tbody></table></div><div class="dl"><a download="replacement-window-checks.csv" href="/data/pangram/tables/replacement-window-checks.csv" aria-label="Download replacement window checks CSV">CSV ↓</a></div><p>A match requires both returned text and concatenated scoring windows to reproduce the input after whitespace and control normalization. This tests API coverage. It cannot establish transcription accuracy.</p>
-<p>R denotes a new extraction. R0581 replaces an unsent candidate. Other replacement samples can share pages with the original submissions or replace held candidates. Replacement rows stay outside the pooled primary estimates. Page overlap does not establish identical passage boundaries.</p>
+</tbody></table></div><div class="dl"><a download="replacement-window-checks.csv" href="/data/pangram/tables/replacement-window-checks.csv" aria-label="Download replacement window checks CSV">CSV ↓</a></div><p>The returned text and the joined scoring windows must both reproduce the submission after removing whitespace and Unicode control and format characters.</p>
+<p>IDs beginning with R identify new extractions. R0581 replaced an unsent candidate. Other replacements may overlap earlier submissions. Replacement results are excluded from the main estimates.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Retranscription"><table aria-label="retranscription"><thead>
 <tr><th scope="col">Book</th><th scope="col">Compared pages</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Lower disagreement</th><th scope="col">。 before</th><th scope="col">。 after</th><th scope="col">。 Tesseract</th></tr>
 </thead><tbody>
@@ -884,19 +923,20 @@
 <tr><th scope="row">C0474</th><td>162</td><td>66.63%</td><td>54.62%</td><td>162</td><td>2,710</td><td>2,678</td><td>2,262</td></tr>
 <tr><th scope="row">C0490</th><td>352</td><td>49.10%</td><td>39.22%</td><td>348</td><td>0</td><td>3,524</td><td>2,677</td></tr>
 <tr><th scope="row">C0581</th><td>204</td><td>11.98%</td><td>5.26%</td><td>204</td><td>0</td><td>1,385</td><td>1,277</td></tr>
-</tbody></table></div><div class="dl"><a download="retranscription.csv" href="/data/pangram/tables/retranscription.csv" aria-label="Download retranscription CSV">CSV ↓</a></div><p>Medians compare nonempty full-page readings against the same Tesseract output. The final three columns count Chinese full stops. Paired pages include held passages.</p>
+</tbody></table></div><div class="dl"><a download="retranscription.csv" href="/data/pangram/tables/retranscription.csv" aria-label="Download retranscription CSV">CSV ↓</a></div><p>Both medians use the same Tesseract reading of each nonempty page. The last three columns count Chinese full stops. Some pages also appear in passages withheld from testing.</p>
 <div class="sheet" tabindex="0" role="region" aria-label="Font vs rapid"><table aria-label="font vs rapid"><thead>
 <tr><th scope="col">Book</th><th scope="col">Pages ≥250 Han</th><th scope="col">Han exact</th><th scope="col">Han &lt;1% difference</th><th scope="col">Median before</th><th scope="col">Median after</th></tr>
 </thead><tbody>
 <tr><th scope="row">C0474</th><td>177</td><td>104</td><td>170</td><td>23.39%</td><td>0.00%</td></tr>
-</tbody></table></div><div class="dl"><a download="font-vs-rapid.csv" href="/data/pangram/tables/font-vs-rapid.csv" aria-label="Download font vs rapid CSV">CSV ↓</a></div><p>RapidOCR compared with the original text layer and the extraction using recovered font mappings. For secondary submissions restrict C0474 to pages 18–206 with ≤1% Han and ≤2.5% full disagreement against the restored layer, in addition to ordinary image checks.</p>
+</tbody></table></div><div class="dl"><a download="font-vs-rapid.csv" href="/data/pangram/tables/font-vs-rapid.csv" aria-label="Download font vs rapid CSV">CSV ↓</a></div><p>The C0474 follow-up covered pages 18–206. RapidOCR had to agree with the restored text layer within 1% for Han characters and 2.5% for all text, in addition to the image checks.</p>
 <details>
-<summary>Prospective checks for new Chinese passages</summary><p>Identify the body page range and exclude front matter, contents and running headers before approval. Each proposed passage must match the extracted blocks and exact offsets. Each contributing page requires a second reading with Tesseract chi_sim+eng at up to 1,850 pixels on the long edge and 4× scale. Remove whitespace and divide character edit distance by the longer reading. Hold passages with any missing comparison, disagreement above 15%, unembedded font alert, line confidence below 0.93, control or invalid code, fewer than four sentence-ending marks or a contents, bibliography or leader marker. See sourcecheck.py for exact patterns.</p>
-<p>Review the five highest-disagreement remaining pages and five randomly selected remaining pages per book, allowing overlap and using seed 3673 plus book number. Check prose, punctuation, omissions and reading order. A book with any missing page comparison cannot be approved. Approval records bind the accepted passage IDs to the PDF, extraction and comparison hashes. These rules were introduced after the initial expansion submissions.</p>
-<p>C0043 used visual inspection of the selected page sample and an additional 7% disagreement ceiling. Subsequent automated checks use an 8.5% full-page ceiling, 3.8% Han-only ceiling per page and 2.5% mean Han disagreement per passage. They also screen omissions, layout, character substitutions, nonprose and line confidence. Restricted body range starts at the later of page 12 or 5% and excludes at least the last three pages or 2.5%.</p>
-<p>For C0474, the initial Tesseract reading showed broken line order. An additional reading on 46 candidate pages uses chi_sim with page segmentation mode 6 at 2,400 pixels. Both readings are preserved. The automated sample repeats Tesseract on a separate render at up to 2,250 pixels with page segmentation mode 6. Pages above 4.5% Han or 9.5% full disagreement are removed with all overlapping passages and the sample is recomputed. These are automated OCR comparisons. C0474 received visual excerpt checks on 13 distinct pages, including 20, 22, 23, 28, 29, 32, 43, 111, 113, 158, 159, 190 and 191. C0581 also received direct image checks on pages 14, 26, 36, 46 and 59 and ten excerpts. Pages 14, 26 and 36 were held. The unusual wording on page 46 matches the printed page. Only explicitly identified visual samples received direct image inspection. Re-extractions use RapidOCR PP-OCRv5 on a separate render at up to 2,150 pixels. Original readings and decisions are retained.</p>
+<summary>Chinese screening rules after the first submissions</summary><p>The screen excluded front matter, contents and running headers, then checked the text and offsets against the extracted blocks. Tesseract chi_sim+eng reread every contributing page at up to 1,850 px on the long edge and 4× scale. Disagreement equals character edit distance divided by the longer reading after removing whitespace.</p>
+<p>Exclusions included missing comparisons, disagreement above 15%, unembedded fonts, line confidence below 0.93, invalid characters, fewer than four sentence endings, and markers for contents, bibliographies or dot leaders. The patterns are in sourcecheck.py.</p>
+<p>Each book required complete comparisons. Checks for prose, punctuation, omissions and reading order covered the five worst remaining pages and five random pages per book (seed 3673 plus book number, overlap allowed). The record links accepted IDs to hashes of the PDF, extraction and comparisons.</p>
+<p>C0043 had a 7% disagreement limit and a visual check. Later screens used 8.5% for full text, 3.8% for Han characters per page and 2.5% for Han characters per passage. They also checked layout, omissions, substitutions and line confidence. The body began at page 12 or 5%, whichever came later. The last three pages or 2.5%, whichever was longer, were excluded.</p>
+<p>Tesseract initially misordered lines in C0474. A second reading covered 46 pages (chi_sim, PSM 6, 2,400 px). Sample checks used a separate render at up to 2,250 px with PSM 6. Pages above 4.5% Han or 9.5% full disagreement and their overlapping passages were removed before resampling.</p>
+<p>Image checks covered C0474 pages 20, 22, 23, 28, 29, 32, 43, 111, 113, 158, 159, 190 and 191. C0581 had ten crop checks plus pages 14, 26, 36, 46 and 59. The first three pages were withheld. Page 46 matched the print. Re-extractions used RapidOCR PP-OCRv5 at up to 2,150 px.</p>
 </details></details>
-
 <details>
 <summary>Original classification rules and weighting</summary><h3>Original classifications</h3><div class="sheet" tabindex="0" role="region" aria-label="Classifications"><table aria-label="classifications"><thead>
 <tr><th scope="col">Classification</th><th scope="col">Passages</th><th scope="col">Passage rate</th><th scope="col">Books affected</th></tr>
@@ -919,7 +959,7 @@
 <tr><th scope="row">Any generated segment</th><td>Passage</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H41.66079008772359" stroke="currentColor" stroke-width="3"></path><circle cx="14.213740458015266" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.020%</span></td><td>0.000%–0.066%</td></tr>
 <tr><th scope="row">Any generated segment</th><td>Book</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H11.707690648258009" stroke="currentColor" stroke-width="3"></path><circle cx="5.2358968827526695" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.005%</span></td><td>0.000%–0.016%</td></tr>
 <tr><th scope="row">Any generated segment</th><td>Word</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H44.895442611210605" stroke="currentColor" stroke-width="3"></path><circle cx="15.187592430994068" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.022%</span></td><td>0.000%–0.071%</td></tr>
-</tbody></table></div><div class="dl"><a download="weighting.csv" href="/data/pangram/tables/weighting.csv" aria-label="Download weighting CSV">CSV ↓</a></div><p>Scale 0–0.200%. Intervals resample whole books 10,000 times. With no events, the bootstrap cannot estimate an upper bound.</p>
+</tbody></table></div><div class="dl"><a download="weighting.csv" href="/data/pangram/tables/weighting.csv" aria-label="Download weighting CSV">CSV ↓</a></div><p>Scale 0–0.200%. With zero events, every bootstrap sample also gives zero.</p>
 <h3>OCR rechecks · model scores</h3><div class="sheet" tabindex="0" role="region" aria-label="Rechecks"><table aria-label="rechecks" style="--number-width:1ch"><thead>
 <tr><th scope="col">PDF pages</th><th scope="col">Text</th><th scope="col">Words</th><th scope="col">Edits</th><th scope="col">AI segments</th><th scope="col">AI fraction</th></tr>
 </thead><tbody>
@@ -927,13 +967,12 @@
 <tr><th scope="row">126–128</th><td>Corrected</td><td>1,081</td><td>11</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">0</span></td><td>&lt;0.001%</td></tr>
 <tr><th scope="row">220–222</th><td>Original</td><td>966</td><td>0</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="80.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">2</span></td><td>3.704%</td></tr>
 <tr><th scope="row">220–222</th><td>Corrected</td><td>1,096</td><td>26</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">0</span></td><td>&lt;0.001%</td></tr>
-</tbody></table></div><div class="dl"><a download="rechecks.csv" href="/data/pangram/tables/rechecks.csv" aria-label="Download rechecks CSV">CSV ↓</a></div><p>Tesseract 5.3.4 and image review identified omitted prose and recognition errors. Both corrected headlines were “Human Written.” Only flagged passages were rerun, so this comparison cannot isolate an OCR effect.</p>
+</tbody></table></div><div class="dl"><a download="rechecks.csv" href="/data/pangram/tables/rechecks.csv" aria-label="Download rechecks CSV">CSV ↓</a></div><p>Pangram returned “Human Written” on both corrected submissions.</p>
 </details>
     </section>
     <section class="benchmark-section" aria-labelledby="s4">
       <h2 id="s4"><span>04</span>Word counts by subgroup</h2>
-      <p>Bars show word counts. Rates count words inside AI-generated segments. Book totals can overlap across extraction methods.</p>
-
+      <p>Bars show words tested. A book can contribute text from more than one extraction method.</p>
 <details>
 <summary>Extraction method</summary><div class="sheet" tabindex="0" role="region" aria-label="Method"><table aria-label="method" style="--number-width:9ch"><thead>
 <tr><th scope="col">Extraction method</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -949,7 +988,6 @@
 <tr><th scope="row">reflowed OCR suspected</th><td>2</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="8.141289846888323" height="8" fill="currentColor"></rect></svg><span class="bar-number">275,122</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">vision-corrected</th><td>8</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.29307483459549566" height="8" fill="currentColor"></rect></svg><span class="bar-number">9,904</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 </tbody></table></div><div class="dl"><a download="method.csv" href="/data/pangram/tables/method.csv" aria-label="Download method CSV">CSV ↓</a></div></details>
-
 <details>
 <summary>Genre</summary><div class="sheet" tabindex="0" role="region" aria-label="Genre"><table aria-label="genre" style="--number-width:9ch"><thead>
 <tr><th scope="col">Genre</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -963,7 +1001,6 @@
 <tr><th scope="row">textbook</th><td>36</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="61.50068244377257" height="8" fill="currentColor"></rect></svg><span class="bar-number">1,684,086</span></td><td>109</td><td>0.00647%</td><td>64.72</td></tr>
 <tr><th scope="row">unclassified</th><td>172</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">3,285,985</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 </tbody></table></div><div class="dl"><a download="genre.csv" href="/data/pangram/tables/genre.csv" aria-label="Download genre CSV">CSV ↓</a></div></details>
-
 <details>
 <summary>Publication decade</summary><div class="sheet" tabindex="0" role="region" aria-label="Sample_decade"><table aria-label="sample_decade" style="--number-width:9ch"><thead>
 <tr><th scope="col">Publication decade</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -974,16 +1011,14 @@
 <tr><th scope="row">2000s</th><td>67</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="101.05176313863078" height="8" fill="currentColor"></rect></svg><span class="bar-number">2,553,797</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">2010s</th><td>64</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">3,032,660</span></td><td>109</td><td>0.00359%</td><td>35.94</td></tr>
 <tr><th scope="row">2020</th><td>23</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="8.477429055680492" height="8" fill="currentColor"></rect></svg><span class="bar-number">214,243</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
-</tbody></table></div><div class="dl"><a download="sample_decade.csv" href="/data/pangram/tables/sample_decade.csv" aria-label="Download sample decade CSV">CSV ↓</a></div></details>
-
+</tbody></table></div><div class="dl"><a download="sample_decade.csv" href="/data/pangram/tables/sample_decade.csv" aria-label="Download sample_decade CSV">CSV ↓</a></div></details>
 <details>
 <summary>Sampling period</summary><div class="sheet" tabindex="0" role="region" aria-label="Sample_period"><table aria-label="sample_period" style="--number-width:9ch"><thead>
 <tr><th scope="col">Sampling period</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
 </thead><tbody>
 <tr><th scope="row">1970–1994</th><td>127</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="56.987024003472904" height="8" fill="currentColor"></rect></svg><span class="bar-number">2,855,171</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">1995–2020</th><td>165</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="120.0" height="8" fill="currentColor"></rect></svg><span class="bar-number">6,012,255</span></td><td>109</td><td>0.00181%</td><td>18.13</td></tr>
-</tbody></table></div><div class="dl"><a download="sample_period.csv" href="/data/pangram/tables/sample_period.csv" aria-label="Download sample period CSV">CSV ↓</a></div></details>
-
+</tbody></table></div><div class="dl"><a download="sample_period.csv" href="/data/pangram/tables/sample_period.csv" aria-label="Download sample_period CSV">CSV ↓</a></div></details>
 <details>
 <summary>Publication year</summary><div class="sheet" tabindex="0" role="region" aria-label="Sample_year"><table aria-label="sample_year" style="--number-width:7ch"><thead>
 <tr><th scope="col">Publication year</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -1039,8 +1074,7 @@
 <tr><th scope="row">2018</th><td>4</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="6.1746187507753065" height="8" fill="currentColor"></rect></svg><span class="bar-number">51,020</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">2019</th><td>7</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="47.77753461019845" height="8" fill="currentColor"></rect></svg><span class="bar-number">394,779</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">2020</th><td>23</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="25.92843678993246" height="8" fill="currentColor"></rect></svg><span class="bar-number">214,243</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
-</tbody></table></div><div class="dl"><a download="sample_year.csv" href="/data/pangram/tables/sample_year.csv" aria-label="Download sample year CSV">CSV ↓</a></div></details>
-
+</tbody></table></div><div class="dl"><a download="sample_year.csv" href="/data/pangram/tables/sample_year.csv" aria-label="Download sample_year CSV">CSV ↓</a></div></details>
 <details>
 <summary>Subject</summary><div class="sheet" tabindex="0" role="region" aria-label="Subject"><table aria-label="subject" style="--number-width:7ch"><thead>
 <tr><th scope="col">Subject</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -1077,7 +1111,6 @@
 <tr><th scope="row">Software and IT</th><td>11</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="59.79877885576635" height="8" fill="currentColor"></rect></svg><span class="bar-number">435,665</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">Transportation and aerospace engineering</th><td>6</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="21.916359169219295" height="8" fill="currentColor"></rect></svg><span class="bar-number">159,672</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 </tbody></table></div><div class="dl"><a download="subject.csv" href="/data/pangram/tables/subject.csv" aria-label="Download subject CSV">CSV ↓</a></div></details>
-
 <details>
 <summary>Book ID</summary><div class="sheet" tabindex="0" role="region" aria-label="Book"><table aria-label="book" style="--number-width:7ch"><thead>
 <tr><th scope="col">Book ID</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -1375,7 +1408,6 @@
 <tr><th scope="row">vi02</th><td>1</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="5.583935258721638" height="8" fill="currentColor"></rect></svg><span class="bar-number">16,054</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">vi04</th><td>1</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="5.543935722484377" height="8" fill="currentColor"></rect></svg><span class="bar-number">15,939</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 </tbody></table></div><div class="dl"><a download="book.csv" href="/data/pangram/tables/book.csv" aria-label="Download book CSV">CSV ↓</a></div></details>
-
 <details>
 <summary>Credited author or organization</summary><div class="sheet" tabindex="0" role="region" aria-label="Author"><table aria-label="author" style="--number-width:7ch"><thead>
 <tr><th scope="col">Credited author or organization</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -1669,10 +1701,9 @@
 <tr><th scope="row">크리스천 데이븐포트 지음; 황정용 옮김</th><td>1</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.879753180357733" height="8" fill="currentColor"></rect></svg><span class="bar-number">2,640</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">（西）爱德华华·班克里斯文；王丹译</th><td>1</td><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="0.7044690239682756" height="8" fill="currentColor"></rect></svg><span class="bar-number">2,114</span></td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 </tbody></table></div><div class="dl"><a download="author.csv" href="/data/pangram/tables/author.csv" aria-label="Download author CSV">CSV ↓</a></div></details>
-      <p>Books can contribute to multiple methods. Supplemental genre coding uses supplied textbook and manual codes. The multilingual extension also identifies fiction from the subject field. Other supplemental genres remain unclassified.</p>
-
+      <p>For the additional books, catalog codes identify textbooks and manuals. Subject labels identify fiction in the multilingual sample. Other genres remain unclassified.</p>
 <details>
-<summary>English text characteristics · 2 flagged versus 1,796 unflagged</summary><h3>English passages  /  mean text characteristics</h3><div class="sheet" tabindex="0" role="region" aria-label="English features"><table aria-label="english features"><thead>
+<summary>English text characteristics</summary><h3>Means by classification</h3><div class="sheet" tabindex="0" role="region" aria-label="English features"><table aria-label="english features"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Flagged  ·  n = 2</th><th scope="col">Unflagged  ·  n = 1,796</th></tr>
 </thead><tbody>
 <tr><th scope="row">Words per sentence</th><td>21.93</td><td>19.86</td></tr>
@@ -1681,12 +1712,12 @@
 <tr><th scope="row">Distinct token share</th><td>37.47%</td><td>42.82%</td></tr>
 <tr><th scope="row">Digit share</th><td>0.63%</td><td>1.13%</td></tr>
 <tr><th scope="row">Hyphen breaks per 1,000</th><td>0.52</td><td>1.30</td></tr>
-</tbody></table></div><div class="dl"><a download="english-features.csv" href="/data/pangram/tables/english-features.csv" aria-label="Download english features CSV">CSV ↓</a></div><h3>OCR measurements available  /  English passages</h3><div class="sheet" tabindex="0" role="region" aria-label="Ocr feature coverage"><table aria-label="ocr feature coverage"><thead>
+</tbody></table></div><div class="dl"><a download="english-features.csv" href="/data/pangram/tables/english-features.csv" aria-label="Download english features CSV">CSV ↓</a></div><h3>Coverage of English OCR checks</h3><div class="sheet" tabindex="0" role="region" aria-label="Ocr feature coverage"><table aria-label="ocr feature coverage"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Flagged</th><th scope="col">Unflagged</th></tr>
 </thead><tbody>
 <tr><th scope="row">Low-confidence share</th><td>0</td><td>156</td></tr>
 <tr><th scope="row">Sampled OCR disagreement</th><td>0</td><td>143</td></tr>
-</tbody></table></div><div class="dl"><a download="ocr-feature-coverage.csv" href="/data/pangram/tables/ocr-feature-coverage.csv" aria-label="Download ocr feature coverage CSV">CSV ↓</a></div><p>Both flags came from a single book. Neither passage had a sampled OCR disagreement measurement.</p>
+</tbody></table></div><div class="dl"><a download="ocr-feature-coverage.csv" href="/data/pangram/tables/ocr-feature-coverage.csv" aria-label="Download ocr feature coverage CSV">CSV ↓</a></div><p>The OCR validation sample missed both flagged submissions.</p>
 </details>
     </section>
     <section class="benchmark-section" aria-labelledby="s5">
@@ -1725,13 +1756,13 @@
 <tr><th scope="row">Turkish</th><td>11</td><td>9</td><td>32,053</td><td>31,190</td><td>63,243</td></tr>
 <tr><th scope="row">Ukrainian</th><td>9</td><td>5</td><td>32,161</td><td>15,574</td><td>47,735</td></tr>
 <tr><th scope="row">Urdu</th><td>40</td><td>2</td><td>512</td><td>548</td><td>1,060</td></tr>
-<tr><th scope="row">Vietnamese</th><td>8</td><td>3</td><td>2,681</td><td>31,993</td><td>34,674</td></tr><tr class="total"><th scope="row">Total</th><td>400</td><td>168</td><td>522,993</td><td>571,263</td><td>1,094,256</td></tr>
+<tr><th scope="row">Vietnamese</th><td>8</td><td>3</td><td>2,681</td><td>31,993</td><td>34,674</td></tr>
+<tr class="total"><th scope="row">Total</th><td>400</td><td>168</td><td>522,993</td><td>571,263</td><td>1,094,256</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="extension-selection.csv" href="/data/pangram/tables/extension-selection.csv" aria-label="Download extension selection CSV">CSV ↓</a></div>
-      <p>40 titles per language. The original processing order, legibility and availability of consecutive prose affect coverage. Arabic and Urdu each added two books. No equal-language weighting.</p>
-
+      <p>The catalog supplied 40 titles per language. The sample favors books processed earlier and those with long runs of legible prose. Each word has equal weight.</p>
 <details>
-<summary>Readers and source checks</summary><div class="sheet" tabindex="0" role="region" aria-label="Extension local checks"><table aria-label="extension local checks"><thead>
+<summary>OCR engines and page selection</summary><div class="sheet" tabindex="0" role="region" aria-label="Extension local checks"><table aria-label="extension local checks"><thead>
 <tr><th scope="col">Local check</th><th scope="col">Books</th><th scope="col">Pages</th><th scope="col">Passed</th></tr>
 </thead><tbody>
 <tr><th scope="row">Japanese</th><td>40</td><td>800</td><td>394</td></tr>
@@ -1767,17 +1798,27 @@
 <tr><th scope="row">layer</th><td>95</td><td>852,068</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">layer+rapid</th><td>3</td><td>2,547</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">rapid</th><td>12</td><td>83,925</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
-</tbody></table></div><div class="dl"><a download="extension-readers.csv" href="/data/pangram/tables/extension-readers.csv" aria-label="Download extension readers CSV">CSV ↓</a></div><p>A page can pass without yielding a long enough run. PDF layers may include earlier OCR. Fast and best refer to Tesseract language models. Four inputs used direct image transcription by Codex. Both Arabic and Urdu include vision intervention.</p>
-<p>The initial frame contained 880 titles, 40 in each language. The original screen finished 213 books before shutdown. The local expansion covers all titles in six languages. Other languages retain the completed-book frame. The Japanese screen covers 20 interior pages per title. Completion order, layout and OCR quality affect selection. Results apply only to this screened sample.</p>
-<p>Two 10-page windows per Japanese book. Python random.Random seeded with “jpr1-” and the source MD5 chooses each first page uniformly from 8–47% and 50–92% of the PDF, with ten pages reserved at the upper bound. Images are grayscale, long edge 2,250 pixels. NDL OCR-Lite DEIM detects body lines. PARSeq 30, 50 and 100 character models read them. Vertical columns run right to left within each tier. Horizontal lines run top to bottom within columns. Tesseract jpn_vert (PSM 5) or jpn (PSM 3) checks the same images with body masks. A low match triggers a contrast-adjusted crop and multicolumn layouts have separate region checks. The best valid comparison is recorded. Native text takes precedence at ≥99% agreement with NDL and ≥94% with the image check.</p>
-<p>Japanese pages need ≥94% similarity and ≥98% length-weighted PARSeq confidence. Similarity is one minus normalized Levenshtein distance after NFKC, case folding and removing punctuation and spaces for comparison only. At least 160 characters, two sentence marks and 16% hiragana. Additional filters cover lists, code, mixed directions, duplicate or truncated lines and nonprose. Image review caught misread voicing marks on ja15 p. 116 and numbered duties on ja01 p. 200. Both pages were excluded. No inferred text or spelling repairs.</p>
-<p>Repeated loss of accented characters, anomalous glyphs and inspection of source images identified books for additional screening. Up to two seeded runs of six pages each were chosen from previously eligible pages in each flagged book. Local language-specific Tesseract (PSM 3) required ≥90% length-weighted word confidence, ≥94% similarity to the prior reading, a language match and glyph and nonprose checks. Unresolved source damage stays out.</p>
-<p>Arabic, Hindi, Korean, Persian and Urdu each had 40 titles profiled from the original ten-page checks. Within each language and period, titles with at least 100 median script characters in the initial OCR took priority, followed by text agreement and coverage. Python random.Random seeded with “five1-” plus source MD5 chose two eight-page windows using the same fractions as Japanese with eight pages reserved. Local checks expanded selectively from short previews to longer runs. The page CSV records the realized screen. Two Urdu titles with legible Nastaliq were selected for detailed review.</p>
-<p>Tesseract 5, PSM 3, language-specific fast and best models on contrast-adjusted grayscale images up to 2,100 and 2,500 pixels. Selected Arabic and Persian failures received a fast retry at 1,800. Agreement requires ≥96% normalized Levenshtein similarity on NFKC letters, marks and numbers. A partial alignment may ignore up to 70 extra marginal characters. Native PDF text requires Tesseract confidence ≥78%. Tesseract text requires ≥84% plus agreement with RapidOCR, a reversed right-to-left text layer or the other Tesseract model at ≥80%. Korean keeps native spacing and also accepts Korean PP-OCRv5 mobile line checks at ≥97% coverage and ≥96% agreement. Line breaks may divide words. The two Tesseract models share error modes.</p>
-<p>Automated pages need ≥170 comparison characters, ≥76% expected script, ≤7.5% digits, a Lingua language match, sentence punctuation and checks for spacing, lists, glyphs and repeated lines. Repeated margins are removed. The final check also flags symbol clusters, seven-digit runs and short margin lines beginning or ending with potential folios. Consecutive pages only. Random interior crops from each language and period except Urdu were compared to readings. Additional checks removed list material, notes and damaged headings. Arabic pages ar01 182–185 and ar12 206–209 were transcribed from images by Codex, omitting folios, footnotes and running heads. Urdu pages ur35 47–48 and ur10 17–18 were transcribed by Codex and compared with local OmgItsAmmer Urdu Nastaliq OCR Qwen3-VL 2B v3 Q8_0, temperature 0. Only image-supported readings enter the sample. For these 12 pages agreement compares the selected body against the earlier OCR or Urdu model output, including differences in margins. It is descriptive. No human gold standard. The manifest identifies vision intervention for separate analysis.</p>
-<p>Per language and period, divide 31,250 target words equally among eligible books. Redistribute unused shares from shorter books. Round to the nearest whole number of items at each book’s mean item size, minimum one. Contiguous runs below 500 study words cannot qualify. ICU 74 counts words with the original study’s break iterator. Each item is 500–1,000 words. In a book with n eligible items and k draws, select zero-based indices floor((offset + i × n) / k) in source order for i from 0 to k − 1. Offset is the big-endian SHA-256 integer of UTF-8 “courtproj-round2-880-v1|” plus the lowercase source MD5, modulo n. Exact duplicates after whitespace collapse are excluded.</p>
+</tbody></table></div><div class="dl"><a download="extension-readers.csv" href="/data/pangram/tables/extension-readers.csv" aria-label="Download extension readers CSV">CSV ↓</a></div><p>PDF text layers may contain OCR from an earlier scan. Fast and best are Tesseract models. Codex transcribed four Arabic and Urdu submissions directly from the images.</p>
+<p>The first run finished 213 of 880 books. Later checks covered all 40 titles in each of six languages. The remaining languages used the books completed in the first run.</p>
+<p><strong>Japanese</strong></p>
+<p>Two ten-page windows per book started in the 8–47% and 50–92% ranges, leaving ten pages at each upper bound. Python random.Random used the seed “jpr1-” plus the source MD5.</p>
+<p>NDL OCR-Lite DEIM located lines in grayscale scans scaled to 2,250 px. PARSeq models read lines of up to 30, 50 or 100 characters. Vertical columns ran right to left within each tier. Horizontal lines ran top to bottom within each column.</p>
+<p>Tesseract jpn_vert (PSM 5) or jpn (PSM 3) checked the same images with the margins masked. Low agreement triggered a contrast-adjusted crop. Multicolumn pages also received region checks. The best valid comparison determined eligibility. Native text took priority at ≥99% agreement with NDL and ≥94% with the image check.</p>
+<p>Pages required ≥94% similarity, ≥98% length-weighted PARSeq confidence, ≥160 characters, ≥2 sentence marks and ≥16% hiragana. Similarity was 1 minus normalized Levenshtein distance after NFKC, case folding and removal of punctuation and spaces for comparison only.</p>
+<p>Exclusions covered lists, code, mixed directions, duplicate or truncated lines and nonprose. Visual checks excluded misread voicing marks on ja15 p. 116 and numbered duties on ja01 p. 200.</p>
+<p><strong>Diacritics and damaged glyphs</strong></p>
+<p>Books with repeated accent loss or unusual glyphs received up to two seeded six-page checks on eligible text. Language-specific Tesseract (PSM 3) had to reach 90% length-weighted word confidence and 94% agreement with the first reading. Language, glyph and prose checks still applied.</p>
+<p><strong>Arabic, Hindi, Korean, Persian and Urdu</strong></p>
+<p>Ten pages per title determined processing order within each language and period. Priority went to books with a median of at least 100 characters in the expected script, then to agreement and coverage. Two eight-page windows used the Japanese ranges with eight pages reserved and seed “five1-” plus the source MD5. The longest checks included two Urdu books printed in Nastaliq.</p>
+<p>Tesseract 5 (PSM 3) used contrast-adjusted grayscale images up to 2,100 px for fast and 2,500 px for best. Selected Arabic and Persian pages had a second fast reading at 1,800 px.</p>
+<p>The threshold was 96% normalized Levenshtein similarity on NFKC letters, marks and numbers, allowing up to 70 extra margin characters. Native PDF text required ≥78% Tesseract confidence. Tesseract text required ≥84% and agreement with RapidOCR, a reversed right-to-left layer or the other Tesseract model at ≥80%. The two Tesseract models can share errors.</p>
+<p>Korean retained native spacing. A second option used Korean PP-OCRv5 mobile line checks with ≥97% coverage and ≥96% agreement. Line breaks can split words.</p>
+<p>Automated checks required consecutive pages, ≥170 comparison characters, ≥76% in the expected script, ≤7.5% digits, sentence punctuation and a Lingua language match. The screen removed repeated margins and checked spacing, lists, glyphs, repeated lines, symbol clusters, seven-digit runs and possible page numbers. Random interior crops covered each language and period except Urdu.</p>
+<p>Codex transcribed ar01 pp. 182–185 and ar12 pp. 206–209 from the images, excluding folios, footnotes and running heads. Codex also transcribed ur35 pp. 47–48 and ur10 pp. 17–18, checked against OmgItsAmmer Urdu Nastaliq OCR Qwen3-VL 2B v3 Q8_0 at temperature 0. Agreement on these 12 pages includes margin differences. The reference was another reading of the image.</p>
+<p><strong>Selection within each language and period</strong></p>
+<p>The target was 31,250 words, divided equally among eligible books. Shortfalls went to books with unused text. The number of draws was the nearest whole number of average-length submissions per book, with a minimum of one. Each submission contained 500–1,000 ICU 74 words of consecutive prose. Deduplication ignored differences in whitespace.</p>
+<p>For n eligible submissions and k draws in source order, the zero-based indices were floor((offset + i × n) / k) for i = 0 through k − 1. The offset was the big-endian SHA-256 integer of UTF-8 “courtproj-round2-880-v1&#124;” followed by the lowercase source MD5, modulo n.</p>
 </details>
-
 <details>
 <summary>Scoring coverage by language</summary><div class="sheet" tabindex="0" role="region" aria-label="Scoring coverage"><table aria-label="scoring coverage"><thead>
 <tr><th scope="col">Language</th><th scope="col">Words</th><th scope="col">Exact match</th><th scope="col">Unmatched</th><th scope="col">Flagged</th></tr>
@@ -1805,10 +1846,10 @@
 <tr><th scope="row">Korean</th><td>16,287</td><td>16,287</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">Arabic</th><td>14,981</td><td>14,981</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">Persian</th><td>12,545</td><td>12,545</td><td>0</td><td>0</td></tr>
-<tr><th scope="row">Urdu</th><td>1,060</td><td>1,060</td><td>0</td><td>0</td></tr><tr class="total"><th scope="row">Total</th><td>8,867,426</td><td>8,796,162</td><td>71,264</td><td>109</td></tr>
-</tbody></table></div><div class="dl"><a download="scoring-coverage.csv" href="/data/pangram/tables/scoring-coverage.csv" aria-label="Download scoring coverage CSV">CSV ↓</a></div><p>Exact match requires the returned text and scoring windows to reproduce the input after removal of whitespace, control and format characters. The unmatched column counts entire inputs that failed this check.</p>
+<tr><th scope="row">Urdu</th><td>1,060</td><td>1,060</td><td>0</td><td>0</td></tr>
+<tr class="total"><th scope="row">Total</th><td>8,867,426</td><td>8,796,162</td><td>71,264</td><td>109</td></tr>
+</tbody></table></div><div class="dl"><a download="scoring-coverage.csv" href="/data/pangram/tables/scoring-coverage.csv" aria-label="Download scoring coverage CSV">CSV ↓</a></div><p>An unmatched submission differs from its returned text or joined scoring windows after removing whitespace and Unicode control and format characters.</p>
 </details>
-
 <details>
 <summary>Extraction, sampling and model checks</summary><h3>Chinese expansion · source inventory</h3><div class="sheet" tabindex="0" role="region" aria-label="Expansion inventory"><table aria-label="expansion inventory"><thead>
 <tr><th scope="col">CSV batch</th><th scope="col">Books</th><th scope="col">Pages</th><th scope="col">OCR books</th><th scope="col">OCR pages</th><th scope="col">Layer books</th><th scope="col">Layer pages</th></tr>
@@ -1824,14 +1865,14 @@
 <tr><th scope="row">8</th><td>135</td><td>40,263</td><td>127</td><td>37,883</td><td>8</td><td>2,380</td></tr>
 <tr><th scope="row">9</th><td>135</td><td>39,327</td><td>128</td><td>37,258</td><td>7</td><td>2,069</td></tr>
 <tr><th scope="row">10</th><td>135</td><td>45,118</td><td>126</td><td>42,479</td><td>9</td><td>2,639</td></tr>
-</tbody></table></div><div class="dl"><a download="expansion-inventory.csv" href="/data/pangram/tables/expansion-inventory.csv" aria-label="Download expansion inventory CSV">CSV ↓</a></div><p>All 1,350 PDFs matched the supplied MD5 hashes. Initial routing uses the proportion of sparse pages and Chinese characters. Counts below cover completed books only.</p>
+</tbody></table></div><div class="dl"><a download="expansion-inventory.csv" href="/data/pangram/tables/expansion-inventory.csv" aria-label="Download expansion inventory CSV">CSV ↓</a></div><p>All 1,350 PDFs matched the catalog MD5 hashes. Page density and the share of Chinese characters determined the extraction method.</p>
 <h3>Chinese expansion · completed books</h3><div class="sheet" tabindex="0" role="region" aria-label="Expansion ocr"><table aria-label="expansion ocr"><thead>
 <tr><th scope="col">Method</th><th scope="col">Books</th><th scope="col">Pages</th><th scope="col">Checks</th><th scope="col">Raw words</th><th scope="col">Items</th><th scope="col">Sent words</th><th scope="col">Review triggers</th></tr>
 </thead><tbody>
 <tr><th scope="row">RapidOCR</th><td>44</td><td>12,685</td><td>420</td><td>4,490,594</td><td>1,999</td><td>1,780,531</td><td>0</td></tr>
 <tr><th scope="row">digital</th><td>15</td><td>4,099</td><td>131</td><td>1,436,005</td><td>1,186</td><td>1,080,037</td><td>78</td></tr>
 <tr><th scope="row">embedded OCR</th><td>8</td><td>2,921</td><td>64</td><td>1,302,593</td><td>1,119</td><td>1,056,305</td><td>0</td></tr>
-</tbody></table></div><div class="dl"><a download="expansion-ocr.csv" href="/data/pangram/tables/expansion-ocr.csv" aria-label="Download expansion ocr CSV">CSV ↓</a></div><h3>Expansion · original results requiring review</h3><div class="sheet" tabindex="0" role="region" aria-label="Flagged expansion"><table aria-label="flagged expansion"><thead>
+</tbody></table></div><div class="dl"><a download="expansion-ocr.csv" href="/data/pangram/tables/expansion-ocr.csv" aria-label="Download expansion ocr CSV">CSV ↓</a></div><h3>Chinese submissions selected for review</h3><div class="sheet" tabindex="0" role="region" aria-label="Flagged expansion"><table aria-label="flagged expansion"><thead>
 <tr><th scope="col">Book</th><th scope="col">Pages</th><th scope="col">Headline</th><th scope="col">Generated</th><th scope="col">Assisted</th><th scope="col">Text match</th></tr>
 </thead><tbody>
 <tr><th scope="row">C0474</th><td>8–11</td><td>Human Written</td><td>0</td><td>0</td><td>False</td></tr>
@@ -1912,7 +1953,7 @@
 <tr><th scope="row">C0474</th><td>201–203</td><td>Human Written</td><td>0</td><td>0</td><td>False</td></tr>
 <tr><th scope="row">C0474</th><td>205–205</td><td>Human Written</td><td>0</td><td>0</td><td>False</td></tr>
 <tr><th scope="row">C0474</th><td>205–206</td><td>Human Written</td><td>0</td><td>0</td><td>False</td></tr>
-</tbody></table></div><div class="dl"><a download="flagged-expansion.csv" href="/data/pangram/tables/flagged-expansion.csv" aria-label="Download flagged expansion CSV">CSV ↓</a></div><p>Expansion checks use Tesseract 5.3.4 on up to five ordinary and five suspicious pages per book. Review triggers include nonstandard verdicts, generated or assisted segments and text mismatches.</p>
+</tbody></table></div><div class="dl"><a download="flagged-expansion.csv" href="/data/pangram/tables/flagged-expansion.csv" aria-label="Download flagged expansion CSV">CSV ↓</a></div><p>Tesseract 5.3.4 checked up to five ordinary and five suspect pages per book. Review covered unexpected verdicts, AI-generated or assisted segments and text mismatches.</p>
 <details>
 <summary>Expansion · OCR and exclusions</summary><div class="sheet" tabindex="0" role="region" aria-label="Expansion exclusions"><table aria-label="expansion exclusions"><thead>
 <tr><th scope="col">Exclusion reason</th><th scope="col">ICU words</th></tr>
@@ -1933,7 +1974,7 @@
 <tr><th scope="row">low confidence</th><td>1,825</td></tr>
 <tr><th scope="row">header answer key</th><td>965</td></tr>
 <tr><th scope="row">header</th><td>454</td></tr>
-</tbody></table></div><div class="dl"><a download="expansion-exclusions.csv" href="/data/pangram/tables/expansion-exclusions.csv" aria-label="Download expansion exclusions CSV">CSV ↓</a></div></details><p>Input checks compare the original and returned text after removing whitespace and Unicode control and format characters. In C0112, 57 of 79 items differed under a whitespace-only check. All 79 matched under the content check.</p>
+</tbody></table></div><div class="dl"><a download="expansion-exclusions.csv" href="/data/pangram/tables/expansion-exclusions.csv" aria-label="Download expansion exclusions CSV">CSV ↓</a></div></details><p>In C0112, 57 of 79 submissions differed after removing whitespace. All 79 matched after also removing Unicode control and format characters.</p>
 <h3>Initial sample · 62 books</h3><div class="sheet" tabindex="0" role="region" aria-label="Extraction"><table aria-label="extraction"><thead>
 <tr><th scope="col">Initial extraction</th><th scope="col">Books</th><th scope="col">Pages</th><th scope="col">Raw words</th><th scope="col">Primary words</th></tr>
 </thead><tbody>
@@ -1949,7 +1990,8 @@
 <tr><th scope="row">Arabic</th><td>1</td><td>164</td><td>164</td><td>0</td><td>5</td></tr>
 <tr><th scope="row">Bengali</th><td>1</td><td>92</td><td>0</td><td>0</td><td>9</td></tr>
 <tr><th scope="row">Lithuanian</th><td>1</td><td>40</td><td>0</td><td>0</td><td>6</td></tr>
-<tr><th scope="row">Bilingual</th><td>1</td><td>35</td><td>35</td><td>2</td><td>7</td></tr><tr class="total"><th scope="row">Total</th><td>62</td><td>17,010</td><td>10,646</td><td>2,415</td><td>565</td></tr>
+<tr><th scope="row">Bilingual</th><td>1</td><td>35</td><td>35</td><td>2</td><td>7</td></tr>
+<tr class="total"><th scope="row">Total</th><td>62</td><td>17,010</td><td>10,646</td><td>2,415</td><td>565</td></tr>
 </tbody></table></div><div class="dl"><a download="ocr-by-language.csv" href="/data/pangram/tables/ocr-by-language.csv" aria-label="Download ocr by language CSV">CSV ↓</a></div><h3>All samples · final extraction method</h3><div class="sheet" tabindex="0" role="region" aria-label="Words by method"><table aria-label="words by method"><thead>
 <tr><th scope="col">Method</th><th scope="col">Books</th><th scope="col">Passages</th><th scope="col">Words</th><th scope="col">Word share</th></tr>
 </thead><tbody>
@@ -1963,7 +2005,7 @@
 <tr><th scope="row">Embedded OCR</th><td>18</td><td>1,694</td><td>1,603,189</td><td>18.08%</td></tr>
 <tr><th scope="row">Suspected reflowed OCR</th><td>2</td><td>282</td><td>275,122</td><td>3.10%</td></tr>
 <tr><th scope="row">Vision-corrected</th><td>8</td><td>11</td><td>9,904</td><td>0.11%</td></tr>
-</tbody></table></div><div class="dl"><a download="words-by-method.csv" href="/data/pangram/tables/words-by-method.csv" aria-label="Download words by method CSV">CSV ↓</a></div><p>Qwen and Tesseract checks overlap the initial extraction counts. The final method table counts each passage once.</p>
+</tbody></table></div><div class="dl"><a download="words-by-method.csv" href="/data/pangram/tables/words-by-method.csv" aria-label="Download words by method CSV">CSV ↓</a></div><p>A page may have multiple OCR checks. The final extraction table assigns each submission to one method.</p>
 <h3>Initial sample · verification by model</h3><div class="sheet" tabindex="0" role="region" aria-label="Verification"><table aria-label="verification"><thead>
 <tr><th scope="col">System</th><th scope="col">Books</th><th scope="col">Pages</th><th scope="col">Crops</th><th scope="col">Stage</th></tr>
 </thead><tbody>
@@ -1971,7 +2013,7 @@
 <tr><th scope="row">Tesseract 5.3.4</th><td>61</td><td>565</td><td>—</td><td>Validation</td></tr>
 <tr><th scope="row">Tesseract 5.3.4 · PSM 6</th><td>1</td><td>6</td><td>—</td><td>Flag review</td></tr>
 <tr><th scope="row">Claude Opus 5.5</th><td>4</td><td>5</td><td>5</td><td>After reruns</td></tr>
-</tbody></table></div><div class="dl"><a download="verification.csv" href="/data/pangram/tables/verification.csv" aria-label="Download verification CSV">CSV ↓</a></div><h3>Tesseract validation  /  median disagreement</h3><div class="sheet" tabindex="0" role="region" aria-label="Validation"><table aria-label="validation"><thead>
+</tbody></table></div><div class="dl"><a download="verification.csv" href="/data/pangram/tables/verification.csv" aria-label="Download verification CSV">CSV ↓</a></div><h3>Median disagreement with Tesseract</h3><div class="sheet" tabindex="0" role="region" aria-label="Validation"><table aria-label="validation"><thead>
 <tr><th scope="col">Page group</th><th scope="col">Ordinary</th><th scope="col">Suspicious</th><th scope="col">All</th><th scope="col">Characters</th><th scope="col">Words</th></tr>
 </thead><tbody>
 <tr><th scope="row">RapidOCR</th><td>156</td><td>180</td><td>336</td><td>12.69%</td><td>14.26%</td></tr>
@@ -1983,7 +2025,8 @@
 <tr><th scope="row">Arabic</th><td>0</td><td>5</td><td>5</td><td>45.34%</td><td>60.78%</td></tr>
 <tr><th scope="row">Bengali</th><td>5</td><td>4</td><td>9</td><td>99.53%</td><td>98.85%</td></tr>
 <tr><th scope="row">Lithuanian</th><td>5</td><td>1</td><td>6</td><td>6.00%</td><td>5.98%</td></tr>
-<tr><th scope="row">Bilingual</th><td>2</td><td>5</td><td>7</td><td>61.39%</td><td>66.13%</td></tr><tr class="total"><th scope="row">Total</th><td>281</td><td>284</td><td>565</td><td>10.53%</td><td>13.19%</td></tr>
+<tr><th scope="row">Bilingual</th><td>2</td><td>5</td><td>7</td><td>61.39%</td><td>66.13%</td></tr>
+<tr class="total"><th scope="row">Total</th><td>281</td><td>284</td><td>565</td><td>10.53%</td><td>13.19%</td></tr>
 </tbody></table></div><div class="dl"><a download="validation.csv" href="/data/pangram/tables/validation.csv" aria-label="Download validation CSV">CSV ↓</a></div><h3>Corrections before submission</h3><div class="sheet" tabindex="0" role="region" aria-label="Corrections"><table aria-label="corrections"><thead>
 <tr><th scope="col">Source</th><th scope="col">Blocks</th><th scope="col">Passages</th><th scope="col">Words</th></tr>
 </thead><tbody>
@@ -1991,12 +2034,11 @@
 <tr><th scope="row">Direct image corrections</th><td>17</td><td>4</td><td>3,168</td></tr>
 <tr><th scope="row">Claude readings inserted</th><td>0</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">Total affected</th><td>24</td><td>11</td><td>9,904</td></tr>
-</tbody></table></div><div class="dl"><a download="corrections.csv" href="/data/pangram/tables/corrections.csv" aria-label="Download corrections CSV">CSV ↓</a></div><p>Disagreement can reflect errors in either reading. Word totals include the entire corrected passage. Claude reviewed five crops after the reruns.</p>
+</tbody></table></div><div class="dl"><a download="corrections.csv" href="/data/pangram/tables/corrections.csv" aria-label="Download corrections CSV">CSV ↓</a></div><p>Word totals cover the entire corrected submission. Claude Opus 5.5 checked five image crops after the retests.</p>
 </details>
     </section>
     <section class="benchmark-section" aria-labelledby="s6">
       <h2 id="s6"><span>06</span>Sample selection</h2>
-
 <details>
 <summary>Selection, exclusions and submitted inputs</summary><div class="sheet" tabindex="0" role="region" aria-label="Submission totals"><table aria-label="submission totals"><thead>
 <tr><th scope="col">Sample</th><th scope="col">Unique submissions</th><th scope="col">Unique ICU words</th><th scope="col">Main passages</th><th scope="col">Main words</th></tr>
@@ -2005,14 +2047,14 @@
 <tr><th scope="row">Expansion</th><td>4,307</td><td>3,919,035</td><td>4,304</td><td>3,916,873</td></tr>
 <tr><th scope="row">Multilingual extension</th><td>1,289</td><td>1,094,256</td><td>1,289</td><td>1,094,256</td></tr>
 <tr><th scope="row">Combined</th><td>9,845</td><td>8,884,796</td><td>9,825</td><td>8,867,426</td></tr>
-</tbody></table></div><div class="dl"><a download="submission-totals.csv" href="/data/pangram/tables/submission-totals.csv" aria-label="Download submission totals CSV">CSV ↓</a></div><p>Combined submission counts exclude reruns. The analysis excludes pilot items from the primary sample.</p>
+</tbody></table></div><div class="dl"><a download="submission-totals.csv" href="/data/pangram/tables/submission-totals.csv" aria-label="Download submission totals CSV">CSV ↓</a></div><p>Submission totals exclude retests. The main sample also excludes pilots and unsupported languages.</p>
 <h3>Chinese scoring coverage</h3><div class="sheet" tabindex="0" role="region" aria-label="Chinese window audit"><table aria-label="chinese window audit"><thead>
 <tr><th scope="col">Round</th><th scope="col">Checked</th><th scope="col">Input matched</th><th scope="col">Windows matched</th><th scope="col">Single window</th><th scope="col">Total windows</th></tr>
 </thead><tbody>
 <tr><th scope="row">Initial sample</th><td>2,270</td><td>2,270</td><td>2,270</td><td>2,268</td><td>2,274</td></tr>
 <tr><th scope="row">Expansion</th><td>4,304</td><td>4,226</td><td>4,226</td><td>4,139</td><td>4,739</td></tr>
-</tbody></table></div><div class="dl"><a download="chinese-window-audit.csv" href="/data/pangram/tables/chinese-window-audit.csv" aria-label="Download chinese window audit CSV">CSV ↓</a></div><p>A match requires identical character order after ignoring whitespace and Unicode control and format characters. Window checks concatenate the text of all returned scoring windows. Pilots and reruns are excluded.</p>
-<h3>Bulk usage by language · as-submitted main passages</h3><div class="sheet" tabindex="0" role="region" aria-label="Usage by language"><table aria-label="usage by language"><thead>
+</tbody></table></div><div class="dl"><a download="chinese-window-audit.csv" href="/data/pangram/tables/chinese-window-audit.csv" aria-label="Download chinese window audit CSV">CSV ↓</a></div><p>The comparison joins all scoring windows in order and ignores whitespace and Unicode control and format characters. Pilots and retests are excluded.</p>
+<h3>Estimated credits by language</h3><div class="sheet" tabindex="0" role="region" aria-label="Usage by language"><table aria-label="usage by language"><thead>
 <tr><th scope="col">Language</th><th scope="col">Passages</th><th scope="col">ICU words</th><th scope="col">Est. units</th><th scope="col">Words per unit</th><th scope="col">Est. USD per million</th></tr>
 </thead><tbody>
 <tr><th scope="row">Chinese</th><td>6,574</td><td>5,914,598</td><td>7,348</td><td>805</td><td>49.69</td></tr>
@@ -2039,7 +2081,7 @@
 <tr><th scope="row">Arabic</th><td>20</td><td>14,981</td><td>164</td><td>91</td><td>437.89</td></tr>
 <tr><th scope="row">Persian</th><td>18</td><td>12,545</td><td>136</td><td>92</td><td>433.64</td></tr>
 <tr><th scope="row">Urdu</th><td>2</td><td>1,060</td><td>12</td><td>88</td><td>452.83</td></tr>
-</tbody></table></div><div class="dl"><a download="usage-by-language.csv" href="/data/pangram/tables/usage-by-language.csv" aria-label="Download usage by language CSV">CSV ↓</a></div><p>Units are reconstructed from submitted text at $0.04 per started 100 whitespace-delimited words per passage. ICU counts use linguistic word boundaries. Chinese text retains its source spacing apart from documented OCR layout handling.</p>
+</tbody></table></div><div class="dl"><a download="usage-by-language.csv" href="/data/pangram/tables/usage-by-language.csv" aria-label="Download usage by language CSV">CSV ↓</a></div><p>Estimated cost per submission is $0.04 per 100 whitespace-separated words, rounded up to a whole block. The study counts words with ICU 74. Chinese retained the spacing in the extracted text.</p>
 <h3>Initial sample</h3><div class="sheet" tabindex="0" role="region" aria-label="Sample"><table aria-label="sample"><thead>
 <tr><th scope="col">Sample</th><th scope="col">Books</th><th scope="col">Items</th><th scope="col">ICU words</th><th scope="col">Bulk units</th></tr>
 </thead><tbody>
@@ -2049,7 +2091,7 @@
 <tr><th scope="row">Unsupported · nonpilot</th><td>1</td><td>12</td><td>11,340</td><td>118</td></tr>
 <tr><th scope="row">Primary</th><td>57</td><td>4,232</td><td>3,856,297</td><td>21,394</td></tr>
 <tr><th scope="row">Corrected reruns</th><td>1</td><td>2</td><td>2,177</td><td>22</td></tr>
-</tbody></table></div><div class="dl"><a download="sample.csv" href="/data/pangram/tables/sample.csv" aria-label="Download sample CSV">CSV ↓</a></div><p>The 5 pilot passages and 12 unsupported Bengali passages outside the pilot are excluded from the primary rates. Reruns overlap the original sample.</p>
+</tbody></table></div><div class="dl"><a download="sample.csv" href="/data/pangram/tables/sample.csv" aria-label="Download sample CSV">CSV ↓</a></div><p>The first sample excluded five pilot submissions and 12 additional Bengali submissions. Pangram 4.1 did not list Bengali as a supported language.</p>
 <details>
 <summary>Exclusions by reason</summary><div class="sheet" tabindex="0" role="region" aria-label="Exclusions"><table aria-label="exclusions"><thead>
 <tr><th scope="col">Reason</th><th scope="col">ICU words</th></tr>
@@ -2108,7 +2150,7 @@
 <tr><th scope="row">empty</th><td>0</td></tr>
 </tbody></table></div><div class="dl"><a download="exclusions.csv" href="/data/pangram/tables/exclusions.csv" aria-label="Download exclusions CSV">CSV ↓</a></div></details>
 <details>
-<summary>Alternative classification thresholds · combined</summary><div class="sheet" tabindex="0" role="region" aria-label="Thresholds"><table aria-label="thresholds"><thead>
+<summary>Alternative classification thresholds</summary><div class="sheet" tabindex="0" role="region" aria-label="Thresholds"><table aria-label="thresholds"><thead>
 <tr><th scope="col">Rule</th><th scope="col">Books¹</th><th scope="col">Passages</th><th scope="col">Rate</th><th scope="col">Words¹</th></tr>
 </thead><tbody>
 <tr><th scope="row">Entirely generated</th><td>0</td><td>0</td><td>0.000%</td><td>0</td></tr>
@@ -2118,23 +2160,24 @@
 <tr><th scope="row">Generated fraction &gt; 10⁻¹²</th><td>25</td><td>53</td><td>0.539%</td><td>49,088</td></tr>
 <tr><th scope="row">Generated fraction &gt; 0</th><td>180</td><td>3,069</td><td>31.237%</td><td>2,817,950</td></tr>
 <tr><th scope="row">Assisted fraction &gt; 0</th><td>178</td><td>2,690</td><td>27.379%</td><td>2,473,147</td></tr>
-</tbody></table></div><div class="dl"><a download="thresholds.csv" href="/data/pangram/tables/thresholds.csv" aria-label="Download thresholds CSV">CSV ↓</a></div><p>¹ Books with a qualifying passage and all words in those passages. Tiny nonzero fractions can occur without a generated segment. These rules overlap.</p>
-</details><h3>Additional Chinese books · separate pilot</h3><div class="sheet" tabindex="0" role="region" aria-label="Chinese extension pilot"><table aria-label="chinese extension pilot"><thead>
+</tbody></table></div><div class="dl"><a download="thresholds.csv" href="/data/pangram/tables/thresholds.csv" aria-label="Download thresholds CSV">CSV ↓</a></div><p>¹ Books and words count every submission that meets the rule. A positive fraction can be too small to produce a flagged segment. The rules overlap.</p>
+</details><h3>Chinese pilot</h3><div class="sheet" tabindex="0" role="region" aria-label="Chinese extension pilot"><table aria-label="chinese extension pilot"><thead>
 <tr><th scope="col">Book ID</th><th scope="col">Source</th><th scope="col">ICU words</th><th scope="col">Sent chars</th><th scope="col">Returned chars</th><th scope="col">Headline</th><th scope="col">AI segments</th><th scope="col">Assisted segments</th></tr>
 </thead><tbody>
 <tr><th scope="row">C0001</th><td>RapidOCR + image review</td><td>908</td><td>1,723</td><td>1,718</td><td>Human Written</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">C0016</th><td>Embedded OCR + image review</td><td>613</td><td>1,135</td><td>1,129</td><td>Human Written</td><td>0</td><td>0</td></tr>
 <tr><th scope="row">C0009</th><td>digital</td><td>641</td><td>1,164</td><td>1,164</td><td>Human Written</td><td>0</td><td>0</td></tr>
-</tbody></table></div><div class="dl"><a download="chinese-extension-pilot.csv" href="/data/pangram/tables/chinese-extension-pilot.csv" aria-label="Download chinese extension pilot CSV">CSV ↓</a></div><p>3 additional books · 2,162 ICU words · 0 generated or assisted segments. Pangram collapsed 11 double line breaks. All other characters matched. These checks are excluded from the original estimates.</p>
+</tbody></table></div><div class="dl"><a download="chinese-extension-pilot.csv" href="/data/pangram/tables/chinese-extension-pilot.csv" aria-label="Download chinese extension pilot CSV">CSV ↓</a></div><p>Pangram collapsed 11 double line breaks. All other characters matched. Pilot results are excluded from the main estimates.</p>
 <details>
-<summary>Chinese pilot selection and verification</summary><p>C0009, PDF p. 11, used native Chinese text. C0001, pp. 11–12, used RapidOCR PP-OCRv5 with page images and a Tesseract comparison. C0016, pp. 8–9, used an existing OCR layer checked against the scans. Each input came from a continuous passage with visible start and end points. Selection was purposive. The pilot does not estimate a population rate.</p>
+<summary>Chinese pilot selection and verification</summary><p>The pilot used one continuous selection per source type. C0009 p. 11 had native text. C0001 pp. 11–12 used RapidOCR PP-OCRv5 with Tesseract and image checks. C0016 pp. 8–9 had an existing OCR layer checked against the scans.</p>
 </details></details>
     </section>
     <section class="benchmark-section" aria-labelledby="s7">
-      <h2 id="s7"><span>07</span>Methods and reproducibility</h2>
-      <h3>Word-level calculation</h3>
-      <p>Match each Bulk API result to its request by ID. Concatenate scoring windows in order. Match non-whitespace characters after excluding Unicode control and format codes. Map each AI-Generated window to the original text and count ICU word starts within its boundaries. The five windows matched their source inputs. Count each word once. Divide by all submitted ICU words in the supported main sample.</p>
-      <p>Recalculate the ratio in 10,000 draws of 292 whole books with replacement, seed 3673. The interval uses the 2.5th and 97.5th percentiles. The word-level measure was added after scoring. It retains all original decisions. Reruns, pilots and supplemental recovery jobs stay separate.</p>
+      <h2 id="s7"><span>07</span>Methods</h2>
+      <h3>Counting flagged words</h3>
+      <p>The original rule counted a false positive when Pangram classified a whole submission as AI-generated. The word count was added after scoring.</p>
+<p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
+      <p>The 95% interval uses the 2.5th and 97.5th percentiles of 10,000 draws of 292 whole books with replacement (seed 3673). The analysis uses the original classifications and excludes pilots, retests and separate recovery trials.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Word accounting"><table aria-label="word accounting"><thead>
 <tr><th scope="col">Component</th><th scope="col">Words</th><th scope="col">Included in main estimate</th></tr>
 </thead><tbody>
@@ -2173,11 +2216,10 @@
 <tr><th scope="row">All jobs</th><td>277</td><td>10,625</td><td>38,353</td><td>1,534.12</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="study-billing.csv" href="/data/pangram/tables/study-billing.csv" aria-label="Download study billing CSV">CSV ↓</a></div>
-      <p>Includes pilots, supplemental jobs and retests. Units use the observed credit deduction divided by $0.04. Per-language estimates use whitespace counts and can differ from actual charges.</p>
+      <p>Billed units equal the credit deduction divided by $0.04. The total includes pilots, additional tests and retests.</p>
       <p><a href="https://www.pangram.com/research/model-card/pangram-4-1">Model and supported languages</a> · <a href="https://docs.pangram.com/api-reference/bulk-api">Bulk API</a></p>
-
 <details>
-<summary>Extraction settings, analysis protocol and deviations</summary><p>The study combined a stratified multilingual sample with a Chinese sample drawn from 1,350 titles and a 22-language extension drawn from 880 titles. The same model, ICU word counting, segment rules and primary definition apply. A book contributes only after its results are retrieved. The pilot pages are reserved. Expansion text uses Chinese PDF layers or RapidOCR PP-OCRv5 for scans and corrupt layers. Page and block filters remove nonprose. The original predictions remain in the primary estimates after rechecks.</p>
+<summary>OCR settings, sampling and analysis</summary><p>The initial sample paired 62 books by subject and period. The Chinese collection contained 1,350 titles, and the multilingual collection contained 880. The same detector version and word counting rules applied throughout.</p>
 <h3>Initial sample protocol</h3>
 <details>
 <summary>Initial sample · model settings and decision rules</summary><div class="sheet" tabindex="0" role="region" aria-label="Parameters"><table aria-label="parameters"><thead>
@@ -2222,54 +2264,67 @@
 </thead><tbody>
 <tr><th scope="row">&lt; 0.60</th><td>9,539</td><td>2.22%</td></tr>
 <tr><th scope="row">0.60 to &lt; 0.93</th><td>71,730</td><td>16.68%</td></tr>
-<tr><th scope="row">≥ 0.93</th><td>348,746</td><td>81.10%</td></tr><tr class="total"><th scope="row">Total</th><td>430,015</td><td>100.00%</td></tr>
+<tr><th scope="row">≥ 0.93</th><td>348,746</td><td>81.10%</td></tr>
+<tr class="total"><th scope="row">Total</th><td>430,015</td><td>100.00%</td></tr>
 </tbody></table></div><div class="dl"><a download="confidence.csv" href="/data/pangram/tables/confidence.csv" aria-label="Download confidence CSV">CSV ↓</a></div><h3>Bulk API processing</h3><div class="sheet" tabindex="0" role="region" aria-label="Bulk"><table aria-label="bulk"><thead>
 <tr><th scope="col">Batch</th><th scope="col">Jobs</th><th scope="col">Items</th><th scope="col">Failed</th><th scope="col">Units</th><th scope="col">ICU words</th></tr>
 </thead><tbody>
 <tr><th scope="row">Pilot</th><td>1</td><td>5</td><td>0</td><td>34</td><td>3,868</td></tr>
 <tr><th scope="row">Nonpilot</th><td>63</td><td>4,244</td><td>0</td><td>21,512</td><td>3,867,637</td></tr>
-<tr><th scope="row">Reruns</th><td>1</td><td>2</td><td>0</td><td>22</td><td>2,177</td></tr><tr class="total"><th scope="row">Total</th><td>65</td><td>4,251</td><td>0</td><td>21,568</td><td>3,873,682</td></tr>
+<tr><th scope="row">Reruns</th><td>1</td><td>2</td><td>0</td><td>22</td><td>2,177</td></tr>
+<tr class="total"><th scope="row">Total</th><td>65</td><td>4,251</td><td>0</td><td>21,568</td><td>3,873,682</td></tr>
 </tbody></table></div><div class="dl"><a download="bulk.csv" href="/data/pangram/tables/bulk.csv" aria-label="Download bulk CSV">CSV ↓</a></div></details>
 <details>
-<summary>Initial sample · detailed methods and deviations</summary><div class="methods"><h3>Sampling and dates</h3>
-<p>The researcher supplied a stratified sample described as randomly selected with reference works excluded. The inventory script verified archive size (2,023,533,316 bytes) and SHA-256 (48b2b50f93a113cff69dd73ce07b4076a575f516de700777164e8280a24f96c7), read all PDF members in ZIP order, hashed each PDF, and matched all 62 file MD5s to the supplied CSV. The CSV arrived after scoring began and confirmed the adjacent pairs. Each of 31 subjects has one listed date in 1970–1994 and one in 1995–2020. The randomization procedure, complete sampling frame and selection probabilities were unavailable for verification. Published prose in these editions is presumed human. Authorship of each sentence is unverified.</p>
-<p>CSV titles, attributions, dates, subject and subtype are preserved separately from analyst coding. The distinction matters for edited volumes, translations and manuals. Author tables describe credited volumes. Genre coding distinguishes fiction, textbooks, technical books, other nonfiction, poetry volumes and other material. The CSV subtype also identifies manuals. Book-level genre can differ from the prose, for example commentary in a volume of verse. Article or chapter authors were not separately identified.</p>
-<p>The tables include both sampling dates and available edition dates. B19 has 2001 print and 2003 digital copyrights. B46 has a 1992 copyright and 1995 softcover edition. The sample stratum follows 1992. B32 uses the 1987 seventh edition printed in 1990. B44 is a 1970 edition of earlier work. B47 was reissued in 2019. B25 is a modern Chinese translation of earlier fiction. Its paired-language marketing does not describe the submitted text. B31 is marked Level 2D in the PDF despite the Level 3 title in the CSV. It contributed an English dialogue. B49 has a 2002 preface. B55 lacks a clear date in the available text. The manifest identifies dates available solely from the CSV. Cover dates and PDF creation times were insufficient evidence by themselves. Later digitization notices, including archive notices dated 2023–24, were excluded from scored text. The B14 packet contains historical reproductions and recurring instructional material. Source publication date cannot establish composition date or rule out modern edits.</p>
+<summary>Initial sample · detailed methods</summary><div class="methods"><h3>Sampling and dates</h3>
+<p>Each of 31 subjects had one book dated 1970–1994 and one dated 1995–2020. The supplied sample excluded reference works. The original sampling frame and random draw were unavailable for verification. The study assumes human authorship based on publication dates.</p>
+<p>The ZIP contained 2,023,533,316 bytes. Its SHA-256 was 48b2b50f93a113cff69dd73ce07b4076a575f516de700777164e8280a24f96c7. All 62 PDF MD5 hashes matched the catalog, which arrived after scoring began and confirmed the pairs in ZIP order.</p>
+<p>The author field gives the credit for the volume, including editors and organizations. Chapter authors were not coded separately. Genre describes the book. A poetry volume, for example, may contribute prose commentary.</p>
+<p><strong>Dates and editions</strong></p>
+<p>B19 has print and digital copyrights of 2001 and 2003. B46 uses the 1992 copyright for sampling and 1995 for the softcover edition. B32 is a 1990 printing of the 1987 seventh edition. B44 is a 1970 edition of an earlier work. B47 is a 2019 reissue. B49 has a 2002 preface. B55 relies on the catalog date.</p>
+<p>B14 includes historical reproductions and repeated teaching material. B25 contributed a Chinese translation. B31 contributed English dialogue from a PDF marked Level 2D, listed as Level 3 in the catalog. The screen excluded archive notices dated 2023–24. Publication dates alone cannot rule out later edits.</p>
 <h3>Text recovery</h3>
-<p>The original layer, page coordinates, original OCR readings, crop candidates, decisions and submissions are separate. PyMuPDF 1.28.2 provided layer inspection and page rendering. Books with fewer than 100 extracted characters on over 90% of pages were routed to RapidOCR. The orientation and layout problems in B14 and reversed Arabic layer in B27 also warranted image OCR. For other books the extraction script retained embedded text, including earlier OCR where present, and classified origin using page imagery and inspection. B42 and B44 appear reflowed. Their PDFs may reproduce earlier OCR errors without retaining the original typesetting.</p>
-<p>RapidOCR 3.10.1 ran mobile PP-OCRv5 detection and script-specific recognition with ONNX Runtime 1.32.0 on courtproj CPUs and a dedicated Colab T4. The principal rendering used grayscale JPEG at quality 92, maximum side 1,700 pixels, capped at four times PDF coordinates. The early Colab test on B02 p43 used a larger render. Colab used Google's hosted MCP and existing credential helpers. No unrelated runtimes were assigned study work.</p>
-<p>A dedicated L4 ran Qwen/Qwen2.5-VL-7B-Instruct-AWQ, revision 536a35794df8831aa814970ee8f89eff577e7718, under vLLM 0.35.0 in half precision. Batched inference used temperature zero, a 384-token response cap, a 6,144-token context and one image. The batched instruction was</p>
+<p>PyMuPDF 1.28.2 extracted text and coordinates and rendered the pages. RapidOCR handled books with fewer than 100 extracted characters on over 90% of pages, plus B14 (page orientation) and B27 (reversed Arabic). Other books retained their embedded text, including existing OCR. B42 and B44 appear to be reflowed editions and may contain earlier OCR errors.</p>
+<p>RapidOCR 3.10.1 used PP-OCRv5 mobile detection, script-specific recognition and ONNX Runtime 1.32.0 on CPUs and a Colab T4. Grayscale JPEG renders used quality 92, a maximum side of 1,700 px and a 4× scale limit. The first B02 p. 43 test used a larger image.</p>
+<p>Qwen/Qwen2.5-VL-7B-Instruct-AWQ ran on an L4 with vLLM 0.35.0 in half precision. Revision 536a35794df8831aa814970ee8f89eff577e7718 used one image, temperature 0, a 6,144-token context and a 384-token output limit. The transcription prompt follows.</p>
 <blockquote>
 <p>Transcribe only visible print exactly as it appears, including errors, punctuation and spacing. Never complete, rewrite, translate or guess. Use [illegible] for uncertain marks. Return only the transcription.</p>
 </blockquote>
-<p>The early single-crop test and the batched implementation are in vision_bg.py and gpu.py. Line confidence below 0.93 was a review trigger. Processing started in file order and later prioritized longer prose in unfinished books. Not all flagged lines received vision review. Image review covered uncertain typography, missing characters, unusual strings, page direction, columns, mixed scripts and disagreement with alternate OCR. Candidate generation by itself did not change a reading. A reviewer compared proposed substitutions with source crops. For example, on B00 p32 Qwen completed part of a word divided across two lines. The printed fragment was retained instead. The corrections indicator covers both verified Qwen substitutions and direct visual corrections. No free-form rewriting was authorized. This was selective transcription review, not comprehensive proofreading.</p>
-<p>B54's two columns were reordered by horizontal position. For B31, the instructional columns were rerendered individually at up to 2,200 pixels and ordered left to right. The script gates short runs at changes of language. The eligible dialogue was checked directly against both source columns. For B15, red characters dropped out in grayscale. The B15 check repeated recognition on minimum-channel, contrast-adjusted color renderings, tried Qwen on the upper story region, and compared alternate Tesseract readings. Song and vocabulary pages interrupted every short story before 500 study words. No candidates from this experiment entered submissions.</p>
+<p>Line confidence below 0.93, missing characters, unusual strings, mixed scripts, layout and OCR disagreements triggered review. Review began in file order and later prioritized longer prose. Some flagged lines received no vision check.</p>
+<p>Each accepted substitution was checked against a crop. On B00 p. 32, Qwen completed a word split across two lines. The transcription kept the printed fragment. The correction count includes verified Qwen readings and direct image corrections.</p>
+<p>B54 required reordering two columns by horizontal position. B31 columns were rendered separately at up to 2,200 px, read left to right and split at language changes. Both column images confirmed the English dialogue.</p>
+<p>Grayscale lost red characters in B15. A second pass used minimum-channel contrast, Qwen on the upper story region and Tesseract. Songs and vocabulary lists split each story into fewer than 500 consecutive prose words. B15 contributed no text.</p>
 <h3>Quality checks and selection</h3>
-<p>For each assessed volume, validate.py partitions nonempty pages using confidence, character anomalies, line patterns and sparse text. Python random sampling without replacement used seed 3673 plus ZIP index and selected up to five pages per available stratum. Tesseract 5.3.4 independently read the sampled images, using the applicable language models. Character distance uses NFC and removes whitespace. Word distance uses ICU tokens. Each is divided by the longer sequence length. These values measure disagreement, including layout and OCR errors on either side. They are not ground-truth error rates. Some volumes have no ordinary pages under this definition. Samples include pages subsequently excluded, such as bibliographies. Direct inspection covered additional image excerpts. The private quality log identifies checks, including matched neighboring negatives. Vision substitutions were crop-checked individually. The sample of pages does not establish that all earlier OCR or digital text is faithful.</p>
-<p>The protocol was specified before scoring and the operational details were refined before the main batches. Books were frozen individually as they finished, in waves. Titles, nonnarrative front and back matter, running heads, captions, formulas, code, diagrams, tables, answer keys, vocabulary lists, verse, exercise-only material, bibliographies and indexes were filtered with page ranges and block heuristics. Narrative explanations and dialogue could qualify. The page ranges and layout-specific rules are in books.py, assemble.py and listening.py. Reasons are recorded in blocks.jsonl and the per-book counts. The front/back/contents category is also the default for out-of-range pages, including omitted nonprose sections. Some short text, table content, headers, OCR errors, footnotes or pieces of equations can survive. Some prose was lost. Broad B13 filtering is examined separately below.</p>
-<p>Retained blocks follow source order after layout correction. The assembler closes a run at excluded pages and sizeable low-confidence gaps. It can concatenate retained text on either side of short excluded blocks. The process does not add connecting words. Whitespace was collapsed within layer blocks. For line-ending hyphens, the main-batch rule removed discretionary breaks and joined visible hyphenations only when the combined word occurred elsewhere in the volume. This automated heuristic departed from individual image checking of every join. See joins.jsonl. RapidOCR lines normally use a space separator except in Chinese. These decisions can affect the detector.</p>
-<h3>Passage boundaries and accounting</h3>
-<p>ICU 74 word breaks with locale zh and status at least 100 count lexical tokens and numbers for all scripts. Each passage records its exact text, SHA-256 and zero-based half-open Unicode offsets. Within each run choose the latest paragraph break at 900–1,000 words, otherwise a sentence break in the same range, otherwise the limit. When 1,001–1,499 words remain, prefer a natural split near half subject to the 500-word minimum. Runs under 500 cannot qualify. No repeated exact passage was submitted for sample credit. Deduplication used hashes in processing order. Distinct printings and approximate repetitions are harder to detect. No material was created to fill a shortfall.</p>
-<p>A five-item transport pilot used checked windows from B29, B56, B02, B48 and B27, representing English, Russian, Chinese, Bengali and Arabic. The lowest SHA-256 of the candidate ID in each window was selected. The Lithuanian volume contained verse. The pilot used initial readings. The primary analysis excludes the pilot and reserves every page touched by a pilot passage. These windows account for 3,868 unique words, 34 units.</p>
-<p>The submission script used <a href="https://docs.pangram.com/api-reference/bulk-api">Pangram's Bulk API</a> on text.external-api.pangram.com, pinned pangram-4.1 and requested no public dashboard links. POST /bulk was followed by GET /bulk/{bulk_id} and GET /bulk/{bulk_id}/results. Requests were written and synchronized before POST. A reserved body without an ID requires reconciliation. GET requests can resume from a recorded ID. The script retrieved completed jobs immediately within the documented 48-hour window and retained raw timestamps, page replies and model output. Jobs were limited to 80 items and a conservative estimate of 850 units under the 1,000-unit maximum.</p>
-<p>ICU word counts and API window counts use different boundaries. Chinese text was submitted as extracted.</p>
+<p>The page sample separated ordinary and suspect pages by confidence, unusual characters, line patterns and text density. Python drew up to five pages per available group without replacement (seed 3673 plus ZIP index). The draw included later exclusions such as bibliographies. Some books had no ordinary pages.</p>
+<p>Tesseract 5.3.4 reread the images with language-specific models. Character comparisons used NFC without whitespace. Word comparisons used ICU tokens. Each edit distance was divided by the longer sequence length. Differences can come from either OCR engine or from reading order.</p>
+<p>Selection rules were set before scoring and refined before the main batches. The page and block filters excluded titles, running heads, nonnarrative front and back matter, captions, formulas, code, diagrams, tables, answer keys, vocabulary lists, verse, exercises, bibliographies and indexes. Dialogue and narrative explanations could qualify.</p>
+<p>The front matter category also counts pages outside the selected ranges. The filters sometimes dropped prose or retained headers, footnotes, table fragments and equations. The B13 retests restore omitted prose.</p>
+<p>Retained blocks follow page order after column correction. An excluded page or long low-confidence gap ended a run. Short excluded blocks could leave two adjacent fragments. Within blocks, repeated whitespace became a single space. RapidOCR lines were joined with a space except in Chinese.</p>
+<p>The assembler removed discretionary line breaks. It joined visible hyphenations only if the joined word occurred elsewhere in the book. This automated rule replaced individual checks of each join.</p>
+<h3>Text boundaries and API requests</h3>
+<p>ICU 74 counted lexical tokens and numbers across scripts using locale zh and break status ≥100. Each submission has a SHA-256 hash and zero-based Unicode offsets with an exclusive end.</p>
+<p>A run split at the last paragraph break between 900 and 1,000 words, then at a sentence break in that range, then at the limit. With 1,001–1,499 words left, the split fell near the midpoint. Each part required at least 500 words. Hashes removed exact duplicates in processing order. Similar editions can share wording.</p>
+<p>The pilot used B29 (English), B56 (Russian), B02 (Chinese), B48 (Bengali) and B27 (Arabic). The lowest SHA-256 hash of a candidate ID within each checked range determined selection. The five submissions used 3,868 words and 34 units. All pages they touched were excluded from the main sample.</p>
+<p>The <a href="https://docs.pangram.com/api-reference/bulk-api">Bulk API</a> requests used pangram-4.1 with public links disabled. Jobs contained up to 80 items and 850 estimated units against the 1,000-unit maximum.</p>
+<p>Each request body was saved before POST /bulk. Polling used GET /bulk/{bulk_id} and GET /bulk/{bulk_id}/results. Requests with an uncertain response required reconciliation before any retry. Completed jobs were downloaded within the 48-hour retention period.</p>
 <h3>Analysis</h3>
-<p>The <a href="https://www.pangram.com/research/model-card/pangram-4-1">4.1 model card</a> informed support coding. Supported main passages in English, Chinese, Russian and Arabic with consistent version, fractions and label enter the primary denominator. Bengali is reported separately even when an answer was returned. Lithuanian had no eligible passage. Technical failures, missing or ambiguous responses and unsupported inputs cannot count as true negatives.</p>
-<p>The strict event requires a generated fraction of 1, assisted and human fractions of 0, and no contradictory label. The fraction sum tolerance is 10⁻⁶. Alternative definitions count majority generation, any positive fraction, fractions above 10⁻¹² and discrete segments. A nonzero fraction alone can be numerically tiny. Preserve the original headline, verdict, fractions, segment counts and every window including scores. Use separate estimates for assisted and partially generated text.</p>
-<p>Passage weights count each passage once. Book weights average within-book passage rates equally. Word weights count all words in qualifying passages. The weighted mean generated fraction is a different quantity. Percentile intervals resample whole books with replacement 10,000 times using NumPy default_rng seed 3673. A second analysis resamples represented subject clusters with their books together. Single-book or all-zero estimates do not have useful empirical bootstrap intervals. Group tables include several very small cells. No population inference, multiplicity-adjusted findings or causal claims are intended.</p>
-<p>Exploratory features include low-confidence line share, sampled page OCR disagreement, word types, rare words seen at most once outside that book in the same language, punctuation-delimited sentence lengths, digits, script mixture and line hyphenation. Sentence lengths are proxies sensitive to punctuation loss and abbreviations. Comparisons are descriptive and condition on available data.</p>
-<h3>Post-classification checks</h3>
-<p>After the first two segment flags the researcher requested reruns on suspect transcriptions. This was an amendment. All original results remain in the analysis. The review trigger includes every generated or assisted segment and nonstandard headline or short verdict. Review uses full-page images, the original extraction, and independent Tesseract readings. The rechecks restored missing prose within the original endpoints, following the visible wording and excluding nonprose tables. Primary tables retain the original classifications. The resulting variants exceed 1,000 words because they restore omissions. Neither passage was split or counted as new sample text. Their exact changes are reproducible in recheck.py. The comparison is conditional on detection. No causal attribution is possible.</p>
-<p>After the reruns, Claude Opus 5.5 independently read five cropped images without detector output, using only an exact transcription instruction. The checks covered both flagged areas, a line-ending hyphen, a Chinese technical line and an unresolved bleed-through crop. No Claude output was substituted. The private verification file contains the instruction, model name, image hashes and response. This was an additional review, not the model used to score text. The original evidence and corrected comparisons remain separate.</p>
-<h3>Audit totals and deviations</h3>
-<p>The extraction inventory contains 17,010 pages, including 10,646 pages run through RapidOCR in 36 books. The original checklist for the final comparison covered 565 pages, 281 ordinary and 284 suspicious, in 61 volumes. This included 336 RapidOCR pages, 123 pages provisionally classified as digital and 106 classified as embedded OCR. Page classifications use image coverage. Book categories also use visual inspection, so those classifications can differ. The diagram-only volume B40 was not sampled for prose validation. Files in the check series contain the alternate OCR, and the archive records distances. B54 median character disagreement in ten sampled pages decreased from 75.61% to 0.58% after column ordering. This check used the same pages before and after reordering. The comparison for B31 used the original OCR. Its short English dialogue was separately verified on both column images. The picture-book count never depended on accepting unverified vision readings.</p>
-<p>The B13 rechecks used independent recognition of whole grayscale pages rendered at three times PDF coordinates, Tesseract English, page segmentation mode 6. Automated word alignment proposed discrepancies. The reviewer checked print for each change and kept source omissions and character substitutions separate from edits to grammar or style. Original portions from PDF pages 126–128 and 220–222 were paired with the immediately subsequent passages crossing pages 128 and 222. Only the two suspect passages were resubmitted. All scan and transcript artifacts are in the private package. The exact original decisions are recoverable from the request bytes. A later re-extraction may differ on borderline characters or formatting. Publication by 2020 does not guarantee the absence of later scanning, transcription, editing or machine involvement.</p>
+<p>Under the <a href="https://www.pangram.com/research/model-card/pangram-4-1">4.1 model card</a>, the initial sample included English, Chinese, Russian and Arabic results with consistent versions, fractions and labels. Bengali results appear separately. The Lithuanian volume contained verse and yielded no eligible prose. Missing, failed, ambiguous and unsupported responses were excluded from the rates.</p>
+<p>The original rule required an AI-generated fraction of 1, human and assisted fractions of 0 and a consistent label. Fractions had to sum to 1 within 10⁻⁶. Alternative rules used ≥50%, any positive fraction, a fraction above 10⁻¹² or a labeled segment. Very small positive fractions can occur without a flagged segment.</p>
+<p>Submission weighting counts each submission once. Book weighting averages within-book rates. The word-weighted submission rate includes every word in qualifying submissions, whereas the headline count includes only words in flagged segments.</p>
+<p>The initial bootstrap used NumPy default_rng with seed 3673 and 10,000 draws. A second calculation resampled subjects with their books together. With a single book or no events, the observed sample gives little information about uncertainty.</p>
+<p>The text comparison covered low-confidence lines, OCR disagreement, word types, rare words, sentence length, digits, mixed scripts and line-end hyphens. Rare words occurred at most once outside the book in its language sample. Sentence boundaries used punctuation and can be affected by abbreviations or OCR loss.</p>
+<h3>Retest procedure</h3>
+<p>The retest rule was added after the first flags. Review covered AI-generated or assisted segments and unexpected headlines or short verdicts. Full-page images and independent Tesseract readings were compared with the submitted text. Restoring omitted prose within the original endpoints took both submissions above 1,000 words. Each was retested intact. The main counts retain the original results.</p>
+<p>After the retests, Claude Opus 5.5 transcribed five crops without seeing Pangram’s output. They covered both flagged areas, a line-end hyphen, a Chinese technical line and a crop with unresolved bleed-through. No Claude text entered the submissions.</p>
+<h3>Page checks</h3>
+<p>RapidOCR processed 10,646 of 17,010 pages in 36 books. Validation covered 565 pages in 61 books, split into 281 ordinary and 284 suspect pages. Of those, 336 used RapidOCR, 123 appeared digital and 106 had embedded OCR. Page classification used image coverage. Book classification also used visual inspection. B40 contained only diagrams.</p>
+<p>Reordering B54’s columns reduced median character disagreement on the same ten pages from 75.61% to 0.58%. The B31 comparison used the original OCR before the separate dialogue check.</p>
+<p>For B13, Tesseract English (PSM 6) read grayscale pages at 3× scale. Word alignment identified differences for comparison against the print. The review paired pages 126–128 and 220–222 with the following submissions crossing pages 128 and 222. Only the two flagged submissions went back to Pangram.</p>
 </div></details></details>
     </section>
     <section class="benchmark-section" aria-labelledby="data">
       <h2 id="data">Study data</h2>
       <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 86 CSVs ↓</a></div>
-      <p>Includes the primary passage outcomes, pooled estimates, displayed tables and initial-round supporting analyses. Book IDs group passages from the same volume. No book text is included.</p>
+      <p>The ZIP contains the tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
     </section>
     </div>
   </main>

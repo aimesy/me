@@ -1,0 +1,261 @@
+"""Render both AMYC Data pages, inline charts and CSV links from one public study archive.
+
+Run python3 scripts/build-benchmark.py after replacing the ZIP with the new
+study export. Use --check to verify the checked-in pages without writing files.
+Only explicitly selected quotations in benchmark/citations.json can appear.
+"""
+import argparse
+import csv
+import html
+import io
+import json
+import re
+import zipfile
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TEMPLATES = ROOT / 'scripts/benchmark'
+ROUTE = '/data/pangram/'
+DIRECTORY = ROOT / ROUTE.strip('/')
+ARCHIVE = DIRECTORY / 'pangram-study-tables.zip'
+LANGUAGE_TABLES = ('words-by-language', 'books-by-language')
+BREAKDOWNS = {'method', 'genre', 'sample_decade', 'sample_period', 'sample_year', 'subject', 'book', 'author'}
+CHARTS = {**dict.fromkeys(BREAKDOWNS, 2), 'words-by-language': 2, 'books-by-language': 1,
+          'weighting': 2, 'rechecks': 4}
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+
+def read_archive(path):
+    with zipfile.ZipFile(path) as z:
+        require(len(set(z.namelist())) == len(z.namelist()), 'Duplicate CSV filename')
+        require(all(re.fullmatch(r'[a-zA-Z0-9_-]+\.csv', f) for f in z.namelist()), 'Expected CSV filenames')
+        return {Path(f).stem: z.read(f) for f in z.namelist()}
+
+
+def parse(raw):
+    return list(csv.reader(io.StringIO(raw.decode('utf-8-sig'))))
+
+
+def records(rows):
+    return [dict(zip(rows[0], row, strict=True)) for row in rows[1:]]
+
+
+def display(name, i, value):
+    if (i == 0 and name in ('sample_year', 'sample_decade')) or (i == 1 and name == 's3-coverage'):
+        return esc(value)
+    return f'{int(value):,}' if re.fullmatch(r'-?\d+', value) else esc(value)
+
+
+def preview(kind, table):
+    tested, flagged = ('Words submitted', 'Words flagged') if kind == 'words' else ('Books tested', 'Books flagged')
+    anchor = 's1' if kind == 'words' else 's2'
+    groups = [(r['Language'], int(r[tested]), int(r[flagged])) for r in records(table)]
+    total = groups.pop()
+    n = len(groups)
+    visible = groups[:3]
+    if n > 3:
+        visible.append((f'{n - 3} others', sum(r[1] for r in groups[3:]), sum(r[2] for r in groups[3:])))
+
+    def row(label, count, marked):
+        pct = 100 * count / total[1]
+        bar = '' if label == 'Total' else f'<span class="sample-bar" aria-hidden="true"><span style="width:{pct:.5f}%"></span></span>'
+        css = ' class="flagged"' if marked else ''
+        return f'<tr><th scope="row">{esc(label)}</th><td>{bar}{count:,}</td><td{css}>{marked:,}</td></tr>'
+
+    return f'''<div class="sample-{kind}">
+            <table aria-label="{kind.capitalize()} tested and flagged by language">
+              <thead><tr><th scope="col">Language</th><th scope="col">Tested</th><th scope="col">Flagged</th></tr></thead>
+              <tbody>
+                {chr(10).join('                ' + row(*r) for r in visible).lstrip()}
+              </tbody>
+              <tfoot>{row(*total)}</tfoot>
+            </table>
+            <a class="breakdown" href="{ROUTE}#{anchor}">All {n} languages <span aria-hidden="true">→</span></a>
+          </div>'''
+
+
+def interval_chart(row, estimates, scale):
+    key = row[1].lower()
+    values = estimates['full' if row[0] == 'Entire passage' else 'generated_segment']
+    left, point, right = [2 + 120 * float(values[key + '_' + field]) / scale for field in ('lo', 'rate', 'hi')]
+    return (f'<svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path>'
+            f'<path d="M{left} 6H{right}" stroke="currentColor" stroke-width="3"></path>'
+            f'<circle cx="{point}" cy="6" r="5" fill="currentColor"></circle></svg>')
+
+
+def chart(number, maximum):
+    width = 120 * number / max(1, maximum)
+    return ('<svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none">'
+            '<rect width="120" height="8" fill="#e5eeee"></rect>'
+            f'<rect width="{width}" height="8" fill="currentColor"></rect></svg>')
+
+
+def render_table(name, rows, estimates, scale):
+    headers, data = rows[0], rows[1:]
+    title = name.replace('-', ' ')
+    column = CHARTS.get(name)
+    width = ''
+    if column is not None:
+        max_chars = max((len(display(name, column, r[column])) for r in data), default=1)
+        width = f' style="--number-width:{max_chars}ch"'
+        if name != 'weighting':
+            maximum = max((int(r[column]) for r in data), default=1)
+    result = [f'<div class="sheet" tabindex="0" role="region" aria-label="{esc(title.capitalize())}">'
+              f'<table aria-label="{esc(title)}"{width}><thead>',
+              '<tr>' + ''.join(f'<th scope="col">{esc(x)}</th>' for x in headers) + '</tr>',
+              '</thead><tbody>']
+    for row in data:
+        require(len(row) == len(headers), 'Invalid row length in ' + name)
+        flags = name in LANGUAGE_TABLES and int(row[column + 1]) > 0 and row[0] != 'Total'
+        css = ' class="total"' if row[0] == 'Total' else ' class="has-flag"' if flags else ''
+        cells = [f'<tr{css}><th scope="row">{display(name, 0, row[0])}</th>']
+        for i, raw in enumerate(row[1:], 1):
+            value = display(name, i, raw)
+            css = ' class="flagged"' if flags and i == column + 1 else ''
+            if i == column:
+                svg = interval_chart(row, estimates, scale) if name == 'weighting' else chart(int(raw), maximum)
+                value = f'{svg}<span class="bar-number">{value}</span>'
+            cells.append(f'<td{css}>{value}</td>')
+        result.append(''.join(cells) + '</tr>')
+    result.append('</tbody></table></div>')
+    return '\n'.join(result)
+
+
+def retest_bars(rows):
+    blocks = []
+    peak = max(int(r[k]) for r in rows for k in ('Flagged', 'Flagged after'))
+    top = max(10, (peak + 9) // 10 * 10)
+    for r in rows:
+        pages = esc(r['PDF pages'])
+        before, after = int(r['Flagged']), int(r['Flagged after'])
+        label = f'PDF pp. {pages}, flagged before OCR correction {before} words, after correction {after} words.'
+        fields = [f'<div class="pair" role="img" aria-label="{label}"><b>pp. {pages}</b><div>']
+        for style, value in [('', before), (' after', after)]:
+            fields.append(f'<div class="track{style}"><div style="width:{100 * value / top:.2f}%"></div><strong>{value}</strong></div>')
+        blocks.append(''.join(fields) + '</div></div>')
+    return '\n      '.join(blocks)
+
+
+def render_examples(citations, segments, retests):
+    source_pages = {row['PDF pages'].split('–')[0]: row['PDF pages'] for row in retests}
+    index = {(r['Book'], int(r['First PDF page of input']), int(r['Window'])): r for r in segments}
+    result = []
+    used = set()
+    for excerpt in citations['excerpts']:
+        key = (excerpt['book'], excerpt['page'], excerpt['window'])
+        require(key in index and key not in used, 'Unmatched or duplicate excerpt')
+        used.add(key)
+        r = index[key]
+        count = int(r['ICU words'])
+        require(count == int(r['Last word']) - int(r['First word']) + 1, 'Invalid segment length')
+        pages = esc(source_pages[r['First PDF page of input']])
+        result.append(f'''      <figure class="flag-example">
+        <figcaption><b>PDF pp. {pages}</b><span>Words {int(r['First word']):,}–{int(r['Last word']):,}</span></figcaption>
+        <blockquote dir="auto"><mark>{esc(excerpt['text'])}</mark></blockquote>
+        <div class="flag-size"><b>{count:,} words</b><span>{esc(r['Confidence'])} confidence</span></div>
+      </figure>''')
+    return '<section id="flagged-text" class="flag-examples" aria-label="Flagged text as submitted">\n' + '\n'.join(result) + '\n    </section>'
+
+
+def render(raw, citation):
+    t = {k: parse(v) for k, v in raw.items()}
+    outcomes = records(t['passage-outcomes'])
+    words = sum(int(r['words']) for r in outcomes)
+    flagged = sum(int(r['marked']) for r in outcomes)
+    books = len({r['book'] for r in outcomes})
+    languages = len({r['language'] for r in outcomes})
+    marked_rows = [r for r in outcomes if int(r['marked'])]
+    affected = {r['book'] for r in marked_rows}
+    years = [int(r['sample_year']) for r in outcomes if r['sample_year'].isdigit()]
+    for name, n, f in zip(LANGUAGE_TABLES, (words, books), (flagged, len(affected))):
+        require(len(t[name]) == languages + 2, 'Language count disagrees with outcomes')
+        col = CHARTS[name]
+        for i, expected in ((col, n), (col + 1, f)):
+            require(int(t[name][-1][i]) == expected == sum(int(r[i]) for r in t[name][1:-1]), 'Mismatch in ' + name)
+    segments = records(t['flagged-spans'])
+    require(sum(int(r['ICU words']) for r in segments) == flagged, 'Flagged span count mismatch')
+    mismatches = [r for r in segments if r['ICU words'] != r['API words']]
+    diff = ''
+    if len(mismatches) == 1:
+        m = mismatches[0]
+        diff = f'The difference is in the segment with {int(m["ICU words"])} ICU words and {int(m["API words"])} Pangram words.'
+    retests = records(t['ocr-before-after'])
+    final = retests.pop()
+    after = int(final['Rechecked words'])
+    missed = [r for r in outcomes if int(r['matched_words']) != int(r['words'])]
+    model = dict(t['parameters'][1:])['Pangram Bulk API'].split()[0].replace('pangram-', 'Pangram ')
+    estimates = {r['endpoint']: r for r in records(t['pooled-estimates'])}
+    scale = max(.002, *(float(estimates['generated_segment'][k + '_hi']) for k in ('word', 'passage', 'book')))
+    source = citation['source']['B13']
+    title = esc(source['title'])
+    credit = f'{title} ({esc(source["publisher"])}, {int(source["year"])})'
+    book_count = 'one book' if len(affected) == 1 else f'{len(affected):,} books'
+    result = f'<strong>{flagged:,} words in {book_count}</strong>'
+    if affected == {'B13'}:
+        result += ', ' + credit
+    blurb = (f'Performed Pangram testing on {books:,} books containing {words:,} words in {languages} languages; '
+             f'Pangram flagged only {result}.')
+    chin = next(int(r[2]) for r in t['words-by-language'][1:] if r[0] == 'Chinese')
+    values = dict(
+        title=esc(citation['title']), route=ROUTE, archive=ROUTE + ARCHIVE.name,
+        downloads=f'{len(t)} CSVs', words=f'{words:,}', flagged=f'{flagged:,}', affected=f'{len(affected):,}',
+        books=f'{books:,}', languages=languages, blurb=blurb, model=esc(model),
+        years=f'{min(years)}–{max(years)}', per_million=f'{flagged / words * 1e6:.2f}',
+        book_rate=f'{len(affected) / books:.2%}', chinese_share=f'{chin / words:.1%}',
+        retest_title=title, net_added=f'{after - int(final["Original words"]):,}',
+        api_words=f'{sum(int(r["API words"]) for r in segments):,}', count_difference=diff,
+        unmatched=f'{len(missed):,}', unmatched_words=f'{sum(int(r["words"]) for r in missed):,}',
+        interval_note='All flags came from one book. The interval describes this sample only.' if len(affected) == 1 else '',
+        full=int(estimates['full']['positive']), submissions=f'{len(outcomes):,}',
+        segment_note=f'The {flagged:,} flagged words fall in {len(segments)} segments across {len(marked_rows):,} submissions.',
+        observed_defects=int(t['quality-sensitivity'][2][1]), interval_scale=f'{100 * scale:.3f}',
+        source_note=f'<em>{title}</em> ({esc(source["publisher"])}, {int(source["year"])}). After OCR correction, Pangram flagged {int(final["Flagged after"]):,} of {after:,} words in the {len(retests)} retests.',
+        examples=render_examples(citation, segments, retests), retest_bars=retest_bars(retests))
+    files = {}
+    def fill(m):
+        task, _, name = m[1].partition(':')
+        if task == 'table':
+            files[DIRECTORY / 'tables' / (name + '.csv')] = raw[name]
+            return render_table(name, t[name], estimates, scale)
+        if task == 'download':
+            return (f'<div class="dl"><a download="{name}.csv" href="{ROUTE}tables/{name}.csv" '
+                    f'aria-label="Download {name.replace("-", " ")} CSV">CSV ↓</a></div>')
+        if task == 'preview':
+            return preview(name, t[name + '-by-language'])
+        return str(values[task])
+    for key, path in [('catalog', DIRECTORY.parent / 'index.html'), ('report', DIRECTORY / 'index.html')]:
+        template = (TEMPLATES / (key + '.html.in')).read_text(encoding='utf-8')
+        body = re.sub(r'\{\{([a-z0-9_:-]+)\}\}', fill, template).rstrip()
+        text = path.read_text(encoding='utf-8')
+        text = re.sub(r'  <main .*?</main>', lambda m: body, text, flags=re.S)
+        desc = re.sub('<[^>]+>', '', blurb)
+        text = re.sub(r'(<meta (?:property|name)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m[1] + desc, text)
+        files[path] = text.encode('utf-8')
+    return files
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    files = render(read_archive(ARCHIVE), json.loads((TEMPLATES / 'citations.json').read_bytes()))
+    for path, expected in files.items():
+        if path.exists() and path.read_bytes() == expected:
+            continue
+        if args.check:
+            raise SystemExit(f'Rebuild {path.relative_to(ROOT)} with python3 scripts/build-benchmark.py')
+        path.write_bytes(expected)
+        print('Updated', path.relative_to(ROOT))
+
+
+if __name__ == '__main__':
+    main()

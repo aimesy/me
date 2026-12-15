@@ -1,0 +1,37 @@
+  <main class="app-shell data-catalog">
+    <section class="project" id="pangram" aria-labelledby="pangram-title">
+      <div class="project-copy">
+        <div class="project-head">
+          <div>
+            <h2 id="pangram-title"><a href="{{route}}">{{title}}</a></h2>
+          </div>
+        </div>
+        <div class="project-note">
+          <p>{{blurb}}</p>
+        </div>
+        <div class="metrics" aria-label="Study sample">
+          <div class="metric"><b>{{words}}</b><span>Words</span></div>
+          <div class="metric"><b>{{books}}</b><span>Books</span></div>
+          <div class="metric"><b>{{languages}}</b><span>Languages</span></div>
+        </div>
+        <div class="links" aria-label="Pangram benchmark links">
+          <a class="hbtn" href="{{route}}">Read report</a>
+          <a class="hbtn" href="{{route}}#s7">Methods</a>
+          <a class="hbtn" href="{{archive}}" download>{{downloads}} · ZIP</a>
+        </div>
+      </div>
+      <aside class="preview-stack" aria-label="Pangram results preview">
+        <div class="mini-ui sample-preview" role="group" aria-label="Results by language">
+          <div class="mini-strip"><strong>{{model}}</strong><span>By language</span></div>
+          <input id="preview-words" type="radio" name="preview-unit" checked>
+          <input id="preview-books" type="radio" name="preview-unit">
+          <div class="mini-tools">
+            <label class="mini-button" for="preview-words">Words</label>
+            <label class="mini-button" for="preview-books">Books</label>
+          </div>
+          {{preview:words}}
+          {{preview:books}}
+        </div>
+      </aside>
+    </section>
+  </main>

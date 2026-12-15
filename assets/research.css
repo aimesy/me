@@ -402,3 +402,53 @@
   .benchmark table:is([aria-label="ocr before after"], [aria-label="word sensitivity"]) :is(thead, .total) > tr > *,
   .benchmark table[aria-label="ocr before after"] tr.total > * { font-weight: 700; }
 }
+
+.flag-examples {
+  display: grid;
+  gap: .36rem;
+  min-width: 0;
+  scroll-margin-top: var(--section-offset);
+}
+.flag-example {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr) 8.7rem;
+  gap: .8rem;
+  align-items: center;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: .56rem .9rem;
+  margin: 0;
+}
+.flag-example figcaption, .flag-size {
+  display: grid;
+  gap: .22rem;
+  color: var(--ink-2);
+  font: .71rem/1.36 var(--font-mono);
+}
+.flag-example b { color: var(--ink); }
+.flag-size { text-align: right; }
+.benchmark .flag-example blockquote {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font: .94rem/1.55 var(--font-serif);
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.flag-example mark {
+  background-color: color-mix(in srgb, var(--warn) 16%, var(--paper));
+  color: var(--ink);
+  padding: .05em .1em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+@media (max-width: 800px) {
+  .flag-example {
+    padding: .56rem .68rem;
+    gap: .46rem .2rem;
+    grid-template-columns: 1fr auto;
+  }
+  .flag-example blockquote { grid-column: 1 / -1; grid-row: 2; }
+  .flag-size, .flag-example figcaption { font-size: .66rem; }
+}

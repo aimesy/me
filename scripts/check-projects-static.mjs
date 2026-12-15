@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import vm from "node:vm";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 
 const projectsSource = readFileSync(new URL("../assets/projects.js", import.meta.url), "utf8").replaceAll("\r\n", "\n");
 const indexSource = readFileSync(new URL("../index.html", import.meta.url), "utf8").replaceAll("\r\n", "\n");
@@ -319,9 +321,10 @@ assert.ok(dataSource.includes(`<a href="${reportPath}">${reportTitle}</a>`));
 assert.match(dataSource, /<aside class="preview-stack"/);
 assert.ok(benchmarkSource.includes(`<h1>${reportTitle}</h1>`));
 assert.doesNotMatch(benchmarkSource, /<iframe\b|data:text\/csv|data:application\/zip/);
-assert.equal((benchmarkSource.match(/<table /g) || []).length, 70);
-assert.match(benchmarkSource, /<b>109<\/b> out of 8,867,426 words/);
-assert.match(benchmarkSource, /<b>1<\/b> out of 292 books/);
+execFileSync("python3", [fileURLToPath(new URL("./build-benchmark.py", import.meta.url)), "--check"]);
+const cited = JSON.parse(readFileSync(new URL("./benchmark/citations.json", import.meta.url)));
+assert.equal((benchmarkSource.match(/<figure class="flag-example">/g) || []).length, cited.excerpts.length);
+assert.ok(benchmarkSource.indexOf('id="flagged-text"') < benchmarkSource.indexOf('id="s1"'));
 for (const page of [dataSource, benchmarkSource]) {
   for (const [, href] of page.matchAll(/href="(?:\/data\/pangram\/)?#([^"]+)"/g)) {
     assert.ok(benchmarkSource.includes(`id="${href}"`), `Missing report anchor #${href}`);
