@@ -41,6 +41,21 @@ jobs:
           path: .
           retention-days: 1
 
+      # Pages can list zero artifacts immediately after a successful upload.
+      - name: Wait for the uploaded Pages artifact to be indexed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 8 10 15 20; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+                --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id' | grep -Eq '^[0-9]+$'; then
+              exit 0
+            fi
+          done
+          echo "::error::Pages artifact was not indexed for run $GITHUB_RUN_ID"
+          exit 1
+
       - name: Deploy site
         id: deployment
         uses: actions/deploy-pages@v4
