@@ -227,6 +227,9 @@ def render(raw, citation):
         m = mismatches[0]
         diff = f'The difference is in the segment with {int(m["ICU words"])} ICU words and {int(m["API words"])} Pangram words.'
     retests = records(t['ocr-before-after'])
+    single = records(t['single-character'])[:-1]
+    changed, = [r for r in single if int(r['Flagged before'])]
+    require(sum(int(x['Words']) for x in single) == int(t['single-character'][-1][1]), 'Retest count')
     final = retests.pop()
     after = int(final['Rechecked words'])
     missed = [r for r in outcomes if int(r['matched_words']) != int(r['words'])]
@@ -249,6 +252,9 @@ def render(raw, citation):
         books=f'{books:,}', languages=languages, blurb=blurb, model=esc(model),
         years=f'{min(years)}–{max(years)}', per_million=f'{flagged / words * 1e6:.2f}',
         book_rate=f'{len(affected) / books:.2%}', chinese_share=f'{chin / words:.1%}',
+        slash_page=esc(changed['PDF page of edit']), slash_pages=len(single),
+        slash_range=esc(changed['Retest word positions']),
+        slash_negatives=sum(r['Original classification'] == 'Human Written' for r in single),
         retest_title=title, net_added=f'{after - int(final["Original words"]):,}',
         api_words=f'{sum(int(r["API words"]) for r in segments):,}', count_difference=diff,
         edits=sum(int(r['Edits']) for r in records(t['rechecks']) if r['Text'] == 'Corrected'),

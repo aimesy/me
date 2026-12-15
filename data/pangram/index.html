@@ -98,7 +98,7 @@
         <div class="links">
           <a class="hbtn" href="#s3">OCR retests</a>
           <a class="hbtn" href="#s7">Methods</a>
-          <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>86 CSVs · ZIP</a>
+          <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>87 CSVs · ZIP</a>
         </div>
       </div>
     </section>
@@ -255,7 +255,24 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr class="total"><th scope="row">Total</th><td>1,949</td><td>109</td><td>2,177</td><td>0</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="ocr-before-after.csv" href="/data/pangram/tables/ocr-before-after.csv" aria-label="Download ocr before after CSV">CSV ↓</a></div>
-      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added 228 words in total. The two retests used 37 corrections in total, including “/ntangible” to “Intangible” on PDF page 128. The results cannot identify which changes affected the scores.</p>
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The 37 corrections added 228 words in total.</p>
+      <h3>Single-character retest · “/ntangible” → “Intangible”</h3>
+      <p>The original OCR misread an italic capital I as a slash on 8 pages. Each retest changed only that character. The main results count the original submissions once.</p>
+      <div class="sheet" tabindex="0" role="region" aria-label="Single character"><table aria-label="single character"><thead>
+<tr><th scope="col">PDF page of edit</th><th scope="col">Words</th><th scope="col">Flagged before</th><th scope="col">Flagged after</th><th scope="col">Retest word positions</th><th scope="col">Original classification</th><th scope="col">Retest classification</th></tr>
+</thead><tbody>
+<tr><th scope="row">61</th><td>986</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr><th scope="row">119</th><td>989</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr><th scope="row">128</th><td>983</td><td>72</td><td>13</td><td>912–924</td><td>Mostly Human Written</td><td>Mostly Human Written</td></tr>
+<tr><th scope="row">130</th><td>968</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr><th scope="row">190</th><td>990</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr><th scope="row">293</th><td>1,000</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr><th scope="row">298</th><td>981</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr><th scope="row">392</th><td>922</td><td>0</td><td>0</td><td></td><td>Human Written</td><td>Human Written</td></tr>
+<tr class="total"><th scope="row">Total</th><td>7,819</td><td>72</td><td>13</td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+      <div class="dl"><a download="single-character.csv" href="/data/pangram/tables/single-character.csv" aria-label="Download single character CSV">CSV ↓</a></div>
+      <p>On PDF page 128, only words 912–924 remained flagged. They precede the corrected word. Each version ran once.</p>
 <details>
 <summary>Flagged segments by word position</summary><div class="sheet" tabindex="0" role="region" aria-label="Flagged spans"><table aria-label="flagged spans"><thead>
 <tr><th scope="col">Book</th><th scope="col">First PDF page of input</th><th scope="col">Window</th><th scope="col">Confidence</th><th scope="col">First word</th><th scope="col">Last word</th><th scope="col">ICU words</th><th scope="col">API words</th></tr>
@@ -2249,7 +2266,8 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 </thead><tbody>
 <tr><th scope="row">Earlier jobs</th><td>265</td><td>9,336</td><td>27,427</td><td>1,097.08</td></tr>
 <tr><th scope="row">Multilingual extension</th><td>12</td><td>1,289</td><td>10,926</td><td>437.04</td></tr>
-<tr><th scope="row">All jobs</th><td>277</td><td>10,625</td><td>38,353</td><td>1,534.12</td></tr>
+<tr><th scope="row">Single-character checks</th><td>1</td><td>8</td><td>81</td><td>3.24</td></tr>
+<tr><th scope="row">All jobs</th><td>278</td><td>10,633</td><td>38,434</td><td>1,537.36</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="study-billing.csv" href="/data/pangram/tables/study-billing.csv" aria-label="Download study billing CSV">CSV ↓</a></div>
       <p>Billed units equal the credit deduction divided by $0.04. The total includes pilots, additional tests and retests.</p>
@@ -2354,12 +2372,12 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <h3>Page checks</h3>
 <p>RapidOCR processed 10,646 of 17,010 pages in 36 books. Validation covered 565 pages in 61 books, split into 281 ordinary and 284 suspect pages. Of those, 336 used RapidOCR, 123 appeared digital and 106 had embedded OCR. Page classification used image coverage. Book classification also used visual inspection. B40 contained only diagrams.</p>
 <p>Reordering B54’s columns reduced median character disagreement on the same ten pages from 75.61% to 0.58%. The B31 comparison used the original OCR before the separate dialogue check.</p>
-<p>For B13, Tesseract English (PSM 6) read grayscale pages at 3× scale. Word alignment identified differences for comparison against the print. The review paired pages 126–128 and 220–222 with the following submissions crossing pages 128 and 222. Only the two flagged submissions went back to Pangram.</p>
+<p>For B13, Tesseract English (PSM 6) read grayscale pages at 3× scale. Word alignment identified differences for comparison against the print. The review paired pages 126–128 and 220–222 with the following submissions crossing pages 128 and 222. The first two retests used all verified corrections. The separate single-character test covered every original submission from the book containing “/ntangible”, including 7 originally classified as human.</p>
 </div></details></details>
     </section>
     <section class="benchmark-section" aria-labelledby="data">
       <h2 id="data">Study data</h2>
-      <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 86 CSVs ↓</a></div>
+      <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 87 CSVs ↓</a></div>
       <p>The ZIP contains the tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
     </section>
     </div>

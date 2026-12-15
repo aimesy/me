@@ -46,7 +46,12 @@
       {{retest_bars}}
       {{table:ocr-before-after}}
       {{download:ocr-before-after}}
-      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added {{net_added}} words in total. The two retests used {{edits}} corrections in total, including “/ntangible” to “Intangible” on PDF page 128. The results cannot identify which changes affected the scores.</p>
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The {{edits}} corrections added {{net_added}} words in total.</p>
+      <h3>Single-character retest · “/ntangible” → “Intangible”</h3>
+      <p>The original OCR misread an italic capital I as a slash on {{slash_pages}} pages. Each retest changed only that character. The main results count the original submissions once.</p>
+      {{table:single-character}}
+      {{download:single-character}}
+      <p>On PDF page {{slash_page}}, only words {{slash_range}} remained flagged. They precede the corrected word. Each version ran once.</p>
 <details>
 <summary>Flagged segments by word position</summary>{{table:flagged-spans}}{{download:flagged-spans}}<p>Word positions start at 1 in each submission. ICU 74 counts {{flagged}} words in the flagged segments. Pangram counts {{api_words}}. {{count_difference}}</p>
 </details>
@@ -252,7 +257,7 @@
 <h3>Page checks</h3>
 <p>RapidOCR processed 10,646 of 17,010 pages in 36 books. Validation covered 565 pages in 61 books, split into 281 ordinary and 284 suspect pages. Of those, 336 used RapidOCR, 123 appeared digital and 106 had embedded OCR. Page classification used image coverage. Book classification also used visual inspection. B40 contained only diagrams.</p>
 <p>Reordering B54’s columns reduced median character disagreement on the same ten pages from 75.61% to 0.58%. The B31 comparison used the original OCR before the separate dialogue check.</p>
-<p>For B13, Tesseract English (PSM 6) read grayscale pages at 3× scale. Word alignment identified differences for comparison against the print. The review paired pages 126–128 and 220–222 with the following submissions crossing pages 128 and 222. Only the two flagged submissions went back to Pangram.</p>
+<p>For B13, Tesseract English (PSM 6) read grayscale pages at 3× scale. Word alignment identified differences for comparison against the print. The review paired pages 126–128 and 220–222 with the following submissions crossing pages 128 and 222. The first two retests used all verified corrections. The separate single-character test covered every original submission from the book containing “/ntangible”, including {{slash_negatives}} originally classified as human.</p>
 </div></details></details>
     </section>
     <section class="benchmark-section" aria-labelledby="data">
