@@ -490,7 +490,8 @@
   .source-heading { justify-content: space-between; }
   .source-score { gap: .1rem .7rem; }
 }
-.benchmark table[aria-label="unflagged review"] tr > :last-child {
+.benchmark table[aria-label="unflagged review"] tr > :last-child,
+.benchmark table[aria-label="edition checks"] tr > :last-child {
   text-align: left;
   min-width: 24ch;
   white-space: normal;

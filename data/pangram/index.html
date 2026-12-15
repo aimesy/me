@@ -90,7 +90,7 @@
     <div class="benchmark-body">
     <section class="study-lead" id="overview" aria-label="Benchmark results">
       <div>
-        <div class="study-edition">Pangram 4.1 · BOOKS PUBLISHED 1970–2020</div>
+        <div class="study-edition">Pangram 4.1 · PUBLICATION YEARS 1970–2020</div>
         <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>109</b> out of 8,867,426 words</div><div><b>1</b> out of 292 books</div></div>
       </div>
       <div class="study-context">
@@ -98,7 +98,7 @@
         <div class="links">
           <a class="hbtn" href="#s3">OCR retests</a>
           <a class="hbtn" href="#s7">Methods</a>
-          <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>91 CSVs · ZIP</a>
+          <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>93 CSVs · ZIP</a>
         </div>
       </div>
     </section>
@@ -346,6 +346,16 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 </tbody></table></div><div class="dl"><a download="block-exclusions.csv" href="/data/pangram/tables/block-exclusions.csv" aria-label="Download block exclusions CSV">CSV ↓</a></div>
 <p>The broader count includes all blocks omitted between two retained blocks on the same page, including genuine tables and captions. The last column counts omitted words outside the denominator.</p>
 </details>
+      <h3 id="length">Input length</h3>
+      <div class="sheet" tabindex="0" role="region" aria-label="Length check"><table aria-label="length check"><thead>
+<tr><th scope="col">Input length</th><th scope="col">Languages</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged words</th><th scope="col">Flagged per million</th></tr>
+</thead><tbody>
+<tr><th scope="row">500–749 words</th><td>24</td><td>251</td><td>1,112,263</td><td>0</td><td>0.0</td></tr>
+<tr><th scope="row">750–1,000 words</th><td>23</td><td>259</td><td>7,755,163</td><td>109</td><td>14.06</td></tr>
+<tr class="total"><th scope="row">Total</th><td>24</td><td>292</td><td>8,867,426</td><td>109</td><td>12.29</td></tr>
+</tbody></table></div>
+      <div class="dl"><a download="length-check.csv" href="/data/pangram/tables/length-check.csv" aria-label="Download length check CSV">CSV ↓</a></div>
+      <p>The study used a 500-word minimum. The 750-word cutoff was checked after scoring. Books may appear in both rows. The <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 model card</a> specifies a 50-word minimum.</p>
       <h3>Results by exclusion rule</h3>
       <div class="sheet" tabindex="0" role="region" aria-label="Word sensitivity"><table aria-label="word sensitivity"><thead>
 <tr><th scope="col">Included text</th><th scope="col">Books</th><th scope="col">Words</th><th scope="col">Flagged</th><th scope="col">Share flagged</th><th scope="col">Per million</th></tr>
@@ -356,6 +366,8 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">First two samples without initial screen flags</th><td>42</td><td>3,274,987</td><td>109</td><td>0.00333%</td><td>33.28</td></tr>
 <tr><th scope="row">Excluding Corporate Reporting</th><td>291</td><td>8,743,684</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
 <tr><th scope="row">Excluding all 10 books corrected in the control audit</th><td>282</td><td>8,690,217</td><td>0</td><td>0.00000%</td><td>0.0</td></tr>
+<tr><th scope="row">Inputs of at least 750 words</th><td>259</td><td>7,755,163</td><td>109</td><td>0.00141%</td><td>14.06</td></tr>
+<tr><th scope="row">Excluding the 2025 reprint (fa24)</th><td>291</td><td>8,866,900</td><td>109</td><td>0.00123%</td><td>12.29</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="word-sensitivity.csv" href="/data/pangram/tables/word-sensitivity.csv" aria-label="Download word sensitivity CSV">CSV ↓</a></div>
       <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. 78 submissions (71,264 words) differed. Each exclusion applies separately to the full sample. Exclusions based on the image reviews were chosen after scoring.</p>
@@ -2398,7 +2410,18 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <p>Each of 31 subjects had one book dated 1970–1994 and one dated 1995–2020. The supplied sample excluded reference works. The original sampling frame and random draw were unavailable for verification. The study assumes human authorship based on publication dates.</p>
 <p>The ZIP contained 2,023,533,316 bytes. Its SHA-256 was 48b2b50f93a113cff69dd73ce07b4076a575f516de700777164e8280a24f96c7. All 62 PDF MD5 hashes matched the catalog, which arrived after scoring began and confirmed the pairs in ZIP order.</p>
 <p>The author field gives the credit for the volume, including editors and organizations. Chapter authors were not coded separately. Genre describes the book. A poetry volume, for example, may contribute prose commentary.</p>
-<p><strong>Dates and editions</strong></p>
+<h3 id="editions">Dates and editions</h3>
+<div class="sheet" tabindex="0" role="region" aria-label="Edition checks"><table aria-label="edition checks"><thead>
+<tr><th scope="col">Book</th><th scope="col">Language</th><th scope="col">Catalog</th><th scope="col">Edition evidence</th><th scope="col">PDF pages</th><th scope="col">Tested words</th><th scope="col">Words flagged</th><th scope="col">Decision</th></tr>
+</thead><tbody>
+<tr><th scope="row">fa10</th><td>Persian</td><td>2,003</td><td>2,015</td><td>2</td><td>582</td><td>0</td><td>Version 3.0 dated 2015</td></tr>
+<tr><th scope="row">fa24</th><td>Persian</td><td>2,006</td><td>2,025</td><td>1, 136–137, 443</td><td>526</td><td>0</td><td>2006 work reprinted in a 2025 journal. Earlier result retained</td></tr>
+<tr><th scope="row">vi06</th><td>Vietnamese</td><td>2,020</td><td>2,021</td><td>449</td><td>0</td><td>0</td><td>Reprint deposited in 2021</td></tr>
+<tr><th scope="row">ko30</th><td>Korean</td><td>2,020</td><td>2,021</td><td>3</td><td>0</td><td>0</td><td>First published in 2020. Third printing in 2021</td></tr>
+<tr><th scope="row">ko40</th><td>Korean</td><td>2,020</td><td>2,021</td><td>138</td><td>0</td><td>0</td><td>Print edition in 2020. Electronic edition in 2021</td></tr>
+<tr><th scope="row">vi36</th><td>Vietnamese</td><td>2,020</td><td>2,023</td><td>1</td><td>0</td><td>0</td><td>Cover file dated 2023. Edition uncertain</td></tr>
+</tbody></table></div><div class="dl"><a download="edition-checks.csv" href="/data/pangram/tables/edition-checks.csv" aria-label="Download edition checks CSV">CSV ↓</a></div>
+<p>Year tables use the original sampling dates. The <a href="#length">exclusion table</a> gives the result without the 2025 reprint. Archive digitization dates alone do not establish a new edition.</p>
 <p>B19 has print and digital copyrights of 2001 and 2003. B46 uses the 1992 copyright for sampling and 1995 for the softcover edition. B32 is a 1990 printing of the 1987 seventh edition. B44 is a 1970 edition of an earlier work. B47 is a 2019 reissue. B49 has a 2002 preface. B55 relies on the catalog date.</p>
 <p>B14 includes historical reproductions and repeated teaching material. B25 contributed a Chinese translation. B31 contributed English dialogue from a PDF marked Level 2D, listed as Level 3 in the catalog. The screen excluded archive notices dated 2023–24. Publication dates alone cannot rule out later edits.</p>
 <h3>Text recovery</h3>
@@ -2444,7 +2467,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
     </section>
     <section class="benchmark-section" aria-labelledby="data">
       <h2 id="data">Study data</h2>
-      <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 91 CSVs ↓</a></div>
+      <div class="zip"><a download="pangram-study-tables.zip" href="/data/pangram/pangram-study-tables.zip" class="hbtn">Download all 93 CSVs ↓</a></div>
       <p>The ZIP contains the tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
     </section>
     </div>

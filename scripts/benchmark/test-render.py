@@ -28,6 +28,11 @@ record = next(r for r in rows if int(r[cols('marked')]) == 0).copy()
 for field, value in [('book', 'test'), ('language', 'test'), ('words', '790'), ('matched_words', '790')]:
     record[cols(field)] = value
 update('passage-outcomes', outcomes + [record])
+lengths = module['parse'](data['length-check'])
+for row in lengths[-2:]:
+    for k, delta in ((1, 1), (2, 1), (3, 790)):
+        row[k] = str(int(row[k]) + delta)
+update('length-check', lengths)
 for name in module['LANGUAGE_TABLES']:
     table = module['parse'](data[name])
     appendix = ['Test', '1', '0', '1', '0%']

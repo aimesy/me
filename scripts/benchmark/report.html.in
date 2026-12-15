@@ -15,7 +15,7 @@
     <div class="benchmark-body">
     <section class="study-lead" id="overview" aria-label="Benchmark results">
       <div>
-        <div class="study-edition">{{model}} · BOOKS PUBLISHED {{years}}</div>
+        <div class="study-edition">{{model}} · PUBLICATION YEARS {{years}}</div>
         <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>{{flagged}}</b> out of {{words}} words</div><div><b>{{affected}}</b> out of {{books}} books</div></div>
       </div>
       <div class="study-context">
@@ -72,6 +72,10 @@
 {{table:block-exclusions}}{{download:block-exclusions}}
 <p>The broader count includes all blocks omitted between two retained blocks on the same page, including genuine tables and captions. The last column counts omitted words outside the denominator.</p>
 </details>
+      <h3 id="length">Input length</h3>
+      {{table:length-check}}
+      {{download:length-check}}
+      <p>The study used a 500-word minimum. The 750-word cutoff was checked after scoring. Books may appear in both rows. The <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 model card</a> specifies a 50-word minimum.</p>
       <h3>Results by exclusion rule</h3>
       {{table:word-sensitivity}}
       {{download:word-sensitivity}}
@@ -235,7 +239,9 @@
 <p>Each of 31 subjects had one book dated 1970–1994 and one dated 1995–2020. The supplied sample excluded reference works. The original sampling frame and random draw were unavailable for verification. The study assumes human authorship based on publication dates.</p>
 <p>The ZIP contained 2,023,533,316 bytes. Its SHA-256 was 48b2b50f93a113cff69dd73ce07b4076a575f516de700777164e8280a24f96c7. All 62 PDF MD5 hashes matched the catalog, which arrived after scoring began and confirmed the pairs in ZIP order.</p>
 <p>The author field gives the credit for the volume, including editors and organizations. Chapter authors were not coded separately. Genre describes the book. A poetry volume, for example, may contribute prose commentary.</p>
-<p><strong>Dates and editions</strong></p>
+<h3 id="editions">Dates and editions</h3>
+{{table:edition-checks}}{{download:edition-checks}}
+<p>Year tables use the original sampling dates. The <a href="#length">exclusion table</a> gives the result without the 2025 reprint. Archive digitization dates alone do not establish a new edition.</p>
 <p>B19 has print and digital copyrights of 2001 and 2003. B46 uses the 1992 copyright for sampling and 1995 for the softcover edition. B32 is a 1990 printing of the 1987 seventh edition. B44 is a 1970 edition of an earlier work. B47 is a 2019 reissue. B49 has a 2002 preface. B55 relies on the catalog date.</p>
 <p>B14 includes historical reproductions and repeated teaching material. B25 contributed a Chinese translation. B31 contributed English dialogue from a PDF marked Level 2D, listed as Level 3 in the catalog. The screen excluded archive notices dated 2023–24. Publication dates alone cannot rule out later edits.</p>
 <h3>Text recovery</h3>

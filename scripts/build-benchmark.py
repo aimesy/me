@@ -219,6 +219,11 @@ def render(raw, citation):
         col = CHARTS[name]
         for i, expected in ((col, n), (col + 1, f)):
             require(int(t[name][-1][i]) == expected == sum(int(r[i]) for r in t[name][1:-1]), 'Mismatch in ' + name)
+    for row, check in zip(records(t['length-check'])[:2],
+                          [lambda v: v < 750, lambda v: v >= 750]):
+        group = [r for r in outcomes if check(int(r['words']))]
+        require(sum(int(r['marked']) for r in group) == int(row['Flagged words'])
+                and sum(int(r['words']) for r in group) == int(row['Words']), 'Length groups')
     segments = records(t['flagged-spans'])
     require(sum(int(r['ICU words']) for r in segments) == flagged, 'Flagged span count mismatch')
     mismatches = [r for r in segments if r['ICU words'] != r['API words']]
