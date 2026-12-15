@@ -1,0 +1,8 @@
+/* visibility: public */
+.project-detail { width: min(92%, 48rem); margin: 2rem auto 4rem; line-height: 1.55; }
+.project-detail > p { font: 1.25rem/1.4 var(--font-serif); }
+.project-detail .links { margin: 1rem 0 2rem; flex-wrap: wrap; }
+.project-detail dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(9rem,1fr)); gap:1rem; padding:1rem 0; border-block:1px solid var(--rule); }
+.project-detail dt { color:var(--ink-2); font-size:.85rem; }
+.project-detail dd { margin:0; font: bold 1.45rem/1.5 var(--font-serif); font-variant-numeric:tabular-nums; }
+.project-detail .project-note p { margin:.5rem 0; font:1.05rem/1.6 var(--font-serif); }

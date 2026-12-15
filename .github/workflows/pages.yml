@@ -30,6 +30,7 @@ jobs:
         run: |
           node scripts/check-projects-static.mjs
           node scripts/check-shared-theme.mjs
+          node scripts/build-project-pages.mjs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
