@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Performed Pangram testing on 292 books containing 8,867,426 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
   <meta name="theme-color" content="#24211d">
   <link rel="stylesheet" href="/assets/styles.css?v=data-navigation-1">
-  <link rel="stylesheet" href="/assets/research.css?v=examples-1">
+  <link rel="stylesheet" href="/assets/research.css?v=examples-2">
   <link rel="stylesheet" href="https://aimesy.github.io/themes/src/theme.css">
   <link rel="stylesheet" href="https://aimesy.github.io/themes/src/theme-bar.css">
   <link rel="stylesheet" href="https://aimesy.github.io/themes/src/bug-report.css">
@@ -94,8 +94,7 @@
         <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>109</b> out of 8,867,426 words</div><div><b>1</b> out of 292 books</div></div>
       </div>
       <div class="study-context">
-        <p><em>Corporate Reporting</em> (BPP Learning Media, 2011). After OCR correction, Pangram flagged 0 of 2,177 words in the 2 retests.</p>
-        <p>12.29 flagged words per million · 24 languages · 0.34% of books</p>
+        <p class="rate">12.29 flagged words per million · 24 languages · 0.34% of books</p>
         <div class="links">
           <a class="hbtn" href="#s3">OCR retests</a>
           <a class="hbtn" href="#s7">Methods</a>
@@ -103,40 +102,77 @@
         </div>
       </div>
     </section>
-    <section id="flagged-text" class="flag-examples" aria-label="Flagged text as submitted">
-      <figure class="flag-example">
-        <figcaption><b>PDF pp. 126–128</b><span>Words 912–924</span></figcaption>
-        <blockquote dir="auto"><mark>A further issue concerns the valuation and treatment of the ‘Badex’ brand name.</mark></blockquote>
-        <div class="flag-size"><b>13 words</b><span>High confidence</span></div>
-      </figure>
-      <figure class="flag-example">
-        <figcaption><b>PDF pp. 126–128</b><span>Words 925–979</span></figcaption>
-        <blockquote dir="auto"><mark>IAS 38 /ntangible Assets prohibits
+    <section id="flagged-text" class="flag-examples" aria-label="Flagged text in context">
+      <input type="radio" name="transcription" id="show-checked" checked>
+      <input type="radio" name="transcription" id="show-ocr">
+      <div class="transcription-controls">
+        <label for="show-checked" class="hbtn">Checked text</label>
+        <label for="show-ocr" class="hbtn">Original OCR</label>
+        <span>Pangram’s original flags are highlighted. Each submission ended at its last highlighted word.</span>
+      </div>
+      <article class="source-context">
+        <div class="source-heading">
+          <h3><cite>Corporate Reporting</cite> · Purchase of Badex</h3>
+          <span>p. 102 · PDF p. 128</span>
+          <a href="/data/pangram/excerpts/B13-128.jpg" target="_blank" rel="noopener">View scan ↗</a>
+        </div>
+        <div class="source-score">
+          <span>Original OCR <b>72 of 983 words flagged</b></span>
+          <span>Retest <b>0 of 1,081 flagged</b></span>
+        </div>
+        <p class="source-before">Under IFRS 3, any associated transaction costs should be expensed to profit or loss.</p>
+        <figure class="flag-example">
+          <figcaption><b>13 words</b><span>Words 912–924</span></figcaption>
+          <blockquote dir="auto"><mark>A further issue concerns the valuation and treatment of the ‘Badex’ brand name.</mark></blockquote>
+          <div class="flag-size"><span>High confidence</span></div>
+        </figure>
+        <figure class="flag-example">
+          <figcaption><b>55 words</b><span>Words 925–979</span></figcaption>
+          <blockquote dir="auto"><mark><span class="as-checked">IAS 38 Intangible Assets prohibits
 
 the recognition of internally generated brands and therefore the brand will not be recognised in Badex’s individual
 
 statement of financial position prior to the acquisition. However, IFRS 3 requires intangible assets of an acquiree
 
-to be recognised in a business combination if they meet the identifiability criteria in IAS 38.</mark></blockquote>
-        <div class="flag-size"><b>55 words</b><span>Medium confidence</span></div>
-      </figure>
-      <figure class="flag-example">
-        <figcaption><b>PDF pp. 126–128</b><span>Words 980–983</span></figcaption>
-        <blockquote dir="auto"><mark>For an intangible to</mark></blockquote>
-        <div class="flag-size"><b>4 words</b><span>Low confidence</span></div>
-      </figure>
-      <figure class="flag-example">
-        <figcaption><b>PDF pp. 220–222</b><span>Words 930–950</span></figcaption>
-        <blockquote dir="auto"><mark>This question requires a thorough understanding of IFRS 3 revised and the importance of crossing — or
+to be recognised in a business combination if they meet the identifiability criteria in IAS 38.</span><span class="as-ocr">IAS 38 /ntangible Assets prohibits
+
+the recognition of internally generated brands and therefore the brand will not be recognised in Badex’s individual
+
+statement of financial position prior to the acquisition. However, IFRS 3 requires intangible assets of an acquiree
+
+to be recognised in a business combination if they meet the identifiability criteria in IAS 38.</span></mark></blockquote>
+          <div class="flag-size"><span>Medium confidence</span></div>
+        </figure>
+        <figure class="flag-example">
+          <figcaption><b>4 words</b><span>Words 980–983</span></figcaption>
+          <blockquote dir="auto"><mark>For an intangible to</mark> <span class="following">be identifiable, the asset must be separable or it must arise from contractual or legal rights.</span></blockquote>
+          <div class="flag-size"><span>Low confidence</span></div>
+        </figure>
+      </article>
+      <article class="source-context">
+        <div class="source-heading">
+          <h3><cite>Corporate Reporting</cite> · 39 Case study question: Grange</h3>
+          <span>p. 196 · PDF p. 222</span>
+          <a href="/data/pangram/excerpts/B13-222.jpg" target="_blank" rel="noopener">View scan ↗</a>
+        </div>
+        <div class="source-score">
+          <span>Original OCR <b>37 of 966 words flagged</b></span>
+          <span>Retest <b>0 of 1,096 flagged</b></span>
+        </div>
+        <p class="source-before"><span class="as-checked">Text reference. Changes in group structures are covered in Chapter 14 of your BPP Study Text. Foreign transactions are covered in Chapter 16. Ethics are covered in Chapter 2. Top tips.</span><span class="as-ocr">Text reference. Changes in group structures are covered in Chapter 14 of your BPP Study Text. Foreign Top tips.</span></p>
+        <figure class="flag-example">
+          <figcaption><b>21 words</b><span>Words 930–950</span></figcaption>
+          <blockquote dir="auto"><mark>This question requires a thorough understanding of IFRS 3 revised and the importance of crossing — or
 
 not crossing — the ‘control’ boundary.</mark></blockquote>
-        <div class="flag-size"><b>21 words</b><span>Medium confidence</span></div>
-      </figure>
-      <figure class="flag-example">
-        <figcaption><b>PDF pp. 220–222</b><span>Words 951–966</span></figcaption>
-        <blockquote dir="auto"><mark>There is a lot to do: you have a disposal where control is lost (subsidiary to</mark></blockquote>
-        <div class="flag-size"><b>16 words</b><span>High confidence</span></div>
-      </figure>
+          <div class="flag-size"><span>Medium confidence</span></div>
+        </figure>
+        <figure class="flag-example">
+          <figcaption><b>16 words</b><span>Words 951–966</span></figcaption>
+          <blockquote dir="auto"><mark>There is a lot to do: you have a disposal where control is lost (subsidiary to</mark> <span class="following">associate), a disposal where control is retained (subsidiary to subsidiary) and a business combination in stages where the parent already has a controlling interest and is increasing its share.</span></blockquote>
+          <div class="flag-size"><span>High confidence</span></div>
+        </figure>
+      </article>
     </section>
     <div class="language-comparison">
     <section class="benchmark-section language-table" aria-labelledby="s1">
@@ -219,7 +255,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr class="total"><th scope="row">Total</th><td>1,949</td><td>109</td><td>2,177</td><td>0</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="ocr-before-after.csv" href="/data/pangram/tables/ocr-before-after.csv" aria-label="Download ocr before after CSV">CSV ↓</a></div>
-      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added 228 words in total. Only the two flagged submissions were retested, so the comparison cannot isolate the effect of any one edit.</p>
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added 228 words in total. The two retests used 37 corrections in total, including “/ntangible” to “Intangible” on PDF page 128. The results cannot identify which changes affected the scores.</p>
 <details>
 <summary>Flagged segments by word position</summary><div class="sheet" tabindex="0" role="region" aria-label="Flagged spans"><table aria-label="flagged spans"><thead>
 <tr><th scope="col">Book</th><th scope="col">First PDF page of input</th><th scope="col">Window</th><th scope="col">Confidence</th><th scope="col">First word</th><th scope="col">Last word</th><th scope="col">ICU words</th><th scope="col">API words</th></tr>

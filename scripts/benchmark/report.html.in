@@ -19,8 +19,7 @@
         <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>{{flagged}}</b> out of {{words}} words</div><div><b>{{affected}}</b> out of {{books}} books</div></div>
       </div>
       <div class="study-context">
-        <p>{{source_note}}</p>
-        <p>{{per_million}} flagged words per million · {{languages}} languages · {{book_rate}} of books</p>
+        <p class="rate">{{per_million}} flagged words per million · {{languages}} languages · {{book_rate}} of books</p>
         <div class="links">
           <a class="hbtn" href="#s3">OCR retests</a>
           <a class="hbtn" href="#s7">Methods</a>
@@ -47,7 +46,7 @@
       {{retest_bars}}
       {{table:ocr-before-after}}
       {{download:ocr-before-after}}
-      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added {{net_added}} words in total. Only the two flagged submissions were retested, so the comparison cannot isolate the effect of any one edit.</p>
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The corrections added {{net_added}} words in total. The two retests used {{edits}} corrections in total, including “/ntangible” to “Intangible” on PDF page 128. The results cannot identify which changes affected the scores.</p>
 <details>
 <summary>Flagged segments by word position</summary>{{table:flagged-spans}}{{download:flagged-spans}}<p>Word positions start at 1 in each submission. ICU 74 counts {{flagged}} words in the flagged segments. Pangram counts {{api_words}}. {{count_difference}}</p>
 </details>

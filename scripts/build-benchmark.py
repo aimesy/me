@@ -146,24 +146,62 @@ def retest_bars(rows):
 
 
 def render_examples(citations, segments, retests):
-    source_pages = {row['PDF pages'].split('–')[0]: row['PDF pages'] for row in retests}
     index = {(r['Book'], int(r['First PDF page of input']), int(r['Window'])): r for r in segments}
-    result = []
+    result = ['''<section id="flagged-text" class="flag-examples" aria-label="Flagged text in context">
+      <input type="radio" name="transcription" id="show-checked" checked>
+      <input type="radio" name="transcription" id="show-ocr">
+      <div class="transcription-controls">
+        <label for="show-checked" class="hbtn">Checked text</label>
+        <label for="show-ocr" class="hbtn">Original OCR</label>
+        <span>Pangram’s original flags are highlighted. Each submission ended at its last highlighted word.</span>
+      </div>''']
     used = set()
-    for excerpt in citations['excerpts']:
-        key = (excerpt['book'], excerpt['page'], excerpt['window'])
-        require(key in index and key not in used, 'Unmatched or duplicate excerpt')
-        used.add(key)
-        r = index[key]
-        count = int(r['ICU words'])
-        require(count == int(r['Last word']) - int(r['First word']) + 1, 'Invalid segment length')
-        pages = esc(source_pages[r['First PDF page of input']])
-        result.append(f'''      <figure class="flag-example">
-        <figcaption><b>PDF pp. {pages}</b><span>Words {int(r['First word']):,}–{int(r['Last word']):,}</span></figcaption>
-        <blockquote dir="auto"><mark>{esc(excerpt['text'])}</mark></blockquote>
-        <div class="flag-size"><b>{count:,} words</b><span>{esc(r['Confidence'])} confidence</span></div>
-      </figure>''')
-    return '<section id="flagged-text" class="flag-examples" aria-label="Flagged text as submitted">\n' + '\n'.join(result) + '\n    </section>'
+    for context in citations['context']:
+        page = int(context['page'])
+        retest = next(row for row in retests if row['PDF pages'].endswith('–' + str(page)))
+        start = int(retest['PDF pages'].split('–')[0])
+        excerpts = [x for x in citations['excerpts'] if x['page'] == start]
+        work = esc(citations['source'][excerpts[0]['book']]['title'])
+        heading = esc(context['title'])
+        short = f'p. {int(context["printed"])} · PDF p. {page}'
+        file = f'{ROUTE}excerpts/B13-{page}.jpg'
+        require((ROOT / file[1:]).is_file(), 'Missing page excerpt')
+        prior = esc(context['preceding'])
+        if context['original'] != context['preceding']:
+            prior = f'<span class="as-checked">{prior}</span><span class="as-ocr">{esc(context["original"])}</span>'
+        result.append(f'''      <article class="source-context">
+        <div class="source-heading">
+          <h3><cite>{work}</cite> · {heading}</h3>
+          <span>{short}</span>
+          <a href="{file}" target="_blank" rel="noopener">View scan ↗</a>
+        </div>
+        <div class="source-score">
+          <span>Original OCR <b>{int(retest['Flagged']):,} of {int(retest['Original words']):,} words flagged</b></span>
+          <span>Retest <b>{int(retest['Flagged after']):,} of {int(retest['Rechecked words']):,} flagged</b></span>
+        </div>
+        <p class="source-before">{prior}</p>''')
+        for j, excerpt in enumerate(excerpts):
+            key = (excerpt['book'], start, excerpt['window'])
+            require(key in index and key not in used, 'Unmatched or duplicate excerpt')
+            used.add(key)
+            r = index[key]
+            count = int(r['ICU words'])
+            require(count == int(r['Last word']) - int(r['First word']) + 1, 'Invalid segment length')
+            content = esc(excerpt['text'])
+            if 'checked' in excerpt:
+                checked = esc(excerpt['checked'])
+                content = f'<span class="as-checked">{checked}</span><span class="as-ocr">{content}</span>'
+            tail = ''
+            if j == len(excerpts) - 1:
+                tail = f' <span class="following">{esc(context["following"])}</span>'
+            result.append(f'''        <figure class="flag-example">
+          <figcaption><b>{count:,} words</b><span>Words {int(r['First word']):,}–{int(r['Last word']):,}</span></figcaption>
+          <blockquote dir="auto"><mark>{content}</mark>{tail}</blockquote>
+          <div class="flag-size"><span>{esc(r['Confidence'])} confidence</span></div>
+        </figure>''')
+        result.append('      </article>')
+    require(len(used) == len(citations['excerpts']), 'Missing quotation')
+    return '\n'.join(result) + '\n    </section>'
 
 
 def render(raw, citation):
@@ -213,12 +251,12 @@ def render(raw, citation):
         book_rate=f'{len(affected) / books:.2%}', chinese_share=f'{chin / words:.1%}',
         retest_title=title, net_added=f'{after - int(final["Original words"]):,}',
         api_words=f'{sum(int(r["API words"]) for r in segments):,}', count_difference=diff,
+        edits=sum(int(r['Edits']) for r in records(t['rechecks']) if r['Text'] == 'Corrected'),
         unmatched=f'{len(missed):,}', unmatched_words=f'{sum(int(r["words"]) for r in missed):,}',
         interval_note='All flags came from one book. The interval describes this sample only.' if len(affected) == 1 else '',
         full=int(estimates['full']['positive']), submissions=f'{len(outcomes):,}',
         segment_note=f'The {flagged:,} flagged words fall in {len(segments)} segments across {len(marked_rows):,} submissions.',
         observed_defects=int(t['quality-sensitivity'][2][1]), interval_scale=f'{100 * scale:.3f}',
-        source_note=f'<em>{title}</em> ({esc(source["publisher"])}, {int(source["year"])}). After OCR correction, Pangram flagged {int(final["Flagged after"]):,} of {after:,} words in the {len(retests)} retests.',
         examples=render_examples(citation, segments, retests), retest_bars=retest_bars(retests))
     files = {}
     def fill(m):
