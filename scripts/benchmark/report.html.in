@@ -4,6 +4,7 @@
         <a class="category-link" href="#overview">Overview</a>
         <a class="category-link" href="#s1">Words</a>
         <a class="category-link" href="#s2">Books</a>
+        <a class="category-link" href="#titles">Titles</a>
         <a class="category-link" href="#s3">Retests</a>
         <a class="category-link" href="#s4">Subgroups</a>
         <a class="category-link" href="#s5">OCR</a>
@@ -39,6 +40,12 @@
     </section>
     </div>
     <div class="comparison-note"><p>A book counts once if Pangram flagged any of its text. Chinese accounts for {{chinese_share}} of the words tested.</p></div>
+    <section class="benchmark-section books-tested" aria-labelledby="titles">
+      <div class="table-heading"><h2 id="titles">Books tested</h2>{{download:book-catalog}}</div>
+      <p class="title-stats">{{books}} books · {{words}} words · {{token_count}} Pangram tokens</p>
+      {{book_catalog}}
+      <p>Open a title for publication details, extraction methods and counts. Year is the sampling year. Words use ICU segmentation. Tokens sum Pangram’s <code>token_length</code> across returned scoring windows. Counts cover tested text only. Retests are excluded.</p>
+    </section>
     <section class="benchmark-section" aria-labelledby="s3">
       <h2 id="s3"><span>03</span>OCR corrections and retests</h2>
       <h3>{{retest_title}} · flagged words by PDF page</h3>
@@ -288,7 +295,7 @@
     <section class="benchmark-section" aria-labelledby="data">
       <h2 id="data">Study data</h2>
       <div class="zip"><a download="pangram-study-tables.zip" href="{{archive}}" class="hbtn">Download all {{downloads}} ↓</a></div>
-      <p>The ZIP contains the tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
+      <p>The ZIP contains the <a href="#titles">book catalog</a>, tables, individual results and estimates by group. A book ID links submissions from the same volume.</p>
     </section>
     </div>
   </main>

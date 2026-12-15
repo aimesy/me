@@ -204,6 +204,56 @@ def render_examples(citations, segments, retests):
     return '\n'.join(result) + '\n    </section>'
 
 
+def catalog_table(table, outcomes):
+    """Display catalog fields verbatim. Only primary input IDs can contribute to a book."""
+    data = records(table)
+    groups = {}
+    for entry in outcomes:
+        bid = entry['book']
+        n = groups.setdefault(bid, Counter())
+        n['Inputs'] += 1
+        n['Words'] += int(entry['words'])
+        n['Flagged words'] += int(entry['marked'])
+    require(len(data) == len(groups) and {r['Book ID'] for r in data} == set(groups), 'Missing or duplicate book')
+    result = ['<div class="sheet title-list" role="region" tabindex="0" aria-label="Books tested">'
+              '<table aria-label="Book catalog"><thead><tr>']
+    for name in ('Title and credit', 'Language', 'Year', 'Words', 'Tokens', 'Flagged words'):
+        result.append(f'<th scope="col">{name}</th>')
+    result.append('</tr></thead><tbody>')
+    for item in data:
+        book = item['Book ID']
+        require(bool(re.fullmatch('[A-Za-z0-9_-]+', book)), 'Invalid ID')
+        require(all(int(item[k]) == v for k, v in groups[book].items()), 'Book count mismatch for ' + book)
+        require(item['Title'].strip() and int(item['Pangram tokens']) > 0, 'Missing title or tokens')
+        lang, code = esc(item['Language']), esc(item['Language code'])
+        flag = ' class="has-flag"' if int(item['Flagged words']) else ''
+        detail = []
+        for col in ('Book ID', 'Publisher', 'ISBN-13', 'Sample year', 'Edition year', 'Year source', 'Period', 'Subject',
+                    'Genre', 'Cohort', 'Extraction', 'PDF pages used', 'Inputs', 'Scoring windows',
+                    'Characters', 'UTF-8 bytes', 'Whitespace-separated strings', 'Pangram words',
+                    'Flagged tokens', 'AI-assisted tokens', 'Aligned inputs', 'Estimated billing units'):
+            value = item[col]
+            if not value:
+                continue
+            if col not in ('Sample year', 'Edition year', 'ISBN-13', 'Book ID', 'Publisher') and value.isdecimal():
+                value = f'{int(value):,}'
+            if col == 'Book ID':
+                value = f'<a href="#book-{book}">{book}</a>'
+            else:
+                value = f'<bdi dir="auto">{esc(value)}</bdi>'
+            detail.append(f'<dt>{col}</dt><dd>{value}</dd>')
+        result.append(f'<tr id="book-{book}"{flag}><th scope="row">'
+                      '<details><summary>'
+                      f'<bdi lang="{code}" dir="auto">{esc(item["Title"])}</bdi>'
+                      f'<small><bdi dir="auto">{esc(item["Author or editor"])}</bdi></small>'
+                      f'</summary><dl>{"".join(detail)}</dl></details></th>'
+                      f'<td>{lang}</td><td>{esc(item["Sample year"])}</td>'
+                      + ''.join(f'<td>{int(item[k]):,}</td>' for k in ('Words', 'Pangram tokens', 'Flagged words'))
+                      + '</tr>')
+    result.append('</tbody></table></div>')
+    return '\n'.join(result)
+
+
 def render(raw, citation):
     t = {k: parse(v) for k, v in raw.items()}
     outcomes = records(t['passage-outcomes'])
@@ -281,7 +331,9 @@ def render(raw, citation):
         segment_note=f'The {flagged:,} flagged words fall in {len(segments)} segments across {len(marked_rows):,} submissions.',
         observed_defects=int(t['quality-sensitivity'][2][1]), interval_scale=f'{100 * scale:.3f}',
         examples=render_examples(citation, segments, retests), retest_bars=retest_bars(retests))
-    files = {}
+    files = {DIRECTORY / 'tables/book-catalog.csv': raw['book-catalog']}
+    values.update(book_catalog=catalog_table(t['book-catalog'], outcomes),
+                  token_count=f"{sum(int(r['Pangram tokens']) for r in records(t['book-catalog'])):,}")
     def fill(m):
         task, _, name = m[1].partition(':')
         if task == 'table':

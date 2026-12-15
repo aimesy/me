@@ -500,3 +500,77 @@
   min-width: 9ch;
   white-space: normal;
 }
+
+/* The complete bibliography is in the HTML, one row per tested volume. */
+.benchmark .books-tested .table-heading { padding: 0; }
+.benchmark .title-stats { font: .78rem/1.45 var(--font-mono); color: var(--ink-2); }
+.benchmark .title-list {
+  max-height: min(66vh, 41rem);
+  scroll-padding-top: 2.1rem;
+}
+.benchmark .title-list table { min-width: 48rem; }
+.benchmark .title-list thead { position: sticky; top: 0; z-index: 2; }
+.benchmark .title-list tr > :first-child { width: 53%; }
+.benchmark .title-list tbody > tr > * { vertical-align: top; padding-block: .58rem; }
+.benchmark .title-list tbody tr { scroll-margin-top: var(--section-offset); }
+.benchmark .title-list tr:target { outline: 2px solid var(--link); outline-offset: -2px; }
+.benchmark .title-list details { padding: 0; margin: 0; border: 0; }
+.benchmark .title-list summary { padding: 0; font: 600 .94rem/1.32 var(--font-serif); }
+.benchmark .title-list summary small {
+  display: block;
+  color: var(--ink-2);
+  font: 400 .78rem/1.35 var(--font-sans);
+  margin: .15rem 0 0 1.02rem;
+}
+.benchmark .title-list details[open] > summary { padding-bottom: .52rem; }
+.benchmark .title-list dl {
+  display: grid;
+  grid-template-columns: minmax(6rem, 35%) minmax(0, 1fr);
+  gap: .28rem .65rem;
+  font: 400 .77rem/1.4 var(--font-sans);
+  margin: .5rem 0;
+}
+.benchmark .title-list dt { color: var(--ink-2); }
+.benchmark .title-list dd { margin: 0; }
+.benchmark .title-tools input { width: 22rem; flex: 0 1 auto; }
+.benchmark .title-tools select {
+  font: .76rem/1.4 var(--font-mono);
+  color: var(--ink);
+  background: var(--plain);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: .35rem;
+  min-width: 0;
+}
+.benchmark .title-tools output:not(:empty) { flex-basis: 100%; white-space: normal; }
+.benchmark .title-tools output:empty { display: none; }
+.benchmark .title-tools select:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+@media (max-width: 760px) {
+  .benchmark .title-tools input { width: 100%; font-size: 1rem; }
+  .benchmark .title-list table { min-width: 0; display: block; }
+  .benchmark .title-list thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  .benchmark .title-list tbody { display: block; }
+  .benchmark .title-list tbody tr:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .24rem .72rem;
+    padding: .6rem .62rem;
+    border-bottom: 1px solid var(--rule-2);
+  }
+  .benchmark .title-list tbody tr > * { padding: 0; border: 0; font-size: .7rem; }
+  .benchmark .title-list tbody tr > :first-child {
+    position: static;
+    flex: 0 0 100%;
+    min-width: 0;
+    margin-bottom: .16rem;
+    box-shadow: none;
+  }
+  .benchmark .title-list tbody td:nth-child(4)::after { content: " words"; }
+  .benchmark .title-list tbody td:nth-child(5)::after { content: " tokens"; }
+  .benchmark .title-list tbody td:nth-child(6)::after { content: " flagged"; }
+  .benchmark .title-list { scroll-padding-top: .2rem; }
+}
+@media print {
+  .benchmark .title-tools { display: none; }
+  .benchmark .title-list { max-height: none; overflow: visible; }
+}

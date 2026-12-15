@@ -28,6 +28,12 @@ record = next(r for r in rows if int(r[cols('marked')]) == 0).copy()
 for field, value in [('book', 'test'), ('language', 'test'), ('words', '790'), ('matched_words', '790')]:
     record[cols(field)] = value
 update('passage-outcomes', outcomes + [record])
+books_table = module['parse'](data['book-catalog'])
+test_book = books_table[1].copy()
+for field, value in [('Book ID', 'test'), ('Language', 'Test'), ('Words', '790'), ('Inputs', '1'),
+                     ('Pangram tokens', '1021'), ('Flagged words', '0'), ('Title', 'A < B & C')]:
+    test_book[books_table[0].index(field)] = value
+update('book-catalog', books_table + [test_book])
 lengths = module['parse'](data['length-check'])
 for row in lengths[-2:]:
     for k, delta in ((1, 1), (2, 1), (3, 790)):
@@ -56,4 +62,16 @@ for number, unit in [(words, 'words'), (n, 'books')]:
     assert f'<td>{number:,}</td>' in catalog
 assert f'{flags * 1e6 / words:.2f} flagged words per million' in report
 assert report.count('<th scope="row">Test</th>') == 2
+assert report.count('id="book-') == n
+assert 'A &lt; B &amp; C' in report
+tokens = sum(int(r[books_table[0].index('Pangram tokens')]) for r in books_table[1:]) + 1021
+assert f'{tokens:,} Pangram tokens' in report
+assert files[directory / 'tables/book-catalog.csv'] == data['book-catalog']
+for invalid in [books_table[1:], books_table[1:] + [test_book, test_book]]:
+    update('book-catalog', [books_table[0]] + invalid)
+    try:
+        module['render'](data, citations)
+        raise AssertionError('Inconsistent title list')
+    except ValueError as error:
+        assert 'duplicate book' in str(error)
 print('Updated totals, rates, tables, previews and descriptions verified in memory.')
