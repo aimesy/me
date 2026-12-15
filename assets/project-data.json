@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-15T05:19:48.000Z",
+  "generatedAt": "2026-12-15T16:48:41.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "8500cc6a7b6716311d4fc4ea90fff7df70c08695",
-      "updatedAt": "2026-12-14T21:51:15Z",
+      "ref": "a1871697cf0463142e006ab3fee6364b227bb6c2",
+      "updatedAt": "2026-12-15T01:13:03Z",
       "latestRuling": "2026-12-15",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387852,
-        "cases": 1458022,
-        "documents": 6534045,
+        "cases": 1458049,
+        "documents": 6534100,
         "documentsArchived": 6126494,
-        "docketEntries": 28265243,
+        "docketEntries": 28265346,
         "documentBytes": 6073195931136,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
@@ -31,19 +31,19 @@
           },
           {
             "label": "CSM",
-            "value": 188259
+            "value": 188265
           },
           {
             "label": "CUD",
-            "value": 97288
+            "value": 97293
           },
           {
             "label": "FDI",
-            "value": 99016
+            "value": 99018
           },
           {
             "label": "FCS",
-            "value": 94504
+            "value": 94505
           },
           {
             "label": "PES",
@@ -51,19 +51,19 @@
           },
           {
             "label": "FDV",
-            "value": 30154
+            "value": 30159
           },
           {
             "label": "CPF",
-            "value": 29225
+            "value": 29226
           },
           {
             "label": "CNC",
-            "value": 25700
+            "value": 25701
           },
           {
             "label": "PDW",
-            "value": 21621
+            "value": 21625
           },
           {
             "label": "FSD",
@@ -71,7 +71,7 @@
           },
           {
             "label": "PCN",
-            "value": 9470
+            "value": 9471
           },
           {
             "label": "PTR",
@@ -83,7 +83,7 @@
           },
           {
             "label": "APP",
-            "value": 5032
+            "value": 5033
           },
           {
             "label": "PGN",
@@ -752,7 +752,7 @@
     "tentatives": {
       "repo": "aimesy/tentatives-data",
       "ref": "1732b163109403517fd9252265e03c7a404e6d6e",
-      "updatedAt": "2026-12-15T03:04:42+00:00",
+      "updatedAt": "2026-12-15T03:04:42Z",
       "metrics": {
         "tentativeRulings": 88694,
         "parsedCounties": 34,
@@ -937,34 +937,34 @@
     },
     "themes": {
       "repo": "aimesy/themes",
-      "ref": "66c351e9eefbfb44a07d45e613519e577e332983",
-      "updatedAt": "2026-10-02T04:42:06Z",
+      "ref": "c2f2f58b6bfe1a6a5fc50c1342a127d47d827a54",
+      "updatedAt": "2026-12-15T04:00:06Z",
       "metrics": {},
       "charts": {}
     },
     "kcsc": {
       "repo": "aimesy/kcsc-data",
-      "ref": "1eaab1a13c8f98f98c31d18b2a2682f18255e44e",
-      "updatedAt": "2026-11-18T21:04:15Z",
+      "ref": "de1209c6f12aff099e88d91bd0eab23bae93c664",
+      "updatedAt": "2026-12-15T04:21:40Z",
       "metrics": {
         "cases": 938854,
         "documents": 21063968,
         "mirroredFiles": 938862,
         "documentBytes": 377589066,
-        "snapshots": 939224
+        "snapshots": 939227
       },
       "charts": {}
     },
     "nysc": {
       "repo": "aimesy/nysc-data",
-      "ref": "526f6789649b1f11e599fd270f8dff04de558a0c",
-      "updatedAt": "2026-11-19T00:14:16Z",
+      "ref": "6411b03bfbcfd616a4d4e2cc4fd67f28f5b0b500",
+      "updatedAt": "2026-12-15T05:24:28Z",
       "metrics": {
         "cases": 231173,
         "documents": 241608,
         "mirroredFiles": 121043,
         "documentBytes": 106108524630,
-        "snapshots": 427095
+        "snapshots": 427115
       },
       "charts": {}
     },
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "3384745faf396d553a2d9e338875e527be410b3a",
-      "updatedAt": "2026-12-15T05:19:48+00:00",
+      "ref": "7ec21093c79672051f69da2979b961542560c121",
+      "updatedAt": "2026-12-15T16:48:41Z",
       "metrics": {
-        "jurisdictions": 1101,
-        "reports": 4596,
-        "feePrograms": 10067,
-        "figures": 23859
+        "jurisdictions": 1102,
+        "reports": 4733,
+        "feePrograms": 10545,
+        "figures": 25124
       },
       "charts": {}
     },
