@@ -1,0 +1,5 @@
+﻿Sample,Books,Passages,Words,Full,Partial,Assisted,Any generated
+As submitted,124,8536,7773170,0,2,0,0.023%
+Books with observed issues,19,1834,1697905,0,0,0,0.000%
+Excluding those books,105,6702,6075265,0,2,0,0.030%
+No retrospective screen flag,42,3600,3274987,0,2,0,0.056%

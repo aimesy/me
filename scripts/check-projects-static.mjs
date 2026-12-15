@@ -9,6 +9,8 @@ const contactSource = readFileSync(new URL("../contact/index.html", import.meta.
 const statsSource = readFileSync(new URL("../stats/index.html", import.meta.url), "utf8").replaceAll("\r\n", "\n");
 const stylesSource = readFileSync(new URL("../assets/styles.css", import.meta.url), "utf8").replaceAll("\r\n", "\n");
 const builderSource = readFileSync(new URL("./build-project-data.mjs", import.meta.url), "utf8").replaceAll("\r\n", "\n");
+const dataSource = readFileSync(new URL("../data/index.html", import.meta.url), "utf8");
+const benchmarkSource = readFileSync(new URL("../data/pangram/index.html", import.meta.url), "utf8");
 const refreshWorkflowSource = readFileSync(new URL("../.github/workflows/project-data.yml", import.meta.url), "utf8").replaceAll("\r\n", "\n");
 const pagesWorkflowSource = readFileSync(new URL("../.github/workflows/pages.yml", import.meta.url), "utf8").replaceAll("\r\n", "\n");
 
@@ -54,11 +56,14 @@ assert.match(contactSource, /<title>Amy C<\/title>/);
 for (const [source, activePage] of [
   [indexSource, "/"],
   [statsSource, "/stats/"],
+  [dataSource, "/data/"],
+  [benchmarkSource, "/data/"],
   [fictionSource, "/fiction/"],
   [contactSource, "/contact/"],
 ]) {
   assert.match(source, /href="\/"[^>]*>Projects<\/a>/);
   assert.match(source, /href="\/stats\/"[^>]*>Stats<\/a>/);
+  assert.match(source, /href="\/data\/"[^>]*>Data<\/a>/);
   assert.match(source, /href="\/fiction\/"[^>]*>Fiction<\/a>/);
   assert.match(source, /href="\/contact\/"[^>]*>Contact<\/a>/);
   assert.match(source, new RegExp(`href="${activePage}"[^>]*aria-current="page"`));
@@ -304,6 +309,28 @@ checkSharedTheme(indexSource, "index.html");
 checkSharedTheme(fictionSource, "fiction/index.html");
 checkSharedTheme(contactSource, "contact/index.html");
 checkSharedTheme(statsSource, "stats/index.html");
+checkSharedTheme(dataSource, "data/index.html");
+checkSharedTheme(benchmarkSource, "data/pangram/index.html");
+
+// Data and the benchmark stay inside the same site, with actual HTML tables.
+const reportPath = "/data/pangram/";
+const reportTitle = "Pangram False Positive Benchmarking";
+assert.ok(dataSource.includes(`<a href="${reportPath}">${reportTitle}</a>`));
+assert.match(dataSource, /<aside class="preview-stack"/);
+assert.ok(benchmarkSource.includes(`<h1>${reportTitle}</h1>`));
+assert.doesNotMatch(benchmarkSource, /<iframe\b|data:text\/csv|data:application\/zip/);
+assert.equal((benchmarkSource.match(/<table /g) || []).length, 70);
+assert.match(benchmarkSource, /<b>109<\/b> out of 8,867,426 words/);
+assert.match(benchmarkSource, /<b>1<\/b> out of 292 books/);
+for (const page of [dataSource, benchmarkSource]) {
+  for (const [, href] of page.matchAll(/href="(?:\/data\/pangram\/)?#([^"]+)"/g)) {
+    assert.ok(benchmarkSource.includes(`id="${href}"`), `Missing report anchor #${href}`);
+  }
+  for (const [, asset] of page.matchAll(/(?:href|src)="(\/(?:assets|data)\/[^"#?]+\.(?:csv|zip|css|js))/g)) {
+    assert.ok(existsSync(new URL(".." + asset, import.meta.url)), `Missing ${asset}`);
+  }
+}
+
 
 assert.doesNotMatch(refreshWorkflowSource, /actions\/(?:configure-pages|upload-pages-artifact|deploy-pages)@/);
 assert.doesNotMatch(refreshWorkflowSource, /^\s+(?:pages|id-token):\s*write\s*$/m);

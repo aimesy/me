@@ -1,0 +1,11 @@
+﻿Extraction method,Books,Words,Flagged words,Share flagged,Per million
+Codex visual transcription,4,2187,0,0.00000%,0.0
+NDL OCR-Lite,26,61436,0,0.00000%,0.0
+PDF layer,95,852068,0,0.00000%,0.0
+PDF layer + OCR,6,5737,0,0.00000%,0.0
+RapidOCR,90,4055210,0,0.00000%,0.0
+Tesseract,30,88903,0,0.00000%,0.0
+digital,25,1913670,0,0.00000%,0.0
+embedded OCR,18,1603189,109,0.00680%,67.99
+reflowed OCR suspected,2,275122,0,0.00000%,0.0
+vision-corrected,8,9904,0,0.00000%,0.0

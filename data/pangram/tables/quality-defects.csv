@@ -1,0 +1,20 @@
+﻿Book,PDF page,Observed issue,Book passages,Book words
+C0004,15,Drawing label fragment,4,3490
+C0006,15,Contents text joined to body in the same passage,78,74664
+C0016,138,Table heading and misread acronym,230,220322
+C0021,8,Contents entries,131,126244
+C0023,47,Photograph caption,4,2260
+C0033,30,Species name misread in body,45,39372
+C0035,24,Multiple character substitutions in prose,48,45716
+C0037,154,Function declarations,99,78987
+C0050,38,Missing fonts and corrupt labels,52,46534
+C0064,121,Formula missing within sentence,145,136208
+C0147,46,Table cells read as prose,185,177332
+C0217,144,Running header and page number,72,68697
+C0275,122,Ingredient table and misread quantities,79,75345
+C0292,7,Contents entries and corrupted numbers,161,157186
+C0427,67,Flattened integral notation,28,19514
+C0474,18,Missing Unicode mappings,78,71264
+C0475,5,Contributor list,113,99966
+C0490,276,Punctuation rendered as Han characters,132,128893
+C0524,323,Table fragments,150,125911

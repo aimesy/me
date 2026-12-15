@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 
 const THEME_ORIGIN = "https://aimesy.github.io";
 const THEME_BASE = `${THEME_ORIGIN}/themes/src/`;
-const pages = ["index.html", "stats/index.html", "fiction/index.html", "contact/index.html"];
+const pages = ["index.html", "stats/index.html", "data/index.html", "data/pangram/index.html", "fiction/index.html", "contact/index.html"];
 const neededAssets = ["theme.css", "theme-bar.css", "bug-report.css", "theme.js", "bug-report.js"];
 const referencedAssets = new Set();
 

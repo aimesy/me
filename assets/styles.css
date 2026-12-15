@@ -1686,3 +1686,9 @@ input.mini-input {
     scroll-margin-top: 3rem;
   }
 }
+
+/* Keep all five site sections together on compact screens. */
+@media (max-width: 360px) {
+  .toolbar { gap: .2rem; }
+  .toolbar .hbtn { padding-inline: .28rem; letter-spacing: .02em; }
+}

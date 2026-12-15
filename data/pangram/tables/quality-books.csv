@@ -1,0 +1,125 @@
+﻿Book,Passages,Words,Pages,Sampled,Passages touching sample,Median disagreement,With codes,Mismatch,Screen
+B00,55,50838,208,10,9,1.0%,0,0,No screen flag
+B01,233,221523,591,8,9,8.9%,29,0,Peak >40% / Unicode controls or invalid codes
+B02,30,26450,91,7,6,18.9%,0,0,Median >15%
+B03,115,111093,229,6,8,6.1%,3,0,Peak >40% / Unicode controls or invalid codes
+B04,190,183933,607,9,11,10.1%,0,0,No screen flag
+B05,1,586,2,1,1,15.8%,0,0,Under 3 pages / Median >15%
+B06,21,19966,57,4,4,0.6%,0,0,No screen flag
+B07,27,23431,70,5,5,19.4%,0,0,Median >15% / Peak >40%
+B08,79,68674,184,3,4,7.1%,0,0,No screen flag
+B09,45,35232,166,7,9,11.1%,0,0,No screen flag
+B10,31,22151,75,1,1,50.0%,0,0,Under 3 pages / Median >15% / Peak >40%
+B11,104,76478,195,6,8,4.3%,0,0,No screen flag
+B12,117,111572,304,8,10,7.9%,0,0,No screen flag
+B13,127,123742,362,6,6,3.1%,0,0,No screen flag
+B14,1,743,4,0,0,—,0,0,Under 3 pages
+B16,65,52415,190,10,11,7.5%,0,0,Peak >40%
+B17,88,74254,217,8,8,3.8%,0,0,No screen flag
+B18,49,36534,144,2,2,7.7%,0,0,Under 3 pages
+B19,68,65531,301,5,5,17.1%,0,0,Median >15% / Peak >40%
+B20,21,15294,92,4,3,23.4%,0,0,Median >15% / Peak >40%
+B21,24,19950,172,9,8,6.0%,0,0,No screen flag
+B22,30,22858,128,4,4,7.7%,0,0,No screen flag
+B23,96,91594,331,7,7,12.8%,86,0,Peak >40% / Unicode controls or invalid codes
+B24,51,50326,166,5,6,0.6%,0,0,No screen flag
+B25,82,79050,230,10,11,12.9%,0,0,Peak >40%
+B26,226,219408,591,7,10,24.6%,0,0,Median >15%
+B27,18,13854,116,3,3,45.3%,0,0,Median >15% / Peak >40%
+B28,74,70269,175,6,6,1.2%,6,0,Unicode controls or invalid codes
+B29,128,116171,230,3,5,1.1%,0,0,No screen flag
+B30,53,51416,153,5,6,0.3%,0,0,No screen flag
+B31,1,535,2,0,0,—,0,0,Under 3 pages
+B32,33,31784,134,10,9,16.9%,0,0,Median >15%
+B33,72,66646,297,7,7,2.1%,30,0,Unicode controls or invalid codes
+B34,10,9241,62,5,4,1.8%,0,0,No screen flag
+B35,26,22914,131,8,9,11.0%,0,0,No screen flag
+B36,110,93959,175,9,14,19.6%,0,0,Median >15%
+B37,130,108207,310,7,8,8.2%,0,0,No screen flag
+B38,31,28126,140,3,3,30.5%,0,0,Median >15% / Peak >40%
+B41,52,36924,78,3,3,16.8%,0,0,Median >15%
+B42,118,115510,179,5,6,0.7%,0,0,No screen flag
+B43,196,181250,345,8,11,5.4%,0,0,No screen flag
+B44,164,159612,209,4,8,0.3%,0,0,No screen flag
+B45,12,10196,33,7,6,31.0%,0,0,Median >15% / Peak >40%
+B46,71,67828,263,5,7,0.0%,0,0,No screen flag
+B47,74,63707,202,5,5,2.6%,0,0,No screen flag
+B49,171,143289,224,10,16,8.1%,0,0,No screen flag
+B50,2,1576,13,0,0,—,0,0,Under 3 pages
+B52,122,116156,343,10,16,6.3%,0,0,No screen flag
+B53,53,43999,82,6,5,6.7%,0,0,No screen flag
+B54,87,83903,120,9,15,0.5%,0,0,No screen flag
+B55,10,9462,93,5,4,80.3%,0,0,Median >15% / Peak >40%
+B56,24,22405,120,3,3,1.7%,23,0,Unicode controls or invalid codes
+B57,91,86569,232,5,8,0.2%,0,0,No screen flag
+B58,125,109189,354,7,8,9.4%,0,0,No screen flag
+B59,44,42639,169,6,5,0.6%,0,0,No screen flag
+B60,92,88813,352,5,6,35.5%,0,0,Median >15% / Peak >40%
+B61,62,56522,130,8,11,5.1%,0,0,No screen flag
+C0001,66,51375,121,2,4,10.5%,0,0,Under 3 pages
+C0002,31,29701,45,4,6,4.8%,0,0,No screen flag
+C0003,117,110230,255,10,11,8.6%,0,0,No screen flag
+C0004,4,3490,34,4,3,98.4%,0,0,Drawing label fragment / Median >15% / Peak >40%
+C0005,78,62346,126,6,9,14.2%,0,0,No screen flag
+C0006,78,74664,232,7,9,43.2%,0,0,Contents text joined to body in the same passage / Median >15% / Peak >40% / Few sentence marks (17)
+C0007,39,37322,114,7,8,10.2%,0,0,No screen flag
+C0008,32,30110,118,7,7,15.5%,0,0,Median >15%
+C0009,20,19483,56,3,5,10.4%,0,0,No screen flag
+C0010,84,70248,240,9,10,27.1%,0,0,Median >15% / Peak >40%
+C0011,357,345004,716,9,13,11.4%,0,0,No screen flag
+C0012,16,10468,38,3,3,13.8%,0,0,No screen flag
+C0013,94,83713,223,9,12,1.8%,0,0,No screen flag
+C0014,45,33919,160,10,11,27.3%,0,0,Median >15% / Peak >40%
+C0015,3,2114,9,4,3,38.4%,0,0,Median >15% / Peak >40%
+C0016,230,220322,447,5,9,10.3%,0,0,Table heading and misread acronym
+C0017,74,53101,134,10,12,10.7%,0,0,No screen flag
+C0018,16,15584,47,0,0,—,0,0,Under 3 pages
+C0019,75,64994,327,4,4,20.9%,0,0,Median >15%
+C0021,131,126244,235,10,14,7.9%,0,0,Contents entries / Peak >40%
+C0022,1,974,3,0,0,—,0,0,Under 3 pages
+C0023,4,2260,40,3,2,36.6%,0,0,Photograph caption / Median >15% / Peak >40% / Few sentence marks (1)
+C0025,64,60249,206,10,10,8.8%,0,0,Peak >40%
+C0027,25,18745,81,2,2,5.6%,0,0,Under 3 pages
+C0028,23,21904,61,2,2,1.7%,0,0,Under 3 pages
+C0029,52,41257,165,9,9,21.4%,0,0,Median >15% / Peak >40%
+C0031,45,38974,85,8,9,10.9%,0,0,No screen flag
+C0033,45,39372,150,9,10,13.6%,0,0,Species name misread in body
+C0035,48,45716,142,10,12,28.7%,0,0,Multiple character substitutions in prose / Median >15% / Peak >40%
+C0037,99,78987,272,4,4,5.7%,0,0,Function declarations
+C0039,13,10376,55,2,3,6.3%,0,0,Under 3 pages
+C0041,39,29770,112,9,9,69.4%,0,0,Median >15% / Peak >40%
+C0042,12,11634,33,1,1,1.9%,0,0,Under 3 pages
+C0043,9,8453,24,1,1,3.4%,0,0,Under 3 pages
+C0048,1,995,4,0,0,—,0,0,Under 3 pages
+C0050,52,46534,190,9,11,68.2%,0,0,Missing fonts and corrupt labels / Median >15% / Peak >40% / Few sentence marks (1)
+C0055,8,5904,20,1,1,3.1%,0,0,Under 3 pages
+C0059,1,941,3,0,0,—,0,0,Under 3 pages
+C0061,7,4538,8,2,3,1.6%,0,0,Under 3 pages
+C0064,145,136208,274,5,8,5.1%,0,0,Formula missing within sentence
+C0073,6,5934,12,0,0,—,0,0,Under 3 pages
+C0075,33,31765,79,2,2,3.9%,0,0,Under 3 pages
+C0077,7,6860,22,0,0,—,0,0,Under 3 pages
+C0083,7,5609,20,0,0,—,0,0,Under 3 pages
+C0095,34,33081,101,1,1,6.0%,0,0,Under 3 pages
+C0105,71,62425,210,5,5,31.2%,0,0,Median >15% / Peak >40%
+C0112,79,75102,247,5,7,44.6%,57,0,Median >15% / Peak >40% / Unicode controls or invalid codes
+C0147,185,177332,344,5,6,17.9%,0,0,Table cells read as prose / Median >15% / Few sentence marks (1)
+C0149,27,25494,89,3,3,3.2%,0,0,No screen flag
+C0167,3,2906,7,0,0,—,0,0,Under 3 pages
+C0169,224,216010,510,5,7,22.8%,9,0,Median >15% / Few sentence marks (1) / Unicode controls or invalid codes
+C0175,46,43206,121,3,3,2.3%,0,0,No screen flag
+C0195,20,18894,102,9,8,50.0%,0,0,Median >15% / Peak >40%
+C0217,72,68697,258,7,9,15.7%,0,0,Running header and page number / Median >15% / Peak >40%
+C0246,48,40257,159,6,6,30.9%,0,0,Median >15% / Peak >40%
+C0275,79,75345,298,6,6,74.5%,0,0,Ingredient table and misread quantities / Median >15% / Peak >40%
+C0292,161,157186,356,6,8,18.1%,0,0,Contents entries and corrupted numbers / Median >15% / Peak >40% / Few sentence marks (161)
+C0321,144,119524,190,4,7,36.7%,0,0,Median >15% / Peak >40%
+C0351,83,78189,257,5,6,22.3%,0,0,Median >15% / Peak >40%
+C0365,52,50252,206,8,9,20.2%,0,0,Median >15% / Peak >40%
+C0427,28,19514,128,3,3,31.6%,0,0,Flattened integral notation / Median >15% / Peak >40% / Few sentence marks (27)
+C0429,57,50960,232,6,8,8.7%,0,0,Peak >40%
+C0474,78,71264,162,5,5,73.0%,78,78,Missing Unicode mappings / Median >15% / Peak >40% / Unicode controls or invalid codes / Content mismatch
+C0475,113,99966,272,7,8,28.7%,13,0,Contributor list / Median >15% / Peak >40% / Unicode controls or invalid codes
+C0490,132,128893,352,7,9,43.1%,0,0,Punctuation rendered as Han characters / Median >15% / Peak >40% / Few sentence marks (132)
+C0524,150,125911,441,5,6,32.2%,0,0,Table fragments / Median >15%
+C0566,82,78074,345,9,11,8.7%,0,0,Peak >40%

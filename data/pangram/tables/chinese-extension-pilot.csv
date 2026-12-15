@@ -1,0 +1,4 @@
+﻿Book ID,Source,ICU words,Sent chars,Returned chars,Headline,AI segments,Assisted segments
+C0001,RapidOCR + image review,908,1723,1718,Human Written,0,0
+C0016,Embedded OCR + image review,613,1135,1129,Human Written,0,0
+C0009,digital,641,1164,1164,Human Written,0,0

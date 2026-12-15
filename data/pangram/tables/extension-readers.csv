@@ -1,0 +1,24 @@
+﻿Final reader,Books,Words,Flagged words,Share flagged,Per million
+Codex visual transcription,4,2187,0,0.00000%,0.0
+NDL horizontal,8,16048,0,0.00000%,0.0
+NDL horizontal+NDL vertical,1,796,0,0.00000%,0.0
+NDL horizontal+layer,1,1478,0,0.00000%,0.0
+NDL vertical,18,44592,0,0.00000%,0.0
+Tesseract ces,3,3951,0,0.00000%,0.0
+Tesseract deu,1,5262,0,0.00000%,0.0
+Tesseract fra,1,3212,0,0.00000%,0.0
+Tesseract hun,3,7137,0,0.00000%,0.0
+Tesseract pol,2,9563,0,0.00000%,0.0
+Tesseract por,1,3999,0,0.00000%,0.0
+Tesseract ron,3,8459,0,0.00000%,0.0
+Tesseract tur,1,2655,0,0.00000%,0.0
+Tesseract vie,1,2681,0,0.00000%,0.0
+best,5,3517,0,0.00000%,0.0
+best+fast,6,10981,0,0.00000%,0.0
+best+fast+layer,1,532,0,0.00000%,0.0
+best+layer,1,531,0,0.00000%,0.0
+fast,9,27486,0,0.00000%,0.0
+fast+layer,1,649,0,0.00000%,0.0
+layer,95,852068,0,0.00000%,0.0
+layer+rapid,3,2547,0,0.00000%,0.0
+rapid,12,83925,0,0.00000%,0.0

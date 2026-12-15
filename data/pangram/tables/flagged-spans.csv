@@ -1,0 +1,6 @@
+﻿Book,First PDF page of input,Window,Confidence,First word,Last word,ICU words,API words
+B13,126,2,High,912,924,13,13
+B13,126,3,Medium,925,979,55,56
+B13,126,4,Low,980,983,4,4
+B13,220,4,Medium,930,950,21,21
+B13,220,5,High,951,966,16,16

@@ -1,0 +1,8 @@
+﻿Rule,Books¹,Passages,Rate,Words¹
+Entirely generated,0,0,0.000%,0
+Generated fraction ≥ 50%,0,0,0.000%,0
+≥ 1 generated segment,1,2,0.020%,1949
+≥ 1 assisted segment,0,0,0.000%,0
+Generated fraction > 10⁻¹²,25,53,0.539%,49088
+Generated fraction > 0,180,3069,31.237%,2817950
+Assisted fraction > 0,178,2690,27.379%,2473147

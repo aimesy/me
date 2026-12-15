@@ -1,0 +1,43 @@
+﻿Dimension,Group,S3 titles,Primary titles,Any scored title count,Untested,S3 %,Primary %
+language,zh,1329,66,76,1253,98.44,98.51
+language,zh-Hans,14,1,1,13,1.04,1.49
+language,zh-Hant,7,0,0,7,0.52,0.0
+era,1970,92,1,1,91,6.81,1.49
+era,1980,203,4,7,196,15.04,5.97
+era,1990,240,10,12,228,17.78,14.93
+era,2000,387,28,33,354,28.67,41.79
+era,2010,428,24,24,404,31.7,35.82
+subject,AI and data science,22,0,0,22,1.63,0.0
+subject,Agriculture and food science,39,2,2,37,2.89,2.99
+subject,Arts and media,74,4,4,70,5.48,5.97
+subject,Biology and environment,33,3,3,30,2.44,4.48
+subject,CAD and digital modeling,25,0,0,25,1.85,0.0
+subject,"Civil engineering, architecture, and construction",36,2,2,34,2.67,2.99
+subject,"Economics, business, and finance",100,9,10,90,7.41,13.43
+subject,Education,62,3,3,59,4.59,4.48
+subject,Electrical power and energy,27,2,2,25,2.0,2.99
+subject,"Electronics, telecommunications, and chip design",30,2,2,28,2.22,2.99
+subject,Engineering design and technical drawing,22,1,1,21,1.63,1.49
+subject,Engineering simulation and analysis,21,0,0,21,1.56,0.0
+subject,Fiction,86,3,3,83,6.37,4.48
+subject,Geography and travel,32,2,2,30,2.37,2.99
+subject,History and biography,94,4,6,88,6.96,5.97
+subject,Language and literary studies,70,2,3,67,5.19,2.99
+subject,Law,41,4,5,36,3.04,5.97
+subject,Manufacturing and industrial processes,26,4,4,22,1.93,5.97
+subject,Materials and chemical engineering,29,0,1,28,2.15,0.0
+subject,Mathematics and statistics,33,1,1,32,2.44,1.49
+subject,"Mechanical engineering, robotics, and automation",28,1,1,27,2.07,1.49
+subject,Medicine and health,61,1,1,60,4.52,1.49
+subject,Military studies,26,0,0,26,1.93,0.0
+subject,Philosophy and religion,44,3,3,41,3.26,4.48
+subject,Physical and earth sciences,36,2,2,34,2.67,2.99
+subject,Poetry and drama,35,0,0,35,2.59,0.0
+subject,Politics and government,46,2,4,42,3.41,2.99
+subject,Practical life and recreation,48,3,3,45,3.56,4.48
+subject,Society and psychology,46,3,4,42,3.41,4.48
+subject,Software and IT,52,4,4,48,3.85,5.97
+subject,Transportation and aerospace engineering,26,0,1,25,1.93,0.0
+book_subtype,Unclassified,812,38,47,765,60.15,56.72
+book_subtype,Manual or practical guide,209,16,16,193,15.48,23.88
+book_subtype,Textbook or course material,329,13,14,315,24.37,19.4

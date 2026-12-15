@@ -1,0 +1,10 @@
+﻿PDF page,Sample,Before vs Tesseract,After vs Tesseract
+37,ordinary,8.92%,8.92%
+18,ordinary,73.80%,66.16%
+175,ordinary,24.35%,7.50%
+206,ordinary,73.00%,61.50%
+215,ordinary,11.48%,8.64%
+146,suspicious,23.08%,23.08%
+6,suspicious,52.94%,20.59%
+252,suspicious,24.24%,3.03%
+138,suspicious,100.00%,100.00%

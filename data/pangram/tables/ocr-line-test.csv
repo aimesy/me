@@ -1,0 +1,7 @@
+﻿Sample,Reader,Lines,Han characters,Edits,Exact Han lines
+All readable,PP-OCRv5 mobile,31,716,3,28
+All readable,PP-OCRv6 small,31,716,0,31
+All readable,Tesseract chi_sim PSM 7,31,716,26,21
+Disagreement pages,PP-OCRv5 mobile,25,569,3,22
+Disagreement pages,PP-OCRv6 small,25,569,0,25
+Disagreement pages,Tesseract chi_sim PSM 7,25,569,25,16
