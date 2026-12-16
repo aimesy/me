@@ -11,7 +11,7 @@
         </div>
         <div class="metrics" aria-label="Study sample">
           <div class="metric"><b>{{words}}</b><span>Words</span></div>
-          <div class="metric"><b>{{books}}</b><span>Books</span></div>
+          <div class="metric"><b>{{books}}</b><span>Books sampled</span></div>
           <div class="metric"><b>{{languages}}</b><span>Languages</span></div>
         </div>
         <div class="links" aria-label="Pangram benchmark links">

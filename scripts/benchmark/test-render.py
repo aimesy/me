@@ -52,16 +52,19 @@ files = module['render'](data, citations)
 catalog = files[directory.parent / 'index.html'].decode()
 report = files[directory / 'index.html'].decode()
 for body in [catalog, report]:
-    assert f'for all {len(rows) + 1:,} excerpts from {n:,} books in {languages} languages' in body
-    assert f'{flags:,} of {words:,} words' in body
+    assert f'study of {len(rows) + 1:,} excerpts from {n:,} published books in {languages} languages' in body
+    assert 'API verdict: “Human”' not in body and 'as the short verdict' not in body
     assert f'{len(data)} CSVs' in body
 assert catalog.count(f'All {languages} languages') == 2
 for number in [n, words, languages]:
     assert f'<b>{number:,}</b>' in catalog
 for number, unit in [(words, 'words'), (n, 'books')]:
-    assert f'of {number:,} {unit}' in report
     assert f'<td>{number:,}</td>' in catalog
-assert f'{flags * 1e6 / words:.2f} flagged words per million' in report
+assert f'{flags * 1e6 / words:.2f}' in report
+assert f'0 of {words - 983 - 966 + 1081 + 1096:,} words highlighted' in report
+assert report.index('id="s3"') < report.index('id="flagged-text"') < report.index('id="s1"')
+assert 'Mostly Human Written' not in report[report.index('id="overview"'):report.index('id="s3"')]
+assert 'Flagged</th>' not in catalog and 'Mostly Human Written' not in catalog
 assert report.count('<th scope="row">Test</th>') == 2
 assert report.count('id="book-') == n
 assert 'A &lt; B &amp; C' in report
@@ -82,14 +85,16 @@ for table, col in [('edition-checks', 2), ('edition-checks', 3), ('new-edition-r
     assert module['display'](table, col, '2025') == '2025'
 assert module['display']('edition-checks', 5, '12345') == '12,345'
 assert 'CATALOG YEARS' not in report
-assert f'{len(rows) + 1:,} out of {len(rows) + 1:,} excerpts' in report
+assert f'{len(rows) + 1:,} excerpts' in report
 assert f'Probability of a draw omitting B13: {((n - 1) / n) ** n:.1%}' in report
-assert 'id="uncertainty"' in report and 'href="#uncertainty"' in report
+assert 'id="uncertainty"' in report
 assert 'Book-level sensitivity' in report
 for filler in ('does not estimate the chance', 'do not rank languages', 'population confidence limits',
                'cannot isolate the effect', 'cannot establish a false-positive rate'):
     assert filler not in report
-assert 'prediction_short' in report
+assert 'prediction_short' in report and 'API verdict: Human' not in report
+assert 'Display label' in report and 'longer label' not in report
+assert 'Word: share of words in qualifying excerpts.' in report
 assert 'id="titles">Books sampled' in report
 assert '2.5th percentile</th>' in report and '97.5th percentile</th>' in report
 assert '95% lower' not in report and '95% upper' not in report

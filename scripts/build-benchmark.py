@@ -57,24 +57,25 @@ def display(name, i, value):
 
 
 def preview(kind, table):
-    tested, flagged = ('Words submitted', 'Words flagged') if kind == 'words' else ('Books tested', 'Books flagged')
+    tested = 'Words submitted' if kind == 'words' else 'Books tested'
     anchor = 's1' if kind == 'words' else 's2'
-    groups = [(r['Language'], int(r[tested]), int(r[flagged])) for r in records(table)]
+    groups = [(r['Language'], int(r[tested])) for r in records(table)]
     total = groups.pop()
     n = len(groups)
     visible = groups[:3]
     if n > 3:
-        visible.append((f'{n - 3} others', sum(r[1] for r in groups[3:]), sum(r[2] for r in groups[3:])))
+        visible.append((f'{n - 3} others', sum(r[1] for r in groups[3:])))
 
-    def row(label, count, marked):
+    def row(label, count):
         pct = 100 * count / total[1]
         bar = '' if label == 'Total' else f'<span class="sample-bar" aria-hidden="true"><span style="width:{pct:.5f}%"></span></span>'
-        css = ' class="flagged"' if marked else ''
-        return f'<tr><th scope="row">{esc(label)}</th><td>{bar}{count:,}</td><td{css}>{marked:,}</td></tr>'
+        return f'<tr><th scope="row">{esc(label)}</th><td>{bar}{count:,}</td></tr>'
 
+    label = 'Words submitted by language' if kind == 'words' else 'Books sampled by language'
+    count_label = 'Words' if kind == 'words' else 'Books'
     return f'''<div class="sample-{kind}">
-            <table aria-label="{kind.capitalize()} tested and flagged by language">
-              <thead><tr><th scope="col">Language</th><th scope="col">Tested</th><th scope="col">Flagged</th></tr></thead>
+            <table aria-label="{label}">
+              <thead><tr><th scope="col">Language</th><th scope="col">{count_label}</th></tr></thead>
               <tbody>
                 {chr(10).join('                ' + row(*r) for r in visible).lstrip()}
               </tbody>
@@ -110,9 +111,23 @@ def render_table(name, rows, estimates, scale):
                   '95% upper per million': '97.5th percentile per million'}
         data = [[labels.get(label, label), value] for label, value in data]
     elif name == 'weighting':
-        headers = headers[:-1] + ['Resampled 2.5th–97.5th percentiles']
+        headers = headers[:2] + ['Rate by weight', 'Resampled 2.5th–97.5th percentiles']
+    elif name == 'headlines':
+        headers = ['Display label', 'API verdict', 'Excerpts']
     elif name == 'books-by-language':
-        headers = ['Books sampled' if h == 'Books tested' else h for h in headers]
+        headers = [{'Books tested': 'Books sampled', 'Books flagged': 'Books with flags'}.get(h, h) for h in headers]
+    elif name in ('sample_year', 'sample_decade'):
+        headers = [headers[0].replace('Publication', 'Sampling')] + headers[1:]
+    elif name == 'quality-coverage':
+        headers = ['Books flagged for review' if h == 'Flagged books' else h for h in headers]
+    elif name == 'scoring-coverage':
+        labels = {'Exact match': 'Words matched after normalization', 'Unmatched': 'Unmatched words', 'Flagged': 'Flagged words'}
+        headers = [labels.get(h, h) for h in headers]
+    elif name == 'thresholds':
+        labels = {'Books¹': 'Books with qualifying excerpts¹', 'Rate': 'Share of excerpts', 'Words¹': 'Words in qualifying excerpts¹'}
+        headers = [labels.get(h, h) for h in headers]
+    elif name == 'new-image-checks':
+        data = [[r[0].replace('Final image check', 'Final OCR cross-check')] + r[1:] for r in data]
     title = name.replace('-', ' ')
     column = CHARTS.get(name)
     width = ''
@@ -307,6 +322,15 @@ def render(raw, citation):
                 for r in corrected), 'Revisit the control summary')
     final = retests.pop()
     after = int(final['Rechecked words'])
+    require(sorted((int(r['Original words']), int(r['Flagged'])) for r in retests) ==
+            sorted((int(r['words']), int(r['marked'])) for r in marked_rows)
+            and int(final['Flagged']) == flagged
+            and int(final['Original words']) == sum(int(r['Original words']) for r in retests)
+            and after == sum(int(r['Rechecked words']) for r in retests)
+            and int(final['Flagged after']) == sum(int(r['Flagged after']) for r in retests) == 0,
+            'Full OCR retests do not reconcile with the highlighted excerpts')
+    adjusted_words = words - int(final['Original words']) + after
+    adjusted_flagged = flagged - int(final['Flagged']) + int(final['Flagged after'])
     missed = [r for r in outcomes if int(r['matched_words']) != int(r['words'])]
     model = dict(t['parameters'][1:])['Pangram Bulk API'].split()[0].replace('pangram-', 'Pangram ')
     estimates = {r['endpoint']: r for r in records(t['pooled-estimates'])}
@@ -327,16 +351,15 @@ def render(raw, citation):
     for r in outcomes:
         book_words[r['book']] += int(r['words'])
     remaining_rates = [flagged * 1e6 / (words - n) for k, n in book_words.items() if k not in affected]
-    blurb = (f'{esc(model)} returned “Human” as the short verdict for all {len(outcomes):,} excerpts '
-             f'from {books:,} books in {languages} languages. Its AI highlights covered '
-             f'<strong>{flagged:,} of {words:,} words</strong>, all in two excerpts from <cite>{title}</cite>.')
+    blurb = (f'{esc(model)} study of {len(outcomes):,} excerpts from {books:,} published books '
+             f'in {languages} languages. Includes OCR retests, methods and downloadable results.')
     chin = next(int(r[2]) for r in t['words-by-language'][1:] if r[0] == 'Chinese')
     values = dict(
         title=esc(citation['title']), route=ROUTE, archive=ROUTE + ARCHIVE.name,
         downloads=f'{len(t)} CSVs', words=f'{words:,}', flagged=f'{flagged:,}', affected=f'{len(affected):,}',
         books=f'{books:,}', languages=languages, blurb=blurb, model=esc(model),
-        per_million=f'{flagged / words * 1e6:.2f}',
-        book_rate=f'{len(affected) / books:.2%}', chinese_share=f'{chin / words:.1%}',
+        adjusted_flagged=f'{adjusted_flagged:,}', adjusted_words=f'{adjusted_words:,}',
+        chinese_share=f'{chin / words:.1%}',
         slash_page=esc(changed['PDF page of edit']), slash_pages=len(single),
         slash_range=esc(changed['Retest word positions']),
         slash_negatives=sum(r['Original classification'] == 'Human Written' for r in single),
@@ -352,7 +375,6 @@ def render(raw, citation):
         min_inputs=min(by_book.values()), max_inputs=max(by_book.values()),
         loo_low=f'{min(remaining_rates):.2f}', loo_high=f'{max(remaining_rates):.2f}',
         full=int(estimates['full']['positive']), submissions=f'{len(outcomes):,}',
-        segment_note=f'The {flagged:,} flagged words fall in {len(segments)} segments across {len(marked_rows):,} submissions.',
         observed_defects=int(t['quality-sensitivity'][2][1]), interval_scale=f'{100 * scale:.3f}',
         examples=render_examples(citation, segments, retests), retest_bars=retest_bars(retests))
     files = {DIRECTORY / 'tables/book-catalog.csv': raw['book-catalog']}
