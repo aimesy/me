@@ -59,7 +59,7 @@ assert catalog.count(f'All {languages} languages') == 2
 for number in [n, words, languages]:
     assert f'<b>{number:,}</b>' in catalog
 for number, unit in [(words, 'words'), (n, 'books')]:
-    assert f'out of {number:,} {unit}' in report
+    assert f'of {number:,} {unit}' in report
     assert f'<td>{number:,}</td>' in catalog
 assert f'{flags * 1e6 / words:.2f} flagged words per million' in report
 assert report.count('<th scope="row">Test</th>') == 2
@@ -83,15 +83,18 @@ for table, col in [('edition-checks', 2), ('edition-checks', 3), ('new-edition-r
 assert module['display']('edition-checks', 5, '12345') == '12,345'
 assert 'CATALOG YEARS' not in report
 assert f'{len(rows) + 1:,} out of {len(rows) + 1:,} excerpts' in report
-assert f'{((n - 1) / n) ** n:.1%} chance of omitting B13' in report
+assert f'Probability of a draw omitting B13: {((n - 1) / n) ** n:.1%}' in report
 assert 'id="uncertainty"' in report and 'href="#uncertainty"' in report
-assert 'not population confidence limits' in report
+assert 'Book-level sensitivity' in report
+for filler in ('does not estimate the chance', 'do not rank languages', 'population confidence limits',
+               'cannot isolate the effect', 'cannot establish a false-positive rate'):
+    assert filler not in report
 assert 'prediction_short' in report
 assert 'id="titles">Books sampled' in report
 assert '2.5th percentile</th>' in report and '97.5th percentile</th>' in report
 assert '95% lower' not in report and '95% upper' not in report
 assert files[directory / 'tables/book-cluster-intervals.csv'] == data['book-cluster-intervals']
-assert f'{words - sum(int(r[cols("words")]) for r in rows if r[cols("book")] == "B13"):,} words' in report
+assert f'{words - sum(int(r[cols("words")]) for r in rows if r[cols("book")] == "B13"):,} (' in report
 if b'Previously budget-limited inputs' in data.get('new-charges', b''):
     assert 'passages untested' in report and 'Ukrainian and Vietnamese' in report
     assert 'No earlier submission was repeated.' in report

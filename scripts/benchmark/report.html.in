@@ -16,14 +16,14 @@
     <div class="benchmark-body">
     <section class="study-lead" id="overview" aria-label="Benchmark results">
       <div>
-        <div class="study-edition">Selected excerpts · {{books}} books · {{languages}} languages</div>
+        <div class="study-edition">{{submissions}} excerpts · {{books}} books · {{languages}} languages</div>
         <div class="counts"><small>Short verdict: Human</small><div>{{submissions}} out of {{submissions}} excerpts</div></div>
-        <p>Only one book had any flags. Two excerpts from the workbook <cite>{{retest_title}}</cite> received the longer label “Mostly Human Written.” Pangram marked five segments in those excerpts as AI-generated and none in the sample as AI-assisted.</p>
+        <p>“Mostly Human Written”: 2 excerpts, both from <cite>{{retest_title}}</cite>.</p>
       </div>
       <div class="study-context">
         <div class="counts"><small>Words in segments labeled AI-generated</small><div><b>{{flagged}}</b> out of {{words}} words</div></div>
-        <p class="rate">{{per_million}} flagged words per million in this sample</p>
-        <p>The count uses ICU word boundaries within the highlighted segments. It does not estimate the chance that Pangram will misclassify a document.</p>
+        <p class="rate">{{per_million}} flagged words per million</p>
+        <p>AI-generated: 5 segments in 2 excerpts. AI-assisted: 0 segments.</p>
         <div class="links">
           <a class="hbtn" href="#uncertainty">Uncertainty</a>
           <a class="hbtn" href="#s3">OCR retests</a>
@@ -43,7 +43,7 @@
       {{table:books-by-language}}
     </section>
     </div>
-    <div class="comparison-note"><p>{{affected}} out of {{books}} books ({{book_rate}}) had any flagged text in the excerpts tested. The study covered {{min_inputs}} to {{max_inputs}} excerpts per book. Chinese accounted for {{chinese_share}} of the words. These counts do not rank languages by accuracy.</p></div>
+    <div class="comparison-note"><p>{{affected}} of {{books}} books with flags · {{min_inputs}}–{{max_inputs}} excerpts per book · {{chinese_share}} of submitted words in Chinese</p></div>
     <section class="benchmark-section books-tested" aria-labelledby="titles">
       <div class="table-heading"><h2 id="titles">Books sampled</h2>{{download:book-catalog}}</div>
       <p class="title-stats">{{books}} books · {{words}} words · {{token_count}} Pangram tokens</p>
@@ -59,7 +59,7 @@
       {{retest_bars}}
       {{table:ocr-before-after}}
       {{download:ocr-before-after}}
-      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The {{edits}} corrections added {{net_added}} words in total. Both original highlights ran to the end of an excerpt. The corrected versions also changed the length and context, so the retests cannot isolate the effect of OCR errors.</p>
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The {{edits}} corrections added {{net_added}} words in total. Both original highlights ran to the ends of their excerpts.</p>
       <h3>Single-character retest · “/ntangible” → “Intangible”</h3>
       <p>The original OCR misread an italic capital I as a slash on {{slash_pages}} pages. Each retest changed only that character. The main results count the original submissions once.</p>
       {{table:single-character}}
@@ -71,7 +71,7 @@
       <h3>Unflagged controls</h3>
       {{table:unflagged-retests}}
       {{download:unflagged-retests}}
-      <p>Image review found corrections in {{control_changes}} of {{control_total}} controls. Pangram classified all {{control_changes}} corrected texts as human. The other {{control_clean}} went unchanged and were not resubmitted. This check cannot estimate how many flags OCR errors may have hidden elsewhere.</p>
+      <p>Image review found corrections in {{control_changes}} of {{control_total}} controls. All {{control_changes}} corrected texts received Human verdicts. The remaining {{control_clean}} controls were unchanged.</p>
 <details>
 <summary>Corrections by book and page</summary>{{table:unflagged-review}}{{download:unflagged-review}}
 </details>
@@ -93,13 +93,11 @@
       {{table:word-sensitivity}}
       {{download:word-sensitivity}}
       <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. {{unmatched}} submissions ({{unmatched_words}} words) differed. Each exclusion applies separately to the full sample. Exclusions based on the image reviews were chosen after scoring.</p>
-      <h3 id="uncertainty">Uncertainty: how much depends on one book?</h3>
-      <p>All {{flagged}} flagged words came from <cite>{{retest_title}}</cite> (B13). Without it, {{other_submissions}} excerpts from {{other_books}} books contain no flags in {{other_words}} words. Leave out any other book instead and the count stays between {{loo_low}} and {{loo_high}} flagged words per million.</p>
-      <p>Words in a highlighted segment share a label. Excerpts from the same book also share features such as writing style and extraction method. To keep those excerpts together, the analysis resampled books rather than individual words or excerpts.</p>
-      <p>Each resample has a {{omit_chance}} chance of omitting B13 and therefore producing zero flags. Other resamples can include it more than once. The ranges below show the middle 95% of the resampled values. They are not population confidence limits. For a result with no observed events, every resample gives zero. That cannot establish an upper bound for new books.</p>
+      <h3 id="uncertainty">Book-level sensitivity</h3>
+      <p>Excluding <cite>{{retest_title}}</cite> (B13): 0 flagged words out of {{other_words}} ({{other_submissions}} excerpts from {{other_books}} books). Excluding any other single book: {{loo_low}}–{{loo_high}} flagged words per million.</p>
+      <p>Book bootstrap: 10,000 draws of {{books}} books with replacement (seed 3673). Probability of a draw omitting B13: {{omit_chance}}.</p>
       {{table:book-cluster-intervals}}
       {{download:book-cluster-intervals}}
-      <p>The first row pools all tested words. The second averages the within-book counts per million, giving each book equal weight. The third counts books with at least one flagged segment, regardless of how many excerpts came from each book.</p>
       {{table:word-summary}}
       {{download:word-summary}}
       <p>Pangram classified {{full}} of {{submissions}} submissions as entirely AI-generated. {{segment_note}}</p>
@@ -143,7 +141,7 @@
 <p>Image checks covered C0474 pages 20, 22, 23, 28, 29, 32, 43, 111, 113, 158, 159, 190 and 191. C0581 had ten crop checks plus pages 14, 26, 36, 46 and 59. The first three pages were withheld. Page 46 matched the print. Re-extractions used RapidOCR PP-OCRv5 at up to 2,150 px.</p>
 </details></details>
 <details>
-<summary>Original classification rules and weighting</summary><h3>Original classifications</h3>{{table:classifications}}{{download:classifications}}{{table:headlines}}{{download:headlines}}<h3>Excerpt classifications by weighting</h3>{{table:weighting}}{{download:weighting}}<p>Scale 0–{{interval_scale}}%. Book weighting here averages the percentage of qualifying excerpts within each book. It differs from the percentage of books with any flag. The <a href="#uncertainty">resampling limits</a> apply here too.</p>
+<summary>Original classification rules and weighting</summary><h3>Original classifications</h3>{{table:classifications}}{{download:classifications}}{{table:headlines}}{{download:headlines}}<h3>Excerpt classifications by weighting</h3>{{table:weighting}}{{download:weighting}}<p>Scale 0–{{interval_scale}}%. Book weighting: mean within-book excerpt rate.</p>
 <h3>OCR rechecks · model scores</h3>{{table:rechecks}}{{download:rechecks}}<p>Pangram returned “Human Written” on both corrected submissions.</p>
 </details>
     </section>
@@ -237,13 +235,12 @@
       <h2 id="s7"><span>07</span>Methods</h2>
 <details><summary>Seven-language sampling and OCR checks</summary><p>Forty PDFs per catalog language were screened in Arabic, Hindi, Korean, Persian, Ukrainian, Urdu and Vietnamese. Earlier tested pages were set aside. The additional sample prioritizes languages with fewer selected words, then periods and books, with deterministic tie breaking. Eligible inputs contain 500–1,000 ICU words. The first batch includes one input per language and contributes to the totals.</p><p>Urdu used UTRNet and Qwen3-VL Urdu Nastaliq for image comparison. Facing pages were read right to left. Language-specific Tesseract, PP-OCRv5 and <a href="https://huggingface.co/ngocthua830/viesvtr">VieSVTR v7</a> (MLCV Lab, UIT, CC BY-NC 4.0) checked other readings. <a href="https://fasttext.cc/docs/en/language-identification.html">fastText lid.176</a> checked the language of each candidate.</p><p>For each language and extraction method, the final draw selected up to three seeded ordinary pages and two with low reader agreement, plus one page from each remaining book. Tesseract 5 reread one cropped line per page with the corresponding language model in single-line mode. The best model ran first, followed by fast on disagreement. Inputs touching an unresolved sampled page or newly detected ink gap were withheld before scoring. The same OCR family sometimes contributed to both readings.</p><p>Later inputs sharing a run of 100 ICU words were withheld. The initial credit limit included the retests. Additional credit covered only the remaining eligible passages. New flags prompted fresh page OCR. A disagreement remains unresolved unless verified. Scores always refer to the original submission.</p></details>
 
-      <h3>What counts as a false positive?</h3>
-      <p>The study treated the selected excerpts as human writing based on their publication history. The original rule required an entirely AI-generated classification. No excerpt met it. The <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 model card</a> instead uses the short verdict (<code>prediction_short</code>) and also counts “Mixed” as an error on human text. All {{submissions}} short verdicts were “Human,” including both excerpts labeled “Mostly Human Written.”</p>
-      <p>The books were selected in several rounds, with different language targets and extraction checks. The sample includes material such as manuals that Pangram cautions against testing. It cannot establish a false-positive rate for writing in general or a like-for-like comparison with Pangram’s web benchmarks.</p>
+      <h3>Classification rules</h3>
+      <p>Original endpoint: entirely AI-generated ({{full}} of {{submissions}} excerpts). <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 evaluation</a>: <code>prediction_short</code>, counting “Mixed” as an error on human text.</p>
       <h3>Counting highlighted words</h3>
-      <p>The word count was added after scoring. It measures how much text falls inside flagged segments, not how many excerpts failed either rule.</p>
+      <p>Word-level endpoint added after scoring.</p>
 <p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
-      <p>For the <a href="#uncertainty">sensitivity analysis</a>, each of 10,000 bootstrap samples draws {{books}} books with replacement and retains all tested excerpts from each draw (seed 3673). The fields labeled “95%” in the downloads give the 2.5th and 97.5th percentiles of the resulting values. The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
+      <p>Primary results use original classifications. Pilots, retests and recovery trials are tabulated separately.</p>
       {{table:word-accounting}}
       {{download:word-accounting}}
       {{table:extension-billing}}
