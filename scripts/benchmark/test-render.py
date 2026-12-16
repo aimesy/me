@@ -75,3 +75,12 @@ for invalid in [books_table[1:], books_table[1:] + [test_book, test_book]]:
     except ValueError as error:
         assert 'duplicate book' in str(error)
 print('Updated totals, rates, tables, previews and descriptions verified in memory.')
+
+# Publication and catalog dates are dates, not measured quantities.
+for table, col in [('edition-checks', 2), ('edition-checks', 3), ('new-edition-review', 3)]:
+    assert module['display'](table, col, '2025') == '2025'
+assert module['display']('edition-checks', 5, '12345') == '12,345'
+assert 'CATALOG YEARS' in report
+if b'Previously budget-limited inputs' in data.get('new-charges', b''):
+    assert 'passages untested' in report and 'Ukrainian and Vietnamese' in report
+    assert 'No earlier submission was repeated.' in report

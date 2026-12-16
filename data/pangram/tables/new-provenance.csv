@@ -55,62 +55,63 @@ Korean,embedded OCR,layer,pp,1600
 Korean,embedded OCR,poppler,best,87
 Korean,embedded OCR,poppler,fast,293
 Korean,vision-corrected,Codex visual transcription,poppler,677
-Ukrainian,Tesseract,best,fast,195755
-Ukrainian,Tesseract,best,layer,1707
-Ukrainian,Tesseract,best,poppler,5200
+Ukrainian,Tesseract,best,fast,253769
+Ukrainian,Tesseract,best,layer,3336
+Ukrainian,Tesseract,best,poppler,6431
 Ukrainian,Tesseract,best,rapid,1146
 Ukrainian,Tesseract,dual,dual-fast,2994
 Ukrainian,Tesseract,dual-fast,dual,1470
-Ukrainian,Tesseract,fast,best,19876
-Ukrainian,Tesseract,fast,layer,2102
+Ukrainian,Tesseract,fast,best,21252
+Ukrainian,Tesseract,fast,layer,4402
 Ukrainian,Tesseract,fast,poppler,1090
-Ukrainian,digital,layer,best,3308
-Ukrainian,digital,layer,fast,257325
+Ukrainian,digital,layer,best,4834
+Ukrainian,digital,layer,fast,367840
 Ukrainian,digital,layer,rapid,6663
-Ukrainian,digital,poppler,best,391
-Ukrainian,digital,poppler,fast,4795
+Ukrainian,digital,poppler,best,710
+Ukrainian,digital,poppler,fast,5453
 Ukrainian,digital,poppler,rapid,2456
-Ukrainian,embedded OCR,layer,best,13791
-Ukrainian,embedded OCR,layer,fast,63040
+Ukrainian,embedded OCR,layer,best,20908
+Ukrainian,embedded OCR,layer,fast,87049
 Ukrainian,embedded OCR,layer,uk-body,8083
-Ukrainian,embedded OCR,poppler,best,1399
-Ukrainian,embedded OCR,poppler,fast,6868
+Ukrainian,embedded OCR,poppler,best,2215
+Ukrainian,embedded OCR,poppler,fast,11857
 Ukrainian,vision-corrected,Codex visual transcription,best,855
 Ukrainian,vision-corrected,Codex visual transcription,layer,1195
-Ukrainian,vision-corrected,best,fast,32000
+Ukrainian,vision-corrected,best,fast,34346
 Ukrainian,vision-corrected,best,layer,686
 Ukrainian,vision-corrected,best,poppler,192
 Ukrainian,vision-corrected,dual,dual-fast,12654
 Ukrainian,vision-corrected,dual-fast,dual,113
 Ukrainian,vision-corrected,fast,best,2076
 Ukrainian,vision-corrected,fast,layer,922
-Ukrainian,vision-corrected,layer,best,420
-Ukrainian,vision-corrected,layer,fast,7341
+Ukrainian,vision-corrected,layer,best,1986
+Ukrainian,vision-corrected,layer,fast,8208
 Ukrainian,vision-corrected,layer,rapid,3285
-Ukrainian,vision-corrected,poppler,fast,493
+Ukrainian,vision-corrected,poppler,best,213
+Ukrainian,vision-corrected,poppler,fast,796
 Urdu,UTRNet,utr-gpu,urdu-strip,64157
 Urdu,UTRNet,utr-split,urdu-halves,6320
 Urdu,vision-corrected,Codex visual transcription,utr-gpu,7087
 Urdu,vision-corrected,utr-gpu,urdu-strip,7262
-Vietnamese,Tesseract,best,fast,59649
+Vietnamese,Tesseract,best,fast,60810
 Vietnamese,Tesseract,best,poppler,1516
-Vietnamese,Tesseract,fast,best,22212
+Vietnamese,Tesseract,fast,best,22609
 Vietnamese,Tesseract,fast,layer,282
-Vietnamese,Tesseract,fast,poppler,1936
-Vietnamese,VieSVTR,viesvtr,best,245009
-Vietnamese,VieSVTR,viesvtr,fast,174324
-Vietnamese,digital,layer,best,71
-Vietnamese,digital,layer,fast,32012
-Vietnamese,digital,layer,viesvtr,87593
-Vietnamese,digital,poppler,best,353
-Vietnamese,digital,poppler,fast,2571
-Vietnamese,digital,poppler,viesvtr,8343
+Vietnamese,Tesseract,fast,poppler,2006
+Vietnamese,VieSVTR,viesvtr,best,253006
+Vietnamese,VieSVTR,viesvtr,fast,179041
+Vietnamese,digital,layer,best,1261
+Vietnamese,digital,layer,fast,34033
+Vietnamese,digital,layer,viesvtr,153450
+Vietnamese,digital,poppler,best,735
+Vietnamese,digital,poppler,fast,4744
+Vietnamese,digital,poppler,viesvtr,17719
 Vietnamese,embedded OCR,layer,fast,574
 Vietnamese,embedded OCR,layer,viesvtr,358
 Vietnamese,vision-corrected,Codex visual transcription,best,5519
 Vietnamese,vision-corrected,Codex visual transcription,fast,1883
 Vietnamese,vision-corrected,Codex visual transcription,viesvtr,2119
-Vietnamese,vision-corrected,best,fast,7870
+Vietnamese,vision-corrected,best,fast,8291
 Vietnamese,vision-corrected,best,poppler,1578
 Vietnamese,vision-corrected,fast,best,292
 Vietnamese,vision-corrected,fast,layer,254

@@ -50,7 +50,8 @@ def records(rows):
 
 
 def display(name, i, value):
-    if (i == 0 and name in ('sample_year', 'sample_decade')) or (i == 1 and name == 's3-coverage'):
+    if ((i == 0 and name in ('sample_year', 'sample_decade')) or (i == 1 and name == 's3-coverage')
+            or (name == 'edition-checks' and i in (2, 3)) or (name == 'new-edition-review' and i == 3)):
         return esc(value)
     return f'{int(value):,}' if re.fullmatch(r'-?\d+', value) else esc(value)
 
@@ -334,6 +335,28 @@ def render(raw, citation):
     files = {DIRECTORY / 'tables/book-catalog.csv': raw['book-catalog']}
     values.update(book_catalog=catalog_table(t['book-catalog'], outcomes),
                   token_count=f"{sum(int(r['Pangram tokens']) for r in records(t['book-catalog'])):,}")
+    values["completion_note"] = ""
+    if "new-charges" in t and "new-books" in t:
+        supplement = [r for r in records(t["new-charges"]) if r["Batch"] == "Previously budget-limited inputs"]
+        if supplement:
+            require(len(supplement) == 1, "Repeated completion batch group")
+            extra = supplement[0]
+            books_row = records(t["new-books"])[-1]
+            counts = records(t["new-coverage"])[-1]
+            require(counts["Unsent words"] == counts["Unclassified words"] == "0"
+                    and counts["Submitted words"] == counts["Eligible words"] == counts["Classified words"],
+                    "Seven-language coverage does not reconcile")
+            require(int(books_row["Books added"]) + int(books_row["Prior books extended"]) ==
+                    int(books_row["Books submitted"]), "Book overlap mismatch")
+            require(extra["Inputs"] == extra["Classified"], "Incomplete supplemental scoring")
+            values["completion_note"] = (
+                f'<p>All {int(books_row["Inputs"]):,} eligible passages in the seven-language expansion were scored. '
+                f'They came from {int(books_row["Books added"]):,} additional books and '
+                f'{int(books_row["Prior books extended"]):,} books already in the study.</p>'
+                f'<p>The initial credit limit left {int(extra["Inputs"]):,} passages untested. '
+                f'On December 16, 2026, {int(extra["Jobs"]):,} more batches covered those '
+                f'{int(extra["Words sent"]):,} words of Ukrainian and Vietnamese. '
+                f'The passages were selected before scoring. No earlier submission was repeated.</p>')
     values["excluded_inputs"] = ""
     if "new-qa-exclusions" in t:
         key = "new-qa-exclusions"

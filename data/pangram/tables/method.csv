@@ -1,14 +1,14 @@
 ﻿Extraction method,Books,Words,Flagged words,Share flagged,Per million
 Codex visual transcription,4,2187,0,0.00000%,0.0
-Multiple OCR readers,9,117114,0,0.00000%,0.0
+Multiple OCR readers,9,119144,0,0.00000%,0.0
 NDL OCR-Lite,26,61436,0,0.00000%,0.0
 PDF layer,95,852068,0,0.00000%,0.0
-PDF layer + OCR,23,135379,0,0.00000%,0.0
+PDF layer + OCR,23,205775,0,0.00000%,0.0
 RapidOCR,90,4055210,0,0.00000%,0.0
-Tesseract,60,484648,0,0.00000%,0.0
+Tesseract,60,515712,0,0.00000%,0.0
 UTRNet,7,70477,0,0.00000%,0.0
-VieSVTR,12,323619,0,0.00000%,0.0
-digital,50,2708031,0,0.00000%,0.0
-embedded OCR,25,1630273,109,0.00669%,66.86
+VieSVTR,13,331874,0,0.00000%,0.0
+digital,50,2892777,0,0.00000%,0.0
+embedded OCR,25,1635215,109,0.00667%,66.66
 reflowed OCR suspected,2,275122,0,0.00000%,0.0
-vision-corrected,59,449659,0,0.00000%,0.0
+vision-corrected,60,463782,0,0.00000%,0.0

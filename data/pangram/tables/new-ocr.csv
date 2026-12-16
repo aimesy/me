@@ -1,9 +1,9 @@
 ﻿Image reader,PDFs,Pages,On submitted pages,On scored pages
-Tesseract Fast,244,59456,7573,7573
-Tesseract Best,216,43851,5639,5639
+Tesseract Fast,244,59456,8316,8316
+Tesseract Best,216,43851,6004,6004
 RapidOCR PP-OCRv5,59,13609,1502,1502
 UTRNet,40,8991,171,171
-VieSVTR v7,31,6683,1854,1854
+VieSVTR v7,31,6683,2041,2041
 Qwen3-VL line groups,30,4094,160,160
 PP-OCRv5 on line images,42,3338,381,381
 Tesseract Fast split,26,1627,74,74

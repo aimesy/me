@@ -1,12 +1,12 @@
 ﻿Included text,Books,Words,Flagged,Share flagged,Per million
-All main inputs,356,11165223,109,0.00098%,9.76
-Exact content match¹,355,11093959,109,0.00098%,9.83
-Excluding books with defects in the first image audit,337,9467318,109,0.00115%,11.51
+All main inputs,356,11480779,109,0.00095%,9.49
+Exact content match¹,355,11409515,109,0.00096%,9.55
+Excluding books with defects in the first image audit,337,9782874,109,0.00111%,11.14
 First two samples without initial screen flags,42,3274987,109,0.00333%,33.28
-Excluding Corporate Reporting,355,11041481,0,0.00000%,0.0
-Excluding all 10 books corrected in the control audit,346,10739832,0,0.00000%,0.0
-Inputs of at least 750 words,316,9025453,109,0.00121%,12.08
-Excluding the 2025 reprint (fa24),355,11164697,109,0.00098%,9.76
-Excluding direct image corrections,346,10713377,109,0.00102%,10.17
-Exact content match and ≥750 words,315,8960771,109,0.00122%,12.16
-Digital text only,50,2708031,0,0.00000%,0.0
+Excluding Corporate Reporting,355,11357037,0,0.00000%,0.0
+Excluding all 10 books corrected in the control audit,346,10948919,0,0.00000%,0.0
+Inputs of at least 750 words,316,9266362,109,0.00118%,11.76
+Excluding the 2025 reprint (fa24),355,11480253,109,0.00095%,9.49
+Excluding direct image corrections,346,11014810,109,0.00099%,9.9
+Exact content match and ≥750 words,315,9201680,109,0.00118%,11.85
+Digital text only,50,2892777,0,0.00000%,0.0

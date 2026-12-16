@@ -5,7 +5,7 @@ ar01,Arabic,Arabic,204,7061,0,0,0,in scope
 fa01,Persian,Persian,65,0,0,0,0,in scope
 ko01,Korean,Korean,242,0,0,0,0,damaged
 hi01,Hindi,Hindi,127,0,0,0,0,damaged
-uk01,Ukrainian,Ukrainian,788,12173,240395,133926,133926,in scope
+uk01,Ukrainian,Ukrainian,788,12173,240395,240395,240395,in scope
 ur02,Urdu,Urdu,193,14149,6320,6320,6320,in scope
 vi02,Vietnamese,Vietnamese,284,6535,37120,37120,37120,in scope
 ar02,Arabic,Arabic,274,27115,13570,13570,13570,in scope
@@ -124,7 +124,7 @@ ar18,Arabic,Arabic,202,12220,24578,24578,24578,in scope
 fa18,Persian,Persian,273,8225,0,0,0,in scope
 ko18,Korean,Korean,656,2279,0,0,0,in scope
 hi18,Hindi,Hindi,201,20195,7141,7141,7141,in scope
-uk18,Ukrainian,Ukrainian,528,50023,119562,73421,73421,in scope
+uk18,Ukrainian,Ukrainian,528,50023,119562,119562,119562,in scope
 ur19,Urdu,Urdu,57,0,0,0,0,in scope
 vi19,Vietnamese,Vietnamese,139,0,0,0,0,damaged
 ar19,Arabic,Arabic,72,3179,0,0,0,in scope
@@ -208,7 +208,7 @@ ar30,Arabic,Arabic,348,10193,658,658,658,in scope
 fa30,Persian,Persian,262,51752,11042,11042,11042,in scope
 ko30,Korean,Korean,71,0,0,0,0,edition or metadata exclusion
 hi30,Hindi,Hindi,81,2201,949,949,949,in scope
-uk30,Ukrainian,Ukrainian,507,310,141457,74273,74273,in scope
+uk30,Ukrainian,Ukrainian,507,310,141457,141457,141457,in scope
 ur31,Urdu,Urdu,113,0,0,0,0,damaged
 vi31,Vietnamese,Vietnamese,485,1418,0,0,0,in scope
 ar31,Arabic,Arabic,200,1062,0,0,0,in scope
@@ -217,7 +217,7 @@ ko31,Korean,Korean,336,830,0,0,0,in scope
 hi31,Hindi,Hindi,279,154,0,0,0,in scope
 uk31,Ukrainian,Ukrainian,185,14076,12101,12101,12101,in scope
 ur32,Urdu,Urdu,291,0,0,0,0,in scope
-vi32,Vietnamese,Vietnamese,346,16698,80922,70866,70866,in scope
+vi32,Vietnamese,Vietnamese,346,16698,80922,80922,80922,in scope
 ar32,Arabic,Arabic,102,11292,0,0,0,in scope
 fa32,Persian,Persian,238,20210,6855,6855,6855,in scope
 ko32,Korean,Korean,142,958,0,0,0,in scope
@@ -259,7 +259,7 @@ ko37,Korean,Korean,328,0,0,0,0,in scope
 hi37,Hindi,Hindi,92,0,0,0,0,in scope
 uk37,Ukrainian,Ukrainian,104,3861,10636,10636,10636,in scope
 ur38,Urdu,Urdu,64,134,0,0,0,in scope
-vi38,Vietnamese,Vietnamese,448,3647,156100,70394,70394,in scope
+vi38,Vietnamese,Vietnamese,448,3647,156100,156100,156100,in scope
 ar38,Arabic,Arabic,72,1839,0,0,0,in scope
 fa38,Persian,Persian,562,648,0,0,0,in scope
 ko38,Korean,Korean,319,214,0,0,0,in scope
