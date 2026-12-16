@@ -264,7 +264,6 @@ def render(raw, citation):
     languages = len({r['language'] for r in outcomes})
     marked_rows = [r for r in outcomes if int(r['marked'])]
     affected = {r['book'] for r in marked_rows}
-    years = [int(r['sample_year']) for r in outcomes if r['sample_year'].isdigit()]
     for name, n, f in zip(LANGUAGE_TABLES, (words, books), (flagged, len(affected))):
         require(len(t[name]) == languages + 2, 'Language count disagrees with outcomes')
         col = CHARTS[name]
@@ -303,19 +302,29 @@ def render(raw, citation):
     scale = max(.002, *(float(estimates['generated_segment'][k + '_hi']) for k in ('word', 'passage', 'book')))
     source = citation['source']['B13']
     title = esc(source['title'])
-    credit = f'{title} ({esc(source["publisher"])}, {int(source["year"])})'
-    book_count = 'one book' if len(affected) == 1 else f'{len(affected):,} books'
-    result = f'<strong>{flagged:,} words in {book_count}</strong>'
-    if affected == {'B13'}:
-        result += ', ' + credit
-    blurb = (f'Performed Pangram testing on {books:,} books containing {words:,} words in {languages} languages; '
-             f'Pangram flagged only {result}.')
+    # This interpretation is specific to the observed verdict and segment pattern.
+    # Stop rather than reuse the wording if a later release changes that pattern.
+    require(affected == {'B13'} and len(marked_rows) == 2 and len(segments) == 5
+            and all(r['prediction_short'] == 'Human' and r['full'] == 'False'
+                    and int(r['num_ai_assisted_segments']) == 0
+                    and r['headline'] == ('Mostly Human Written' if int(r['marked']) else 'Human Written')
+                    and bool(int(r['num_ai_segments'])) == bool(int(r['marked'])) for r in outcomes)
+            and sum(int(r['num_ai_segments']) for r in outcomes) == len(segments),
+            'Revisit the verdict and uncertainty summary')
+    by_book = Counter(r['book'] for r in outcomes)
+    book_words = Counter()
+    for r in outcomes:
+        book_words[r['book']] += int(r['words'])
+    remaining_rates = [flagged * 1e6 / (words - n) for k, n in book_words.items() if k not in affected]
+    blurb = (f'{esc(model)} returned “Human” as the short verdict for all {len(outcomes):,} excerpts '
+             f'from {books:,} books in {languages} languages. Its AI highlights covered '
+             f'<strong>{flagged:,} of {words:,} words</strong>, all in two excerpts from <cite>{title}</cite>.')
     chin = next(int(r[2]) for r in t['words-by-language'][1:] if r[0] == 'Chinese')
     values = dict(
         title=esc(citation['title']), route=ROUTE, archive=ROUTE + ARCHIVE.name,
         downloads=f'{len(t)} CSVs', words=f'{words:,}', flagged=f'{flagged:,}', affected=f'{len(affected):,}',
         books=f'{books:,}', languages=languages, blurb=blurb, model=esc(model),
-        years=f'{min(years)}–{max(years)}', per_million=f'{flagged / words * 1e6:.2f}',
+        per_million=f'{flagged / words * 1e6:.2f}',
         book_rate=f'{len(affected) / books:.2%}', chinese_share=f'{chin / words:.1%}',
         slash_page=esc(changed['PDF page of edit']), slash_pages=len(single),
         slash_range=esc(changed['Retest word positions']),
@@ -327,7 +336,10 @@ def render(raw, citation):
         api_words=f'{sum(int(r["API words"]) for r in segments):,}', count_difference=diff,
         edits=sum(int(r['Edits']) for r in records(t['rechecks']) if r['Text'] == 'Corrected'),
         unmatched=f'{len(missed):,}', unmatched_words=f'{sum(int(r["words"]) for r in missed):,}',
-        interval_note='All flags came from one book. The interval describes this sample only.' if len(affected) == 1 else '',
+        other_submissions=f'{len(outcomes) - by_book["B13"]:,}', other_books=f'{books - 1:,}',
+        other_words=f'{words - book_words["B13"]:,}', omit_chance=f'{((books - 1) / books) ** books:.1%}',
+        min_inputs=min(by_book.values()), max_inputs=max(by_book.values()),
+        loo_low=f'{min(remaining_rates):.2f}', loo_high=f'{max(remaining_rates):.2f}',
         full=int(estimates['full']['positive']), submissions=f'{len(outcomes):,}',
         segment_note=f'The {flagged:,} flagged words fall in {len(segments)} segments across {len(marked_rows):,} submissions.',
         observed_defects=int(t['quality-sensitivity'][2][1]), interval_scale=f'{100 * scale:.3f}',

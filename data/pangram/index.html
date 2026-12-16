@@ -8,17 +8,17 @@
     http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self' https://aimesy.github.io https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://aimesy.github.io; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://cloudflareinsights.com"
   >
-  <title>Pangram False Positive Benchmarking | AMYC.US</title>
-  <meta name="description" content="Performed Pangram testing on 356 books containing 11,480,779 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
+  <title>Pangram 4.1 on Published Book Excerpts | AMYC.US</title>
+  <meta name="description" content="Pangram 4.1 returned “Human” as the short verdict for all 13,237 excerpts from 356 books in 24 languages. Its AI highlights covered 109 of 11,480,779 words, all in two excerpts from Corporate Reporting.">
   <link rel="canonical" href="https://amyc.us/data/pangram/">
   <meta property="og:site_name" content="AMYC.US">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Pangram False Positive Benchmarking | AMYC.US">
-  <meta property="og:description" content="Performed Pangram testing on 356 books containing 11,480,779 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
+  <meta property="og:title" content="Pangram 4.1 on Published Book Excerpts | AMYC.US">
+  <meta property="og:description" content="Pangram 4.1 returned “Human” as the short verdict for all 13,237 excerpts from 356 books in 24 languages. Its AI highlights covered 109 of 11,480,779 words, all in two excerpts from Corporate Reporting.">
   <meta property="og:url" content="https://amyc.us/data/pangram/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Pangram False Positive Benchmarking | AMYC.US">
-  <meta name="twitter:description" content="Performed Pangram testing on 356 books containing 11,480,779 words in 24 languages; Pangram flagged only 109 words in one book, Corporate Reporting (BPP Learning Media, 2011).">
+  <meta name="twitter:title" content="Pangram 4.1 on Published Book Excerpts | AMYC.US">
+  <meta name="twitter:description" content="Pangram 4.1 returned “Human” as the short verdict for all 13,237 excerpts from 356 books in 24 languages. Its AI highlights covered 109 of 11,480,779 words, all in two excerpts from Corporate Reporting.">
   <meta name="theme-color" content="#24211d">
   <link rel="stylesheet" href="/assets/styles.css?v=data-navigation-1">
   <link rel="stylesheet" href="/assets/research.css?v=titles-1">
@@ -61,7 +61,7 @@
     </div>
     <div class="entity-bar">
       <div class="title-block">
-        <h1>Pangram False Positive Benchmarking</h1>
+        <h1>Pangram 4.1 on Published Book Excerpts</h1>
       </div>
     </div>
     <nav class="toolbar" aria-label="Site sections">
@@ -91,12 +91,16 @@
     <div class="benchmark-body">
     <section class="study-lead" id="overview" aria-label="Benchmark results">
       <div>
-        <div class="study-edition">Pangram 4.1 · CATALOG YEARS 1970–2020</div>
-        <div class="counts"><small>TEXT FLAGGED AS AI-GENERATED</small><div><b>109</b> out of 11,480,779 words</div><div><b>1</b> out of 356 books</div></div>
+        <div class="study-edition">Selected excerpts · 356 books · 24 languages</div>
+        <div class="counts"><small>Short verdict: Human</small><div>13,237 out of 13,237 excerpts</div></div>
+        <p>Only one book had any flags. Two excerpts from the workbook <cite>Corporate Reporting</cite> received the longer label “Mostly Human Written.” Pangram marked five segments in those excerpts as AI-generated and none in the sample as AI-assisted.</p>
       </div>
       <div class="study-context">
-        <p class="rate">9.49 flagged words per million · 24 languages · 0.28% of books</p>
+        <div class="counts"><small>Words in segments labeled AI-generated</small><div><b>109</b> out of 11,480,779 words</div></div>
+        <p class="rate">9.49 flagged words per million in this sample</p>
+        <p>The count uses ICU word boundaries within the highlighted segments. It does not estimate the chance that Pangram will misclassify a document.</p>
         <div class="links">
+          <a class="hbtn" href="#uncertainty">Uncertainty</a>
           <a class="hbtn" href="#s3">OCR retests</a>
           <a class="hbtn" href="#s7">Methods</a>
           <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>126 CSVs · ZIP</a>
@@ -209,7 +213,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 </tbody></table></div>
     </section>
     <section class="benchmark-section language-table" aria-labelledby="s2">
-      <div class="table-heading"><h2 id="s2"><span>02</span>Books flagged by language</h2><div class="dl"><a download="books-by-language.csv" href="/data/pangram/tables/books-by-language.csv" aria-label="Download books by language CSV">CSV ↓</a></div></div>
+      <div class="table-heading"><h2 id="s2"><span>02</span>Books with flags by language</h2><div class="dl"><a download="books-by-language.csv" href="/data/pangram/tables/books-by-language.csv" aria-label="Download books by language CSV">CSV ↓</a></div></div>
       <div class="sheet" tabindex="0" role="region" aria-label="Books by language"><table aria-label="books by language" style="--number-width:3ch"><thead>
 <tr><th scope="col">Language</th><th scope="col">Books tested</th><th scope="col">Books flagged</th><th scope="col">No flags</th><th scope="col">Share flagged</th></tr>
 </thead><tbody>
@@ -241,7 +245,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 </tbody></table></div>
     </section>
     </div>
-    <div class="comparison-note"><p>A book counts once if Pangram flagged any of its text. Chinese accounts for 51.5% of the words tested.</p></div>
+    <div class="comparison-note"><p>1 out of 356 books (0.28%) had any flagged text in the excerpts tested. The study covered 1 to 357 excerpts per book. Chinese accounted for 51.5% of the words. These counts do not rank languages by accuracy.</p></div>
     <section class="benchmark-section books-tested" aria-labelledby="titles">
       <div class="table-heading"><h2 id="titles">Books tested</h2><div class="dl"><a download="book-catalog.csv" href="/data/pangram/tables/book-catalog.csv" aria-label="Download book catalog CSV">CSV ↓</a></div></div>
       <p class="title-stats">356 books · 11,480,779 words · 19,853,041 Pangram tokens</p>
@@ -650,7 +654,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr class="total"><th scope="row">Total</th><td>1,949</td><td>109</td><td>2,177</td><td>0</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="ocr-before-after.csv" href="/data/pangram/tables/ocr-before-after.csv" aria-label="Download ocr before after CSV">CSV ↓</a></div>
-      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The 37 corrections added 228 words in total.</p>
+      <p>Tesseract 5.3.4 and a check against the scans identified missing lines and misread characters. The 37 corrections added 228 words in total. Both original highlights ran to the end of an excerpt. The corrected versions also changed the length and context, so the retests cannot isolate the effect of OCR errors.</p>
       <h3>Single-character retest · “/ntangible” → “Intangible”</h3>
       <p>The original OCR misread an italic capital I as a slash on 8 pages. Each retest changed only that character. The main results count the original submissions once.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Single character"><table aria-label="single character"><thead>
@@ -769,7 +773,10 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 </tbody></table></div>
       <div class="dl"><a download="word-sensitivity.csv" href="/data/pangram/tables/word-sensitivity.csv" aria-label="Download word sensitivity CSV">CSV ↓</a></div>
       <p>¹ A match requires the returned text and the combined scoring windows to reproduce the submission after removing spaces, Unicode controls and format characters. 78 submissions (71,264 words) differed. Each exclusion applies separately to the full sample. Exclusions based on the image reviews were chosen after scoring.</p>
-      <p>The 95% intervals use 10,000 samples of whole books drawn with replacement. All flags came from one book. The interval describes this sample only.</p>
+      <h3 id="uncertainty">Uncertainty: how much depends on one book?</h3>
+      <p>All 109 flagged words came from <cite>Corporate Reporting</cite> (B13). Without it, 13,110 excerpts from 355 books contain no flags in 11,357,037 words. Leave out any other book instead and the count stays between 9.49 and 9.79 flagged words per million.</p>
+      <p>Words in a highlighted segment share a label. Excerpts from the same book also share features such as writing style and extraction method. To keep those excerpts together, the analysis resampled books rather than individual words or excerpts.</p>
+      <p>Each resample has a 36.7% chance of omitting B13 and therefore producing zero flags. Other resamples can include it more than once. The ranges below show the middle 95% of the resampled values. They are not population confidence limits. For a result with no observed events, every resample gives zero. That cannot establish an upper bound for new books.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Book cluster intervals"><table aria-label="book cluster intervals"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Estimate</th><th scope="col">95% lower</th><th scope="col">95% upper</th></tr>
 </thead><tbody>
@@ -778,7 +785,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">Books flagged (%)</th><td>0.281</td><td>0.000</td><td>0.843</td></tr>
 </tbody></table></div>
       <div class="dl"><a download="book-cluster-intervals.csv" href="/data/pangram/tables/book-cluster-intervals.csv" aria-label="Download book cluster intervals CSV">CSV ↓</a></div>
-      <p>Equal weighting gives each book the same weight regardless of length. The estimate is the mean of the flagged percentages for individual books.</p>
+      <p>The first row pools all tested words. The second averages the within-book counts per million, giving each book equal weight. The third counts books with at least one flagged segment, regardless of how many excerpts came from each book.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Word summary"><table aria-label="word summary"><thead>
 <tr><th scope="col">Measure</th><th scope="col">Value</th></tr>
 </thead><tbody>
@@ -1478,7 +1485,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 </thead><tbody>
 <tr><th scope="row">Human Written</th><td>Human</td><td>13,235</td></tr>
 <tr><th scope="row">Mostly Human Written</th><td>Human</td><td>2</td></tr>
-</tbody></table></div><div class="dl"><a download="headlines.csv" href="/data/pangram/tables/headlines.csv" aria-label="Download headlines CSV">CSV ↓</a></div><h3>False-positive rates by weighting</h3><div class="sheet" tabindex="0" role="region" aria-label="Weighting"><table aria-label="weighting" style="--number-width:6ch"><thead>
+</tbody></table></div><div class="dl"><a download="headlines.csv" href="/data/pangram/tables/headlines.csv" aria-label="Download headlines CSV">CSV ↓</a></div><h3>Excerpt classifications by weighting</h3><div class="sheet" tabindex="0" role="region" aria-label="Weighting"><table aria-label="weighting" style="--number-width:6ch"><thead>
 <tr><th scope="col">Definition</th><th scope="col">Weight</th><th scope="col">Rate</th><th scope="col">95% interval</th></tr>
 </thead><tbody>
 <tr><th scope="row">Entire passage</th><td>Passage</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H2.0" stroke="currentColor" stroke-width="3"></path><circle cx="2.0" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.000%</span></td><td>No events</td></tr>
@@ -1487,7 +1494,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">Any generated segment</th><td>Passage</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H31.180750506428687" stroke="currentColor" stroke-width="3"></path><circle cx="11.065498224673265" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.015%</span></td><td>0.000%–0.049%</td></tr>
 <tr><th scope="row">Any generated segment</th><td>Book</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H9.96248783508803" stroke="currentColor" stroke-width="3"></path><circle cx="4.65416261169601" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.004%</span></td><td>0.000%–0.013%</td></tr>
 <tr><th scope="row">Any generated segment</th><td>Word</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H34.826260615750904" stroke="currentColor" stroke-width="3"></path><circle cx="12.185719975970272" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.017%</span></td><td>0.000%–0.055%</td></tr>
-</tbody></table></div><div class="dl"><a download="weighting.csv" href="/data/pangram/tables/weighting.csv" aria-label="Download weighting CSV">CSV ↓</a></div><p>Scale 0–0.200%. With zero events, every bootstrap sample also gives zero.</p>
+</tbody></table></div><div class="dl"><a download="weighting.csv" href="/data/pangram/tables/weighting.csv" aria-label="Download weighting CSV">CSV ↓</a></div><p>Scale 0–0.200%. Book weighting here averages the percentage of qualifying excerpts within each book. It differs from the percentage of books with any flag. The <a href="#uncertainty">resampling limits</a> apply here too.</p>
 <h3>OCR rechecks · model scores</h3><div class="sheet" tabindex="0" role="region" aria-label="Rechecks"><table aria-label="rechecks" style="--number-width:1ch"><thead>
 <tr><th scope="col">PDF pages</th><th scope="col">Text</th><th scope="col">Words</th><th scope="col">Edits</th><th scope="col">AI segments</th><th scope="col">AI fraction</th></tr>
 </thead><tbody>
@@ -3590,10 +3597,13 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
       <h2 id="s7"><span>07</span>Methods</h2>
 <details><summary>Seven-language sampling and OCR checks</summary><p>Forty PDFs per catalog language were screened in Arabic, Hindi, Korean, Persian, Ukrainian, Urdu and Vietnamese. Earlier tested pages were set aside. The additional sample prioritizes languages with fewer selected words, then periods and books, with deterministic tie breaking. Eligible inputs contain 500–1,000 ICU words. The first batch includes one input per language and contributes to the totals.</p><p>Urdu used UTRNet and Qwen3-VL Urdu Nastaliq for image comparison. Facing pages were read right to left. Language-specific Tesseract, PP-OCRv5 and <a href="https://huggingface.co/ngocthua830/viesvtr">VieSVTR v7</a> (MLCV Lab, UIT, CC BY-NC 4.0) checked other readings. <a href="https://fasttext.cc/docs/en/language-identification.html">fastText lid.176</a> checked the language of each candidate.</p><p>For each language and extraction method, the final draw selected up to three seeded ordinary pages and two with low reader agreement, plus one page from each remaining book. Tesseract 5 reread one cropped line per page with the corresponding language model in single-line mode. The best model ran first, followed by fast on disagreement. Inputs touching an unresolved sampled page or newly detected ink gap were withheld before scoring. The same OCR family sometimes contributed to both readings.</p><p>Later inputs sharing a run of 100 ICU words were withheld. The initial credit limit included the retests. Additional credit covered only the remaining eligible passages. New flags prompted fresh page OCR. A disagreement remains unresolved unless verified. Scores always refer to the original submission.</p></details>
 
-      <h3>Counting flagged words</h3>
-      <p>The original rule counted a false positive when Pangram classified a whole submission as AI-generated. The word count was added after scoring.</p>
+      <h3>What counts as a false positive?</h3>
+      <p>The study treated the selected excerpts as human writing based on their publication history. The original rule required an entirely AI-generated classification. No excerpt met it. The <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 model card</a> instead uses the short verdict (<code>prediction_short</code>) and also counts “Mixed” as an error on human text. All 13,237 short verdicts were “Human,” including both excerpts labeled “Mostly Human Written.”</p>
+      <p>The books were selected in several rounds, with different language targets and extraction checks. The sample includes material such as manuals that Pangram cautions against testing. It cannot establish a false-positive rate for writing in general or a like-for-like comparison with Pangram’s web benchmarks.</p>
+      <h3>Counting highlighted words</h3>
+      <p>The word count was added after scoring. It measures how much text falls inside flagged segments, not how many excerpts failed either rule.</p>
 <p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
-      <p>The 95% interval uses the 2.5th and 97.5th percentiles of 10,000 draws of 356 whole books with replacement (seed 3673). The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
+      <p>For the <a href="#uncertainty">sensitivity analysis</a>, each of 10,000 bootstrap samples draws 356 books with replacement and retains all tested excerpts from each draw (seed 3673). The 95% columns in the tables and downloads give the 2.5th and 97.5th percentiles of the resulting values. The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Word accounting"><table aria-label="word accounting"><thead>
 <tr><th scope="col">Component</th><th scope="col">Words</th><th scope="col">Included in main estimate</th></tr>
 </thead><tbody>
@@ -3744,7 +3754,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <h3>Analysis</h3>
 <p>Under the <a href="https://www.pangram.com/research/model-card/pangram-4-1">4.1 model card</a>, the initial sample included English, Chinese, Russian and Arabic results with consistent versions, fractions and labels. Bengali results appear separately. The Lithuanian volume contained verse and yielded no eligible prose. Missing, failed, ambiguous and unsupported responses were excluded from the rates.</p>
 <p>The original rule required an AI-generated fraction of 1, human and assisted fractions of 0 and a consistent label. Fractions had to sum to 1 within 10⁻⁶. Alternative rules used ≥50%, any positive fraction, a fraction above 10⁻¹² or a labeled segment. Very small positive fractions can occur without a flagged segment.</p>
-<p>Submission weighting counts each submission once. Book weighting averages within-book rates. The word-weighted submission rate includes every word in qualifying submissions, whereas the headline count includes only words in flagged segments.</p>
+<p>Submission weighting counts each submission once. Book weighting averages within-book rates. The word-weighted submission rate includes every word in qualifying submissions, whereas the highlighted word count includes only words in flagged segments.</p>
 <p>The initial bootstrap used NumPy default_rng with seed 3673 and 10,000 draws. A second calculation resampled subjects with their books together. With a single book or no events, the observed sample gives little information about uncertainty.</p>
 <p>The text comparison covered low-confidence lines, OCR disagreement, word types, rare words, sentence length, digits, mixed scripts and line-end hyphens. Rare words occurred at most once outside the book in its language sample. Sentence boundaries used punctuation and can be affected by abbreviations or OCR loss.</p>
 <h3>Retest procedure</h3>

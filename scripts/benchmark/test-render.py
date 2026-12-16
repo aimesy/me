@@ -52,7 +52,8 @@ files = module['render'](data, citations)
 catalog = files[directory.parent / 'index.html'].decode()
 report = files[directory / 'index.html'].decode()
 for body in [catalog, report]:
-    assert f'{n:,} books containing {words:,} words in {languages} languages' in body
+    assert f'for all {len(rows) + 1:,} excerpts from {n:,} books in {languages} languages' in body
+    assert f'{flags:,} of {words:,} words' in body
     assert f'{len(data)} CSVs' in body
 assert catalog.count(f'All {languages} languages') == 2
 for number in [n, words, languages]:
@@ -80,7 +81,13 @@ print('Updated totals, rates, tables, previews and descriptions verified in memo
 for table, col in [('edition-checks', 2), ('edition-checks', 3), ('new-edition-review', 3)]:
     assert module['display'](table, col, '2025') == '2025'
 assert module['display']('edition-checks', 5, '12345') == '12,345'
-assert 'CATALOG YEARS' in report
+assert 'CATALOG YEARS' not in report
+assert f'{len(rows) + 1:,} out of {len(rows) + 1:,} excerpts' in report
+assert f'{((n - 1) / n) ** n:.1%} chance of omitting B13' in report
+assert 'id="uncertainty"' in report and 'href="#uncertainty"' in report
+assert 'not population confidence limits' in report
+assert 'prediction_short' in report
+assert f'{words - sum(int(r[cols("words")]) for r in rows if r[cols("book")] == "B13"):,} words' in report
 if b'Previously budget-limited inputs' in data.get('new-charges', b''):
     assert 'passages untested' in report and 'Ukrainian and Vietnamese' in report
     assert 'No earlier submission was repeated.' in report

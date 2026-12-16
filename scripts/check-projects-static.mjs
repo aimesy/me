@@ -316,7 +316,7 @@ checkSharedTheme(benchmarkSource, "data/pangram/index.html");
 
 // Data and the benchmark stay inside the same site, with actual HTML tables.
 const reportPath = "/data/pangram/";
-const reportTitle = "Pangram False Positive Benchmarking";
+const reportTitle = "Pangram 4.1 on Published Book Excerpts";
 assert.ok(dataSource.includes(`<a href="${reportPath}">${reportTitle}</a>`));
 assert.match(dataSource, /<aside class="preview-stack"/);
 assert.ok(benchmarkSource.includes(`<h1>${reportTitle}</h1>`));
