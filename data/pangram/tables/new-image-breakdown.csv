@@ -1,0 +1,60 @@
+﻿Language,Method,Selection,Books,Pages,Lines,Exact¹,Letters or marks,Spacing or type,Unclear,Nonprose,Characters²,Character edits²
+Arabic,Tesseract,Other books,2,2,2,1,0,0,1,0,63,0
+Arabic,Tesseract,Lowest agreement,2,2,2,1,0,0,1,0,20,0
+Arabic,Tesseract,Random within method,2,3,3,2,0,0,1,0,104,0
+Arabic,Digital,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Arabic,Digital,Random within method,2,3,3,0,0,0,3,0,0,0
+Arabic,Vision-corrected,Lowest agreement,2,2,2,2,0,0,0,0,108,0
+Arabic,Vision-corrected,Random within method,2,3,3,1,0,0,2,0,57,0
+Persian,Tesseract,Other books,2,2,2,1,0,0,1,0,65,0
+Persian,Tesseract,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Persian,Tesseract,Random within method,2,3,3,3,0,0,0,0,190,0
+Persian,Digital,Other books,1,1,1,0,0,0,1,0,0,0
+Persian,Digital,Lowest agreement,1,2,2,0,0,0,2,0,0,0
+Persian,Digital,Random within method,1,3,3,0,0,0,3,0,0,0
+Persian,Vision-corrected,Lowest agreement,2,2,2,1,0,0,1,0,58,0
+Persian,Vision-corrected,Random within method,2,3,3,0,0,0,3,0,0,0
+Hindi,Tesseract,Other books,2,2,2,1,0,0,1,0,67,0
+Hindi,Tesseract,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Hindi,Tesseract,Random within method,3,3,3,1,0,0,2,0,87,0
+Hindi,Embedded OCR,Random within method,1,1,1,0,0,0,1,0,0,0
+Hindi,Vision-corrected,Other books,3,3,3,2,0,0,1,0,105,0
+Hindi,Vision-corrected,Lowest agreement,2,2,2,1,0,0,1,0,77,0
+Hindi,Vision-corrected,Random within method,3,3,3,2,0,0,1,0,103,0
+Korean,Digital,Other books,4,4,4,0,0,0,4,0,0,0
+Korean,Digital,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Korean,Digital,Random within method,1,3,3,0,0,0,3,0,0,0
+Korean,Embedded OCR,Other books,1,1,1,0,0,0,1,0,0,0
+Korean,Embedded OCR,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Korean,Embedded OCR,Random within method,2,3,3,0,0,0,3,0,0,0
+Korean,Vision-corrected,Lowest agreement,1,2,2,0,0,0,2,0,0,0
+Korean,Vision-corrected,Random within method,2,3,3,0,0,0,3,0,0,0
+Ukrainian,PP-OCRv5,Random within method,2,2,2,0,0,0,2,0,0,0
+Ukrainian,Tesseract,Other books,9,9,9,6,0,0,3,0,283,0
+Ukrainian,Tesseract,Lowest agreement,2,2,2,1,0,0,1,0,48,0
+Ukrainian,Tesseract,Random within method,3,3,3,2,0,0,1,0,98,0
+Ukrainian,Digital,Other books,3,3,3,2,0,0,1,0,113,0
+Ukrainian,Digital,Lowest agreement,2,2,2,1,0,0,1,0,55,0
+Ukrainian,Digital,Random within method,3,3,3,1,0,0,2,0,38,0
+Ukrainian,Embedded OCR,Other books,2,2,2,2,0,0,0,0,106,0
+Ukrainian,Embedded OCR,Lowest agreement,1,2,2,2,0,0,0,0,111,0
+Ukrainian,Embedded OCR,Random within method,2,3,3,2,0,0,1,0,92,0
+Ukrainian,Vision-corrected,Other books,2,2,2,1,0,0,1,0,43,0
+Ukrainian,Vision-corrected,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Ukrainian,Vision-corrected,Random within method,2,3,3,2,0,0,1,0,82,0
+Urdu,UTRNet,Other books,6,6,6,0,0,0,6,0,0,0
+Urdu,UTRNet,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Urdu,UTRNet,Random within method,2,3,3,0,0,0,3,0,0,0
+Urdu,Vision-corrected,Lowest agreement,1,2,2,0,0,0,2,0,0,0
+Urdu,Vision-corrected,Random within method,3,3,3,0,0,0,3,0,0,0
+Vietnamese,Tesseract,Lowest agreement,2,2,2,1,0,0,1,0,52,0
+Vietnamese,Tesseract,Random within method,2,3,3,3,0,0,0,0,152,0
+Vietnamese,VieSVTR,Other books,6,6,6,3,0,0,3,0,142,0
+Vietnamese,VieSVTR,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Vietnamese,VieSVTR,Random within method,3,3,3,1,0,0,2,0,52,0
+Vietnamese,Digital,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Vietnamese,Digital,Random within method,3,3,3,1,0,0,2,0,20,0
+Vietnamese,Embedded OCR,Lowest agreement,1,2,2,1,0,0,1,0,40,0
+Vietnamese,Embedded OCR,Random within method,2,3,3,2,0,0,1,0,74,0
+Vietnamese,Vision-corrected,Lowest agreement,2,2,2,0,0,0,2,0,0,0
+Vietnamese,Vision-corrected,Random within method,3,3,3,1,0,0,2,0,50,0

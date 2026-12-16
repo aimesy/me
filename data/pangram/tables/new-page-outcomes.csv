@@ -1,0 +1,60 @@
+﻿Final page status,Arabic,Hindi,Korean,Persian,Ukrainian,Urdu,Vietnamese,Pages
+reader disagreement,4679,1959,582,3390,1674,5300,1562,19146
+Under 500 consecutive words,1660,857,1441,820,2634,632,1341,9385
+Eligible,352,932,1166,733,2944,171,2125,8423
+damaged source or catalog mismatch,0,465,3931,568,0,113,309,5386
+reader confidence,927,370,587,834,153,3,1561,4435
+numeric,776,712,209,1407,445,254,428,4231
+other script,302,803,1315,911,296,233,86,3946
+sparse,660,236,745,374,224,464,297,3000
+no usable reading,0,0,2576,0,0,0,0,2576
+damaged glyphs,302,170,140,495,14,33,165,1319
+edition outside date range,0,0,209,444,0,0,630,1283
+embedded digit,217,129,338,142,0,235,0,1061
+English edition outside requested languages,0,0,707,0,0,100,244,1051
+list,83,61,109,120,78,183,37,671
+earlier submission,8,116,79,36,180,4,136,559
+front matter,82,72,68,70,79,70,72,513
+Duplicate input,36,66,66,39,43,91,82,423
+digit discrepancy,34,5,13,7,2,348,1,410
+repetition,23,29,70,33,42,140,46,383
+no sentence,74,120,1,50,1,108,9,363
+"reference calendar, tabulated dates",0,0,0,0,0,297,0,297
+numbered_list,5,52,6,0,141,0,43,247
+symbols,12,56,12,29,23,0,99,231
+publication or web matter,153,2,11,10,4,0,32,212
+Vietnamese encoding,0,0,0,0,0,0,199,199
+"reference work, remedies and ingredient lists",0,0,0,0,0,137,0,137
+English translation and divider outside requested languages,0,0,102,0,0,0,0,102
+index,25,5,0,26,25,2,9,92
+no reading,21,2,0,0,51,0,0,74
+spacing,0,2,20,0,23,16,8,69
+glossary or back matter,0,0,0,0,64,0,0,64
+Punjabi edition outside requested languages,0,0,0,0,0,57,0,57
+encoding,0,0,49,0,0,0,2,51
+references,0,2,1,0,24,0,7,34
+reference matter,2,4,0,4,9,0,5,24
+separate commentary and back matter,0,0,21,0,0,0,0,21
+contents and colophon,0,0,0,0,0,0,17,17
+nonprose boundary,0,8,0,0,1,0,3,12
+glossary and back matter,0,0,0,0,12,0,0,12
+exercises,0,0,0,0,0,0,9,9
+reference or exercises,0,0,0,0,0,0,6,6
+presentation forms,0,0,0,5,0,0,0,5
+code,1,1,1,0,0,0,1,4
+example catalog,0,0,0,0,0,0,4,4
+names and biographical list,0,0,0,0,3,0,0,3
+appendix of citations arranged by topic,0,3,0,0,0,0,0,3
+author or colophon,0,0,2,0,0,0,0,2
+edition review,0,1,0,0,1,0,0,2
+verse and references,0,0,0,0,0,0,2,2
+table and numbered examples,0,0,0,0,0,0,1,1
+unresolved scan damage,0,0,0,0,0,0,1,1
+calculation with displayed equations,0,0,0,0,0,0,1,1
+spacing disagreement,0,0,0,0,1,0,0,1
+program outline and table,0,0,0,0,0,0,1,1
+table and caption,0,0,0,0,1,0,0,1
+sideways diagram,0,0,0,0,1,0,0,1
+colophon,0,0,0,0,1,0,0,1
+interleaved biographical labels and portraits,0,0,0,0,1,0,0,1
+Total,10434,7240,14577,10547,9195,8991,9581,70565

@@ -1,11 +1,14 @@
 ﻿Method,Books,Passages,Words,Word share
 Codex visual transcription,4,4,2187,0.02%
-NDL OCR-Lite,26,82,61436,0.69%
-PDF layer,95,968,852068,9.61%
-PDF layer + OCR,6,8,5737,0.06%
-RapidOCR,90,4588,4055210,45.73%
-Tesseract,30,121,88903,1.00%
-Digital,25,2067,1913670,21.58%
-Embedded OCR,18,1694,1603189,18.08%
-Suspected reflowed OCR,2,282,275122,3.10%
-Vision-corrected,8,11,9904,0.11%
+Multiple OCR readers,9,151,117114,1.05%
+NDL OCR-Lite,26,82,61436,0.55%
+PDF layer,95,968,852068,7.63%
+PDF layer + OCR,23,168,135379,1.21%
+RapidOCR,90,4588,4055210,36.32%
+Tesseract,60,685,484648,4.34%
+UTRNet,7,106,70477,0.63%
+VieSVTR,12,406,323619,2.90%
+Digital,50,3086,2708031,24.25%
+Embedded OCR,25,1736,1630273,14.60%
+Suspected reflowed OCR,2,282,275122,2.46%
+Vision-corrected,59,604,449659,4.03%

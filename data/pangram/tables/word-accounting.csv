@@ -2,8 +2,12 @@
 Multilingual sample,3856297,Yes
 Chinese sample,3916873,Yes
 Multilingual extension,1094256,Yes
-Main total,8867426,Yes
+Seven-language expansion,2297797,Yes
+Main total,11165223,Yes
 Pilots and unsupported inputs,17370,No
 Recovered pages,556052,No
 Replacement OCR,39999,No
 Flagged text rechecks,2177,No
+Unflagged OCR checks,11361,No
+Hindi transcription retests,28448,No
+Single-character checks,7819,No

@@ -334,6 +334,16 @@ def render(raw, citation):
     files = {DIRECTORY / 'tables/book-catalog.csv': raw['book-catalog']}
     values.update(book_catalog=catalog_table(t['book-catalog'], outcomes),
                   token_count=f"{sum(int(r['Pangram tokens']) for r in records(t['book-catalog'])):,}")
+    values["excluded_inputs"] = ""
+    if "new-qa-exclusions" in t:
+        key = "new-qa-exclusions"
+        files[DIRECTORY / "tables" / (key + ".csv")] = raw[key]
+        values["excluded_inputs"] = '<h3>Withheld before testing</h3>' + render_table(key, t[key], estimates, scale) + '<a download href="tables/new-qa-exclusions.csv">CSV ↓</a>'
+    values["extra_review"] = ""
+    if "new-flag-review" in t:
+        key = "new-flag-review"
+        files[DIRECTORY / "tables" / (key + ".csv")] = raw[key]
+        values["extra_review"] = '<h3>Additional flagged inputs</h3>' + render_table(key, t[key], estimates, scale) + '<a download href="tables/new-flag-review.csv">CSV ↓</a>'
     def fill(m):
         task, _, name = m[1].partition(':')
         if task == 'table':

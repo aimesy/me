@@ -1,7 +1,14 @@
 ﻿Language,Books tested,Books flagged,No flags,Share flagged
 Chinese,94,0,94,0.00%
 English,25,1,24,4.00%
+Ukrainian,29,0,29,0.00%
+Vietnamese,20,0,20,0.00%
+Hindi,17,0,17,0.00%
+Korean,10,0,10,0.00%
+Persian,9,0,9,0.00%
 Russian,10,0,10,0.00%
+Urdu,9,0,9,0.00%
+Arabic,10,0,10,0.00%
 French,8,0,8,0.00%
 Dutch,6,0,6,0.00%
 Portuguese,9,0,9,0.00%
@@ -16,11 +23,4 @@ Czech,7,0,7,0.00%
 Greek,3,0,3,0.00%
 Swedish,8,0,8,0.00%
 Hungarian,7,0,7,0.00%
-Ukrainian,5,0,5,0.00%
-Hindi,12,0,12,0.00%
-Vietnamese,3,0,3,0.00%
-Korean,7,0,7,0.00%
-Arabic,3,0,3,0.00%
-Persian,8,0,8,0.00%
-Urdu,2,0,2,0.00%
-Total,292,1,291,0.34%
+Total,356,1,355,0.28%

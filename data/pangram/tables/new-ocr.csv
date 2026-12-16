@@ -1,0 +1,24 @@
+﻿Image reader,PDFs,Pages,On submitted pages,On scored pages
+Tesseract Fast,244,59456,7573,7573
+Tesseract Best,216,43851,5639,5639
+RapidOCR PP-OCRv5,59,13609,1502,1502
+UTRNet,40,8991,171,171
+VieSVTR v7,31,6683,1854,1854
+Qwen3-VL line groups,30,4094,160,160
+PP-OCRv5 on line images,42,3338,381,381
+Tesseract Fast split,26,1627,74,74
+Tesseract Best split,26,1627,74,74
+Tesseract with measured Korean spacing,32,1554,158,158
+Earlier Tesseract Fast,162,1306,38,38
+UTRNet split spreads,9,909,11,11
+Earlier Tesseract Best,116,879,37,37
+Qwen3-VL split spreads,5,601,11,11
+Tesseract Fast prose crop,1,391,74,74
+Tesseract Best prose crop,1,391,74,74
+Korean line reader,19,265,4,4
+Tesseract Best prose column,1,217,40,40
+Arabic Tesseract Fast,1,179,0,0
+Arabic Tesseract Best,1,179,0,0
+"Hindi Tesseract Fast, gutter masked",1,158,100,100
+"Hindi Tesseract Best, gutter masked",1,158,100,100
+Qwen3-VL page check,2,124,15,15

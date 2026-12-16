@@ -48,6 +48,8 @@
     </section>
     <section class="benchmark-section" aria-labelledby="s3">
       <h2 id="s3"><span>03</span>OCR corrections and retests</h2>
+<details><summary>Hindi numeral corrections</summary>{{table:hindi-typo-check}}{{download:hindi-typo-check}}{{table:hindi-typo-size}}{{download:hindi-typo-size}}</details>{{extra_review}}
+
       <h3>{{retest_title}} · flagged words by PDF page</h3>
       <div class="legend"><span>Original OCR</span>   <strong>Image-checked transcription</strong></div>
       {{retest_bars}}
@@ -82,7 +84,7 @@
       <h3 id="length">Input length</h3>
       {{table:length-check}}
       {{download:length-check}}
-      <p>The study used a 500-word minimum. The 750-word cutoff was checked after scoring. Books may appear in both rows. The <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 model card</a> specifies a 50-word minimum.</p>
+      <p>The study used a 500-word minimum. The 750-word cutoff was chosen after the earlier scores and before the additional seven-language sample. Books may appear in both rows. The <a href="https://www.pangram.com/research/model-card/pangram-4-1">Pangram 4.1 model card</a> specifies a 50-word minimum.</p>
       <h3>Results by exclusion rule</h3>
       {{table:word-sensitivity}}
       {{download:word-sensitivity}}
@@ -164,6 +166,8 @@
     </section>
     <section class="benchmark-section" aria-labelledby="s5">
       <h2 id="s5"><span>05</span>OCR and image verification</h2>
+<h3 id="coverage-update">Additional screening in seven languages</h3>{{table:language-change}}{{download:language-change}}<details><summary>Page counts and exclusions</summary>{{table:new-pages}}{{download:new-pages}}{{table:new-page-outcomes}}{{download:new-page-outcomes}}{{table:new-screening}}{{download:new-screening}}{{table:new-book-screen}}{{download:new-book-screen}}{{table:new-edition-review}}{{download:new-edition-review}}</details>{{excluded_inputs}}<details><summary>OCR readers and cross-checks</summary>{{table:new-ocr}}{{download:new-ocr}}{{table:new-source-words}}{{download:new-source-words}}{{table:new-provenance}}{{download:new-provenance}}{{table:new-direct-review}}{{download:new-direct-review}}{{table:new-vietnamese-checks}}{{download:new-vietnamese-checks}}</details><details><summary>Checks against page images</summary>{{table:new-image-checks}}{{download:new-image-checks}}{{table:new-image-draw}}{{download:new-image-draw}}{{table:new-image-breakdown}}{{download:new-image-breakdown}}{{table:new-number-check}}{{download:new-number-check}}{{table:new-line-gaps}}{{download:new-line-gaps}}{{table:new-glyphs}}{{download:new-glyphs}}</details><p>Final image check counts are automated OCR comparisons. Exact means the sampled line and a fresh reading matched after NFC and whitespace normalization. Unclear includes reader disagreements. Character edits in this row do not estimate OCR accuracy.</p>
+
       <h3>Multilingual extension · 880 candidate books</h3>
       {{table:cohort-words}}
       {{download:cohort-words}}
@@ -206,8 +210,10 @@
     </section>
     <section class="benchmark-section" aria-labelledby="s6">
       <h2 id="s6"><span>06</span>Sample selection</h2>
+<h3>Additional eligible and tested words</h3>{{table:new-coverage}}{{download:new-coverage}}<details><summary>Batches and credit use</summary>{{table:new-charges}}{{download:new-charges}}{{table:eligible-credits}}{{download:eligible-credits}}</details><details><summary>Repeated text</summary>{{table:repeated-text-check}}{{download:repeated-text-check}}{{table:repeated-text-sensitivity}}{{download:repeated-text-sensitivity}}</details>
+
 <details>
-<summary>Selection, exclusions and submitted inputs</summary>{{table:submission-totals}}{{download:submission-totals}}<p>Submission totals exclude retests. The main sample also excludes pilots and unsupported languages.</p>
+<summary>Selection, exclusions and submitted inputs</summary>{{table:submission-totals}}{{download:submission-totals}}<p>Submission totals exclude retests. The main sample excludes the initial and Chinese pilots and unsupported languages.</p>
 <h3>Chinese scoring coverage</h3>{{table:chinese-window-audit}}{{download:chinese-window-audit}}<p>The comparison joins all scoring windows in order and ignores whitespace and Unicode control and format characters. Pilots and retests are excluded.</p>
 <h3>Estimated credits by language</h3>{{table:usage-by-language}}{{download:usage-by-language}}<p>Estimated cost per submission is $0.04 per 100 whitespace-separated words, rounded up to a whole block. The study counts words with ICU 74. Chinese retained the spacing in the extracted text.</p>
 <h3>Initial sample</h3>{{table:sample}}{{download:sample}}<p>The first sample excluded five pilot submissions and 12 additional Bengali submissions. Pangram 4.1 did not list Bengali as a supported language.</p>
@@ -222,10 +228,12 @@
     </section>
     <section class="benchmark-section" aria-labelledby="s7">
       <h2 id="s7"><span>07</span>Methods</h2>
+<details><summary>Seven-language sampling and OCR checks</summary><p>Forty PDFs per catalog language were screened in Arabic, Hindi, Korean, Persian, Ukrainian, Urdu and Vietnamese. Earlier tested pages were set aside. The additional sample prioritizes languages with fewer selected words, then periods and books, with deterministic tie breaking. Eligible inputs contain 500–1,000 ICU words. The first batch includes one input per language and contributes to the totals.</p><p>Urdu used UTRNet and Qwen3-VL Urdu Nastaliq for image comparison. Facing pages were read right to left. Language-specific Tesseract, PP-OCRv5 and <a href="https://huggingface.co/ngocthua830/viesvtr">VieSVTR v7</a> (MLCV Lab, UIT, CC BY-NC 4.0) checked other readings. <a href="https://fasttext.cc/docs/en/language-identification.html">fastText lid.176</a> checked the language of each candidate.</p><p>For each language and extraction method, the final draw selected up to three seeded ordinary pages and two with low reader agreement, plus one page from each remaining book. Tesseract 5 reread one cropped line per page with the corresponding language model in single-line mode. The best model ran first, followed by fast on disagreement. Inputs touching an unresolved sampled page or newly detected ink gap were withheld before scoring. The same OCR family sometimes contributed to both readings.</p><p>Later inputs sharing a run of 100 ICU words were withheld. The credit limit applied to the entire additional round, including retests. New flags prompted fresh page OCR. A disagreement remains unresolved unless verified. Scores always refer to the original submission.</p></details>
+
       <h3>Counting flagged words</h3>
       <p>The original rule counted a false positive when Pangram classified a whole submission as AI-generated. The word count was added after scoring.</p>
 <p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
-      <p>The 95% interval uses the 2.5th and 97.5th percentiles of 10,000 draws of {{books}} whole books with replacement (seed 3673). The analysis uses the original classifications and excludes pilots, retests and separate recovery trials.</p>
+      <p>The 95% interval uses the 2.5th and 97.5th percentiles of 10,000 draws of {{books}} whole books with replacement (seed 3673). The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
       {{table:word-accounting}}
       {{download:word-accounting}}
       {{table:extension-billing}}

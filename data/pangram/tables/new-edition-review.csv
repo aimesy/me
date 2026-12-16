@@ -1,0 +1,18 @@
+﻿Book,Catalog language,Screened language,Catalog year,PDF pages checked,Decision,Evidence
+fa02,Persian,Persian,2001,"96, 252",screen,The book contains Russian prose with Persian examples. Only Persian narrative is eligible in this stratum.
+fa10,Persian,Persian,2003,2,use,The title page specifies version 3.0 (2015). Catalog year retained separately.
+fa13,Persian,Arabic,1991,"62, 76",reclassify,"Arabic prose, cataloged under Persian. Use Arabic readers and include under Arabic."
+fa18,Persian,Persian,2018,272,use,The 2021 entry concerns a standard’s effective date. It does not date the edition.
+fa24,Persian,Persian,2006,"1, 136–137, 443",exclude,The cover cites a 2006 work. The issue and interior footers identify a 2025 reprint. Earlier scores remain in the main totals.
+ko05,Korean,English,1975,"13, 25, 146, 249, 365, 630",English,Printed English edition outside the seven requested languages.
+ko21,Korean,Korean,1974,1523,exclude,The supplied file contains catalog records and no Korean script.
+ko30,Korean,Korean,2020,3,exclude,2020 first printing and 2021 third printing.
+ko35,Korean,Korean,1990,"1–2, 8, 91–99, 190–199, 201",bilingual,"Cover and imprint identify a different book. Korean original through PDF page 93, English translation on pages 95–195, then Korean commentary. Second edition, 2005."
+ko40,Korean,Korean,2020,138,exclude,2020 print and 2021 electronic publication.
+ur09,Urdu,English,1990,"4, 21, 45",English,English edition outside the seven requested languages.
+ur19,Urdu,Punjabi,1984,"4, 7, 10",Punjabi,Punjabi stories printed in Shahmukhi. See introduction and dialogue.
+vi06,Vietnamese,Vietnamese,2020,449,exclude,First reprint with legal deposit in the first quarter of 2021.
+vi15,Vietnamese,English,1980,"7, 40, 157",English,English edition outside the seven requested languages.
+vi21,Vietnamese,English,1979,"6, 25, 39",English,English edition outside the seven requested languages.
+vi35,Vietnamese,Vietnamese,1981,"7, 583",use,Volume 42 contains 1981 documents. The title and printing pages date the edition to 2005.
+vi36,Vietnamese,Vietnamese,2020,1,exclude,The cover file includes a 2023 production timestamp. The supplied edition could not be placed within the study period.

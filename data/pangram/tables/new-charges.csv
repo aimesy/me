@@ -1,0 +1,5 @@
+﻿Batch,Jobs,Inputs,Classified,Words sent,Expected units,Billed units,Credit deduction (USD)
+First batch,1,7,7,5193,56,56,2.24
+Main batches,25,3006,3006,2268783,24186,24186,967.44
+Remaining eligible text,1,28,28,23821,254,254,10.16
+Total,27,3041,3041,2297797,24496,24496,979.84
