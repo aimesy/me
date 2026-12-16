@@ -45,7 +45,7 @@
     </div>
     <div class="comparison-note"><p>{{affected}} out of {{books}} books ({{book_rate}}) had any flagged text in the excerpts tested. The study covered {{min_inputs}} to {{max_inputs}} excerpts per book. Chinese accounted for {{chinese_share}} of the words. These counts do not rank languages by accuracy.</p></div>
     <section class="benchmark-section books-tested" aria-labelledby="titles">
-      <div class="table-heading"><h2 id="titles">Books tested</h2>{{download:book-catalog}}</div>
+      <div class="table-heading"><h2 id="titles">Books sampled</h2>{{download:book-catalog}}</div>
       <p class="title-stats">{{books}} books · {{words}} words · {{token_count}} Pangram tokens</p>
       {{book_catalog}}
       <p>Open a title for publication details, extraction methods and counts. Year is the sampling year. Words use ICU segmentation. Tokens sum Pangram’s <code>token_length</code> across returned scoring windows. Counts cover tested text only. Retests are excluded.</p>
@@ -243,7 +243,7 @@
       <h3>Counting highlighted words</h3>
       <p>The word count was added after scoring. It measures how much text falls inside flagged segments, not how many excerpts failed either rule.</p>
 <p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
-      <p>For the <a href="#uncertainty">sensitivity analysis</a>, each of 10,000 bootstrap samples draws {{books}} books with replacement and retains all tested excerpts from each draw (seed 3673). The 95% columns in the tables and downloads give the 2.5th and 97.5th percentiles of the resulting values. The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
+      <p>For the <a href="#uncertainty">sensitivity analysis</a>, each of 10,000 bootstrap samples draws {{books}} books with replacement and retains all tested excerpts from each draw (seed 3673). The fields labeled “95%” in the downloads give the 2.5th and 97.5th percentiles of the resulting values. The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
       {{table:word-accounting}}
       {{download:word-accounting}}
       {{table:extension-billing}}

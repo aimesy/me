@@ -215,7 +215,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
     <section class="benchmark-section language-table" aria-labelledby="s2">
       <div class="table-heading"><h2 id="s2"><span>02</span>Books with flags by language</h2><div class="dl"><a download="books-by-language.csv" href="/data/pangram/tables/books-by-language.csv" aria-label="Download books by language CSV">CSV ↓</a></div></div>
       <div class="sheet" tabindex="0" role="region" aria-label="Books by language"><table aria-label="books by language" style="--number-width:3ch"><thead>
-<tr><th scope="col">Language</th><th scope="col">Books tested</th><th scope="col">Books flagged</th><th scope="col">No flags</th><th scope="col">Share flagged</th></tr>
+<tr><th scope="col">Language</th><th scope="col">Books sampled</th><th scope="col">Books flagged</th><th scope="col">No flags</th><th scope="col">Share flagged</th></tr>
 </thead><tbody>
 <tr><th scope="row">Chinese</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="31.685393258426966" height="8" fill="currentColor"></rect></svg><span class="bar-number">94</span></td><td>0</td><td>94</td><td>0.00%</td></tr>
 <tr class="has-flag"><th scope="row">English</th><td><svg aria-hidden="true" viewBox="0 0 120 8" preserveAspectRatio="none"><rect width="120" height="8" fill="#e5eeee"></rect><rect width="8.426966292134832" height="8" fill="currentColor"></rect></svg><span class="bar-number">25</span></td><td class="flagged">1</td><td>24</td><td>4.00%</td></tr>
@@ -247,9 +247,9 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
     </div>
     <div class="comparison-note"><p>1 out of 356 books (0.28%) had any flagged text in the excerpts tested. The study covered 1 to 357 excerpts per book. Chinese accounted for 51.5% of the words. These counts do not rank languages by accuracy.</p></div>
     <section class="benchmark-section books-tested" aria-labelledby="titles">
-      <div class="table-heading"><h2 id="titles">Books tested</h2><div class="dl"><a download="book-catalog.csv" href="/data/pangram/tables/book-catalog.csv" aria-label="Download book catalog CSV">CSV ↓</a></div></div>
+      <div class="table-heading"><h2 id="titles">Books sampled</h2><div class="dl"><a download="book-catalog.csv" href="/data/pangram/tables/book-catalog.csv" aria-label="Download book catalog CSV">CSV ↓</a></div></div>
       <p class="title-stats">356 books · 11,480,779 words · 19,853,041 Pangram tokens</p>
-      <div class="sheet title-list" role="region" tabindex="0" aria-label="Books tested"><table aria-label="Book catalog"><thead><tr>
+      <div class="sheet title-list" role="region" tabindex="0" aria-label="Books sampled"><table aria-label="Book catalog"><thead><tr>
 <th scope="col">Title and credit</th>
 <th scope="col">Language</th>
 <th scope="col">Year</th>
@@ -778,7 +778,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
       <p>Words in a highlighted segment share a label. Excerpts from the same book also share features such as writing style and extraction method. To keep those excerpts together, the analysis resampled books rather than individual words or excerpts.</p>
       <p>Each resample has a 36.7% chance of omitting B13 and therefore producing zero flags. Other resamples can include it more than once. The ranges below show the middle 95% of the resampled values. They are not population confidence limits. For a result with no observed events, every resample gives zero. That cannot establish an upper bound for new books.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Book cluster intervals"><table aria-label="book cluster intervals"><thead>
-<tr><th scope="col">Measure</th><th scope="col">Estimate</th><th scope="col">95% lower</th><th scope="col">95% upper</th></tr>
+<tr><th scope="col">Measure</th><th scope="col">Estimate</th><th scope="col">2.5th percentile</th><th scope="col">97.5th percentile</th></tr>
 </thead><tbody>
 <tr><th scope="row">Flagged words per million</th><td>9.494</td><td>0.000</td><td>30.597</td></tr>
 <tr><th scope="row">Per million, equal book weight</th><td>2.474</td><td>0.000</td><td>7.423</td></tr>
@@ -792,8 +792,8 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">ICU words submitted</th><td>11,480,779</td></tr>
 <tr><th scope="row">ICU words flagged</th><td>109</td></tr>
 <tr><th scope="row">Flagged words per million</th><td>9.494</td></tr>
-<tr><th scope="row">95% lower per million</th><td>0.0</td></tr>
-<tr><th scope="row">95% upper per million</th><td>30.597</td></tr>
+<tr><th scope="row">2.5th percentile per million</th><td>0.0</td></tr>
+<tr><th scope="row">97.5th percentile per million</th><td>30.597</td></tr>
 <tr><th scope="row">Books with an AI-generated segment</th><td>1</td></tr>
 <tr><th scope="row">Books in analysis</th><td>356</td></tr>
 <tr><th scope="row">Entire inputs classified AI-generated</th><td>0</td></tr>
@@ -1486,7 +1486,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
 <tr><th scope="row">Human Written</th><td>Human</td><td>13,235</td></tr>
 <tr><th scope="row">Mostly Human Written</th><td>Human</td><td>2</td></tr>
 </tbody></table></div><div class="dl"><a download="headlines.csv" href="/data/pangram/tables/headlines.csv" aria-label="Download headlines CSV">CSV ↓</a></div><h3>Excerpt classifications by weighting</h3><div class="sheet" tabindex="0" role="region" aria-label="Weighting"><table aria-label="weighting" style="--number-width:6ch"><thead>
-<tr><th scope="col">Definition</th><th scope="col">Weight</th><th scope="col">Rate</th><th scope="col">95% interval</th></tr>
+<tr><th scope="col">Definition</th><th scope="col">Weight</th><th scope="col">Rate</th><th scope="col">Resampled 2.5th–97.5th percentiles</th></tr>
 </thead><tbody>
 <tr><th scope="row">Entire passage</th><td>Passage</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H2.0" stroke="currentColor" stroke-width="3"></path><circle cx="2.0" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.000%</span></td><td>No events</td></tr>
 <tr><th scope="row">Entire passage</th><td>Book</td><td><svg aria-hidden="true" viewBox="0 0 125 12"><path d="M2 6H122" stroke="#d5e2e2"></path><path d="M2.0 6H2.0" stroke="currentColor" stroke-width="3"></path><circle cx="2.0" cy="6" r="5" fill="currentColor"></circle></svg><span class="bar-number">0.000%</span></td><td>No events</td></tr>
@@ -3603,7 +3603,7 @@ not crossing — the ‘control’ boundary.</mark></blockquote>
       <h3>Counting highlighted words</h3>
       <p>The word count was added after scoring. It measures how much text falls inside flagged segments, not how many excerpts failed either rule.</p>
 <p>Each result was matched to its request by ID. The scoring windows were joined in order and aligned to the original text, ignoring whitespace and Unicode control and format characters. Each ICU word whose first character fell inside an AI-generated window counted once. The denominator includes every word in the supported main sample.</p>
-      <p>For the <a href="#uncertainty">sensitivity analysis</a>, each of 10,000 bootstrap samples draws 356 books with replacement and retains all tested excerpts from each draw (seed 3673). The 95% columns in the tables and downloads give the 2.5th and 97.5th percentiles of the resulting values. The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
+      <p>For the <a href="#uncertainty">sensitivity analysis</a>, each of 10,000 bootstrap samples draws 356 books with replacement and retains all tested excerpts from each draw (seed 3673). The fields labeled “95%” in the downloads give the 2.5th and 97.5th percentiles of the resulting values. The analysis uses the original classifications and excludes the initial and Chinese pilots, retests and separate recovery trials.</p>
       <div class="sheet" tabindex="0" role="region" aria-label="Word accounting"><table aria-label="word accounting"><thead>
 <tr><th scope="col">Component</th><th scope="col">Words</th><th scope="col">Included in main estimate</th></tr>
 </thead><tbody>

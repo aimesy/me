@@ -87,6 +87,10 @@ assert f'{((n - 1) / n) ** n:.1%} chance of omitting B13' in report
 assert 'id="uncertainty"' in report and 'href="#uncertainty"' in report
 assert 'not population confidence limits' in report
 assert 'prediction_short' in report
+assert 'id="titles">Books sampled' in report
+assert '2.5th percentile</th>' in report and '97.5th percentile</th>' in report
+assert '95% lower' not in report and '95% upper' not in report
+assert files[directory / 'tables/book-cluster-intervals.csv'] == data['book-cluster-intervals']
 assert f'{words - sum(int(r[cols("words")]) for r in rows if r[cols("book")] == "B13"):,} words' in report
 if b'Previously budget-limited inputs' in data.get('new-charges', b''):
     assert 'passages untested' in report and 'Ukrainian and Vietnamese' in report

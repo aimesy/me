@@ -102,6 +102,17 @@ def chart(number, maximum):
 
 def render_table(name, rows, estimates, scale):
     headers, data = rows[0], rows[1:]
+    # Clarify the original export labels without changing the public CSV schema.
+    if name == 'book-cluster-intervals':
+        headers = headers[:2] + ['2.5th percentile', '97.5th percentile']
+    elif name == 'word-summary':
+        labels = {'95% lower per million': '2.5th percentile per million',
+                  '95% upper per million': '97.5th percentile per million'}
+        data = [[labels.get(label, label), value] for label, value in data]
+    elif name == 'weighting':
+        headers = headers[:-1] + ['Resampled 2.5th–97.5th percentiles']
+    elif name == 'books-by-language':
+        headers = ['Books sampled' if h == 'Books tested' else h for h in headers]
     title = name.replace('-', ' ')
     column = CHARTS.get(name)
     width = ''
@@ -216,7 +227,7 @@ def catalog_table(table, outcomes):
         n['Words'] += int(entry['words'])
         n['Flagged words'] += int(entry['marked'])
     require(len(data) == len(groups) and {r['Book ID'] for r in data} == set(groups), 'Missing or duplicate book')
-    result = ['<div class="sheet title-list" role="region" tabindex="0" aria-label="Books tested">'
+    result = ['<div class="sheet title-list" role="region" tabindex="0" aria-label="Books sampled">'
               '<table aria-label="Book catalog"><thead><tr>']
     for name in ('Title and credit', 'Language', 'Year', 'Words', 'Tokens', 'Flagged words'):
         result.append(f'<th scope="col">{name}</th>')
