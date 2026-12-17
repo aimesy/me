@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T04:38:47.000Z",
+  "generatedAt": "2026-12-17T10:25:48.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "c04cf5e73923ba87e04516d845b43ca888e6ca78",
-      "updatedAt": "2026-12-16T14:54:55Z",
+      "ref": "0d5b947fbf98d9766a9e04bdac1f2654aee604aa",
+      "updatedAt": "2026-12-17T10:25:48Z",
       "latestRuling": "2026-12-15",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
