@@ -1,0 +1,10 @@
+grouping,group,matched_pairs,manually_reviewed_pairs,verified_changes,observed_floor_pct
+department,301 · Discovery,4022,13,8,0.198906
+department,302 · Civil law and motion,8887,33,27,0.303815
+department,501 · Real property,3308,7,5,0.151149
+tentative_disposition,Grant only,3373,14,12,0.355766
+tentative_disposition,Denial only,1652,20,14,0.847458
+tentative_disposition,"Other, mixed or unclassified",11192,19,14,0.125089
+calendar_motion_family,Compel discovery,2594,11,9,0.346955
+calendar_motion_family,Summary judgment,1093,6,5,0.457457
+calendar_motion_family,"Other, mixed or unclassified",12530,36,26,0.207502

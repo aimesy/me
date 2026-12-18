@@ -1,0 +1,6 @@
+measure,count,denominator_measure,denominator_count
+Eligible tentative rows,21064,,
+Matched tentative–minute pairs,16217,Eligible tentative rows,21064
+Express adoption or modification language,12810,Matched tentative–minute pairs,16217
+Queued for review,605,Matched tentative–minute pairs,16217
+Manually audited,53,Queued for review,605

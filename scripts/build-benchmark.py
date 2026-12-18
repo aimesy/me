@@ -428,7 +428,8 @@ def render(raw, citation):
         body = re.sub(r'\{\{([a-z0-9_:-]+)\}\}', fill, template).rstrip()
         text = path.read_text(encoding='utf-8')
         text = re.sub(r'  <main .*?</main>', lambda m: body, text, flags=re.S)
-        desc = re.sub('<[^>]+>', '', blurb)
+        desc = ('Research reports and downloadable results on AI-text detection and changes to tentative court rulings.'
+                if key == 'catalog' else re.sub('<[^>]+>', '', blurb))
         text = re.sub(r'(<meta (?:property|name)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m[1] + desc, text)
         files[path] = text.encode('utf-8')
     return files

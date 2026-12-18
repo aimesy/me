@@ -1,0 +1,4 @@
+outcome,verified_pairs,matched_pairs,observed_floor_pct
+Complete reversals,30,16217,0.184991
+Partial substantive changes,10,16217,0.061664
+All verified substantive changes,40,16217,0.246655

@@ -1,0 +1,13 @@
+.ruling-study .ruling-figure { margin: .75rem 0 1rem; padding: .65rem .8rem; border: 1px solid var(--rule-2); background: var(--plain-soft); }
+.ruling-study .ruling-figure h3 { margin: 0 0 .45rem; }
+.ruling-study .ruling-figure ol { list-style: none; padding: 0; margin: 0; display: grid; gap: .42rem; }
+.ruling-study .ruling-figure li { display: grid; grid-template-columns: minmax(8rem, 2fr) minmax(4rem, 3fr) auto; gap: .55rem; align-items: center; }
+.ruling-study .ruling-figure strong { font: 700 .74rem var(--font-mono); min-width: 3.5rem; text-align: right; }
+.ruling-study .ruling-bar { display: block; background: var(--paper-2); border: 1px solid var(--rule-2); block-size: .78rem; }
+.ruling-study .ruling-bar i { display: block; block-size: 100%; background: var(--accent); }
+.ruling-study .ruling-figure figcaption { margin-top: .55rem; color: var(--ink-2); font-size: .77rem; }
+@media (max-width: 420px) {
+  .ruling-study .ruling-figure { padding: .55rem; }
+  .ruling-study .ruling-figure li { grid-template-columns: minmax(5.8rem, 2fr) minmax(2.4rem, 1.25fr) auto; gap: .35rem; font-size: .76rem; }
+  .ruling-study .ruling-figure strong { min-width: 2.75rem; }
+}
