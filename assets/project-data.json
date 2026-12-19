@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:40:18.000Z",
+  "generatedAt": "2026-12-19T15:45:01.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -1036,12 +1036,12 @@
     },
     "cfhe": {
       "repo": "aimesy/cfhe-data",
-      "ref": "a7a1da5dd3db6837deb5f0fe97a92a2aeb63bdcc",
-      "updatedAt": "2026-12-12T15:44:05Z",
+      "ref": "5e03119ffd9d9d09809239e81f435363b7fbf7f2",
+      "updatedAt": "2026-12-19T15:45:01Z",
       "metrics": {
         "jurisdictions": 539,
-        "units": 495909,
-        "duplicateUnits": 63917,
+        "units": 496536,
+        "duplicateUnits": 64108,
         "throughYear": 2025
       },
       "charts": {}
