@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:45:01.000Z",
+  "generatedAt": "2026-12-20T02:46:23.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -10,7 +10,7 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387852,
-        "cases": 1458178,
+        "cases": 1458182,
         "documents": 6534806,
         "documentsArchived": 6126494,
         "docketEntries": 28266741,
@@ -23,7 +23,7 @@
         "casesByPrefix": [
           {
             "label": "CGC",
-            "value": 435018
+            "value": 435019
           },
           {
             "label": "CRI",
@@ -31,7 +31,7 @@
           },
           {
             "label": "CSM",
-            "value": 188289
+            "value": 188290
           },
           {
             "label": "CUD",
@@ -39,7 +39,7 @@
           },
           {
             "label": "FDI",
-            "value": 99045
+            "value": 99047
           },
           {
             "label": "FCS",
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "f0f53677fb3c43ce42be78c7f88691b7c1523502",
-      "updatedAt": "2026-12-19T02:45:27Z",
+      "ref": "f6e734482ec8aec6cc1dc255bb8b11e91cfea1dc",
+      "updatedAt": "2026-12-20T02:46:23Z",
       "metrics": {
-        "tentativeRulings": 91135,
+        "tentativeRulings": 91166,
         "parsedCounties": 34,
-        "documents": 23255,
-        "archivedFiles": 134241,
-        "documentBytes": 23807918080
+        "documents": 23259,
+        "archivedFiles": 134281,
+        "documentBytes": 23816306688
       },
       "charts": {
         "rulingsByCounty": [
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21038,
-            "documents": 8211
+            "value": 21042,
+            "documents": 8213
           },
           {
             "label": "Marin",
@@ -829,13 +829,13 @@
           },
           {
             "label": "Orange",
-            "value": 9053,
-            "documents": 1111
+            "value": 9069,
+            "documents": 1112
           },
           {
             "label": "Placer",
-            "value": 2890,
-            "documents": 233
+            "value": 2901,
+            "documents": 234
           },
           {
             "label": "Plumas",
