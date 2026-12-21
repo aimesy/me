@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:48:52.000Z",
+  "generatedAt": "2026-12-21T02:51:37.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -10,10 +10,10 @@
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
         "tentativeRulings": 387852,
-        "cases": 1458182,
-        "documents": 6534806,
+        "cases": 1458185,
+        "documents": 6535346,
         "documentsArchived": 6126494,
-        "docketEntries": 28266741,
+        "docketEntries": 28267618,
         "documentBytes": 6073195931136,
         "archiveBytes": 6073195931136,
         "archiveDocuments": 6126494
@@ -35,7 +35,7 @@
           },
           {
             "label": "CUD",
-            "value": 97302
+            "value": 97304
           },
           {
             "label": "FDI",
@@ -91,7 +91,7 @@
           },
           {
             "label": "FPT",
-            "value": 747
+            "value": 748
           },
           {
             "label": "FLD",
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "f6e734482ec8aec6cc1dc255bb8b11e91cfea1dc",
-      "updatedAt": "2026-12-20T02:46:23Z",
+      "ref": "9bf7f8ba9cc0fa00d96ec33747985c258c01252a",
+      "updatedAt": "2026-12-21T02:51:37Z",
       "metrics": {
-        "tentativeRulings": 91166,
+        "tentativeRulings": 91184,
         "parsedCounties": 34,
-        "documents": 23259,
-        "archivedFiles": 134281,
-        "documentBytes": 23816306688
+        "documents": 23272,
+        "archivedFiles": 134317,
+        "documentBytes": 23821549568
       },
       "charts": {
         "rulingsByCounty": [
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21042,
-            "documents": 8213
+            "value": 21052,
+            "documents": 8218
           },
           {
             "label": "Marin",
@@ -924,8 +924,8 @@
           },
           {
             "label": "Ventura",
-            "value": 3647,
-            "documents": 3648
+            "value": 3655,
+            "documents": 3656
           },
           {
             "label": "Yolo",
