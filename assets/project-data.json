@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T02:44:01.000Z",
+  "generatedAt": "2026-12-22T11:42:04.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
       "repo": "aimesy/sfsc",
-      "ref": "e11f0c1b2e7668eb236ca7a04b72bac62394cbdc",
-      "updatedAt": "2026-12-21T11:10:17Z",
+      "ref": "582be72682582a7bcf76efe36efe5c04fb679b4a",
+      "updatedAt": "2026-12-22T10:47:53Z",
       "latestRuling": "2026-12-15",
       "archiveMeasuredAt": "2026-11-09T19:58:26Z",
       "metrics": {
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "c574f18d5057befe18e2fceb896ce363f2f41a96",
-      "updatedAt": "2026-12-16T06:39:20Z",
+      "ref": "b13e60246b4f53a9a308cb54b2815d29b2818072",
+      "updatedAt": "2026-12-22T11:42:04Z",
       "metrics": {
-        "jurisdictions": 1107,
-        "reports": 4870,
-        "feePrograms": 10799,
-        "figures": 26072
+        "jurisdictions": 1108,
+        "reports": 4922,
+        "feePrograms": 10911,
+        "figures": 26734
       },
       "charts": {}
     },
