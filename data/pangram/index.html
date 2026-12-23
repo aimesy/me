@@ -77,6 +77,7 @@
     <nav class="category-nav" aria-label="Report sections">
       <div class="category-control">
         <a class="category-link" href="#overview">Overview</a>
+        <a class="category-link" href="#follow-up">Follow-up</a>
         <a class="category-link" href="#s3">OCR retests</a>
         <a class="category-link" href="#s1">Words</a>
         <a class="category-link" href="#s2">Books</a>
@@ -102,6 +103,21 @@
           <a class="hbtn" href="/data/pangram/pangram-study-tables.zip" download>126 CSVs · ZIP</a>
         </div>
       </div>
+    </section>
+    <section class="benchmark-section" aria-labelledby="follow-up">
+      <h2 id="follow-up"><span>Update</span>Follow-up scoring through December 23, 2026</h2>
+      <p>The published sample above remains the primary study: 13,237 excerpts from 356 books in 24 languages, 11,480,779 original words. The original 109 highlighted words occurred in two OCR-affected inputs; corrected retests are reported below. The follow-up is a separate, targeted set and is not a random extension of that sample.</p>
+      <div class="sheet" tabindex="0" role="region" aria-label="Follow-up classifications"><table aria-label="Follow-up classifications"><thead><tr><th scope="col">Returned results</th><th scope="col">Passages</th><th scope="col">Human</th><th scope="col">Returned windows</th><th scope="col">Human Written windows</th></tr></thead><tbody>
+      <tr><th scope="row">All successful follow-up results</th><td>1,970</td><td>1,970</td><td>5,241</td><td>5,241</td></tr>
+      <tr><th scope="row">Byte-identical returned text</th><td>1,685</td><td>1,685</td><td>4,503</td><td>4,503</td></tr>
+      <tr><th scope="row">Returned text differs</th><td>285</td><td>285</td><td>738</td><td>738</td></tr>
+      </tbody></table></div>
+      <p>We reconciled all 65 successful batch receipts (covering results from 54 books) against archived result files and the submission ledger by item ID, SHA-256 and complete item index coverage. All returned results used Pangram 4.1. The exact-text subset compares SHA-256 of the UTF-8 result text with the recorded submitted-text hash. The 285 mismatches are reported only as API-returned classifications, not proof that the source text received those classifications. Window counts can include repeated context and are not unique source words. Neither the follow-up counts nor previously retained scores are added to the sample denominator.</p>
+      <h3>Books with completed in-scope prose coverage</h3>
+      <p>Source-specific coverage checks, including retained historical matches, support four of 356 books (893 PDF pages). The other 352 books have not been certified as fully covered. Completion refers only to in-scope prose, not all images, tables, or other nonprose.</p>
+      <div class="sheet" tabindex="0" role="region" aria-label="Completed books"><table aria-label="Completed books"><thead><tr><th scope="col">Book ID</th><th scope="col">PDF pages</th><th scope="col">Follow-up results</th><th scope="col">Exact text echoes</th><th scope="col">Coverage scope</th></tr></thead><tbody><tr><th scope="row">es04</th><td>327</td><td>218</td><td>216</td><td>All machine-extractable in-scope prose; only image regions reviewed; nonprose not scored</td></tr><tr><th scope="row">hu31</th><td>346</td><td>130</td><td>130</td><td>Exact PDF prose; image-only cover and categorical front metadata excluded</td></tr><tr><th scope="row">pl09</th><td>129</td><td>151</td><td>151</td><td>89,451 source prose words exactly scored; one nonprose word reviewed</td></tr><tr><th scope="row">pl29</th><td>91</td><td>27</td><td>26</td><td>56,685 native prose tokens accounted for; 5 nonprose tokens excluded; final 13-item remainder succeeded</td></tr></tbody></table></div>
+      <p>Coverage counts use book-specific extraction and reconciliation rules. Historical matches are retained only where supported by source-level evidence; they are not fresh API results. Three non-identical echoes in the completed books were separately reconciled: PL29 lost one line feed, and two ES04 responses each lost one nonbreaking space. Source and returned window offsets were mapped after these deletions. These three are still excluded from the byte-identical subset. This update records observed detector output, not independent proof of authorship or population-level detector error rates.</p>
+      <div class="dl"><a href="/data/pangram/follow-up-2026-12-23/summary.csv" download>Summary CSV</a> · <a href="/data/pangram/follow-up-2026-12-23/by-book.csv" download>By-book CSV</a> · <a href="/data/pangram/follow-up-2026-12-23/coverage.csv" download>Coverage CSV</a></div>
     </section>
     <section class="benchmark-section" aria-labelledby="s3">
       <h2 id="s3"><span>01</span>OCR corrections and retests</h2>

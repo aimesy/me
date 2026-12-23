@@ -1,0 +1,17 @@
+metric,value
+snapshot,2026-12-23
+model,4.1
+accepted_successful_batches,65
+distinct_books_with_followup_results,54
+exact_echo,1685
+exact_echo_windows,4503
+exact_human_windows,4503
+human,1970
+human_windows,5241
+nonexact_echo,285
+passages,1970
+window_words,1365133
+windows,5241
+certified_complete_in_scope_books,4
+source_inventory_books,356
+books_not_certified_complete,352
