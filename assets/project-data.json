@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:49:03.000Z",
+  "generatedAt": "2026-12-24T02:43:50.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "3ea3b0b1bfa668cef24809813c925a1c7b9c11fc",
-      "updatedAt": "2026-12-23T02:45:18Z",
+      "ref": "bf12907d5fe94fd542e896f5c1326558e2650e6f",
+      "updatedAt": "2026-12-24T02:43:50Z",
       "metrics": {
-        "tentativeRulings": 91819,
+        "tentativeRulings": 91921,
         "parsedCounties": 34,
-        "documents": 23452,
-        "archivedFiles": 135212,
-        "documentBytes": 23961010176
+        "documents": 23497,
+        "archivedFiles": 135375,
+        "documentBytes": 23980933120
       },
       "charts": {
         "rulingsByCounty": [
@@ -784,8 +784,8 @@
           },
           {
             "label": "El Dorado",
-            "value": 2425,
-            "documents": 250
+            "value": 2433,
+            "documents": 251
           },
           {
             "label": "Fresno",
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21258,
-            "documents": 8311
+            "value": 21297,
+            "documents": 8332
           },
           {
             "label": "Marin",
@@ -809,8 +809,8 @@
           },
           {
             "label": "Merced",
-            "value": 1853,
-            "documents": 151
+            "value": 1855,
+            "documents": 152
           },
           {
             "label": "Monterey",
@@ -819,8 +819,8 @@
           },
           {
             "label": "Napa",
-            "value": 793,
-            "documents": 110
+            "value": 794,
+            "documents": 111
           },
           {
             "label": "Nevada",
@@ -829,8 +829,8 @@
           },
           {
             "label": "Orange",
-            "value": 9135,
-            "documents": 1122
+            "value": 9145,
+            "documents": 1123
           },
           {
             "label": "Placer",
@@ -844,8 +844,8 @@
           },
           {
             "label": "Riverside",
-            "value": 4883,
-            "documents": 1395
+            "value": 4885,
+            "documents": 1397
           },
           {
             "label": "San Benito",
@@ -869,8 +869,8 @@
           },
           {
             "label": "San Mateo",
-            "value": 2608,
-            "documents": 304
+            "value": 2622,
+            "documents": 306
           },
           {
             "label": "Santa Barbara",
@@ -884,8 +884,8 @@
           },
           {
             "label": "Santa Cruz",
-            "value": 351,
-            "documents": 117
+            "value": 354,
+            "documents": 118
           },
           {
             "label": "Shasta",
@@ -904,13 +904,13 @@
           },
           {
             "label": "Sonoma",
-            "value": 4844,
-            "documents": 700
+            "value": 4849,
+            "documents": 701
           },
           {
             "label": "Stanislaus",
-            "value": 1074,
-            "documents": 162
+            "value": 1080,
+            "documents": 164
           },
           {
             "label": "Tulare",
@@ -924,8 +924,8 @@
           },
           {
             "label": "Ventura",
-            "value": 3671,
-            "documents": 3672
+            "value": 3683,
+            "documents": 3684
           },
           {
             "label": "Yolo",
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "6e87751052fdcef6ffadf3fffcea64909857b790",
-      "updatedAt": "2026-12-23T23:49:03Z",
+      "ref": "7b1c54b3b02ebbf531aab12bba06ef740c00e233",
+      "updatedAt": "2026-12-24T02:22:34Z",
       "metrics": {
         "jurisdictions": 1109,
-        "reports": 5077,
-        "feePrograms": 11108,
-        "figures": 28531
+        "reports": 5085,
+        "feePrograms": 11115,
+        "figures": 28631
       },
       "charts": {}
     },
