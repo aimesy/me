@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:43:33.000Z",
+  "generatedAt": "2026-12-23T23:49:03.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -1024,8 +1024,8 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "c4583d26fba6f99421b763c3f42b1f61b5436ed1",
-      "updatedAt": "2026-12-23T19:43:33Z",
+      "ref": "6e87751052fdcef6ffadf3fffcea64909857b790",
+      "updatedAt": "2026-12-23T23:49:03Z",
       "metrics": {
         "jurisdictions": 1109,
         "reports": 5077,
