@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:45:38.000Z",
+  "generatedAt": "2026-12-25T04:28:37.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "bf12907d5fe94fd542e896f5c1326558e2650e6f",
-      "updatedAt": "2026-12-24T02:43:50Z",
+      "ref": "8f8128198a7d4c708ff4910371227012e22a9e4e",
+      "updatedAt": "2026-12-25T02:41:19Z",
       "metrics": {
-        "tentativeRulings": 91921,
+        "tentativeRulings": 92050,
         "parsedCounties": 34,
-        "documents": 23497,
-        "archivedFiles": 135375,
-        "documentBytes": 23980933120
+        "documents": 23533,
+        "archivedFiles": 135555,
+        "documentBytes": 24007147520
       },
       "charts": {
         "rulingsByCounty": [
@@ -784,8 +784,8 @@
           },
           {
             "label": "El Dorado",
-            "value": 2433,
-            "documents": 251
+            "value": 2447,
+            "documents": 252
           },
           {
             "label": "Fresno",
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21297,
-            "documents": 8332
+            "value": 21341,
+            "documents": 8352
           },
           {
             "label": "Marin",
@@ -809,8 +809,8 @@
           },
           {
             "label": "Merced",
-            "value": 1855,
-            "documents": 152
+            "value": 1869,
+            "documents": 153
           },
           {
             "label": "Monterey",
@@ -829,8 +829,8 @@
           },
           {
             "label": "Orange",
-            "value": 9145,
-            "documents": 1123
+            "value": 9147,
+            "documents": 1124
           },
           {
             "label": "Placer",
@@ -839,13 +839,13 @@
           },
           {
             "label": "Plumas",
-            "value": 418,
-            "documents": 18
+            "value": 427,
+            "documents": 19
           },
           {
             "label": "Riverside",
-            "value": 4885,
-            "documents": 1397
+            "value": 4910,
+            "documents": 1404
           },
           {
             "label": "San Benito",
@@ -869,8 +869,8 @@
           },
           {
             "label": "San Mateo",
-            "value": 2622,
-            "documents": 306
+            "value": 2639,
+            "documents": 308
           },
           {
             "label": "Santa Barbara",
@@ -904,8 +904,8 @@
           },
           {
             "label": "Sonoma",
-            "value": 4849,
-            "documents": 701
+            "value": 4851,
+            "documents": 702
           },
           {
             "label": "Stanislaus",
@@ -924,8 +924,8 @@
           },
           {
             "label": "Ventura",
-            "value": 3683,
-            "documents": 3684
+            "value": 3685,
+            "documents": 3686
           },
           {
             "label": "Yolo",
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "177abfbba3c1860a62d7ff3031f4a3dfa3017412",
-      "updatedAt": "2026-12-24T23:45:38Z",
+      "ref": "b5d325ef58747b867101185c89728df20881582b",
+      "updatedAt": "2026-12-25T04:28:37Z",
       "metrics": {
-        "jurisdictions": 1109,
-        "reports": 5085,
-        "feePrograms": 11115,
-        "figures": 28631
+        "jurisdictions": 1110,
+        "reports": 5087,
+        "feePrograms": 11128,
+        "figures": 28677
       },
       "charts": {}
     },
