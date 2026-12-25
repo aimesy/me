@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:28:37.000Z",
+  "generatedAt": "2026-12-25T09:24:52.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "b5d325ef58747b867101185c89728df20881582b",
-      "updatedAt": "2026-12-25T04:28:37Z",
+      "ref": "f73ad5e259f2f70a1508a77fad6d2847d243f923",
+      "updatedAt": "2026-12-25T09:24:52Z",
       "metrics": {
         "jurisdictions": 1110,
-        "reports": 5087,
-        "feePrograms": 11128,
-        "figures": 28677
+        "reports": 5088,
+        "feePrograms": 11130,
+        "figures": 28704
       },
       "charts": {}
     },
