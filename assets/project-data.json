@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:18:06.000Z",
+  "generatedAt": "2026-12-26T02:35:59.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "6efbc28988ff39786f720407a0d35dca43e841db",
-      "updatedAt": "2026-12-26T02:18:06Z",
+      "ref": "1d43e4bd0fc59338bf1131e42b3e1564177a1437",
+      "updatedAt": "2026-12-26T02:35:59Z",
       "metrics": {
         "tentativeRulings": 92050,
         "parsedCounties": 34,
         "documents": 23533,
-        "archivedFiles": 135555,
-        "documentBytes": 24007147520
+        "archivedFiles": 135560,
+        "documentBytes": 24010293248
       },
       "charts": {
         "rulingsByCounty": [
