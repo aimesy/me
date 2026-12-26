@@ -944,14 +944,14 @@
     },
     "kcsc": {
       "repo": "aimesy/kcsc-data",
-      "ref": null,
-      "updatedAt": null,
+      "ref": "de1209c6f12aff099e88d91bd0eab23bae93c664",
+      "updatedAt": "2026-12-15T04:21:40Z",
       "metrics": {
-        "cases": 0,
-        "documents": 0,
-        "mirroredFiles": 0,
-        "documentBytes": 0,
-        "snapshots": 0
+        "cases": 938854,
+        "documents": 21063968,
+        "mirroredFiles": 938862,
+        "documentBytes": 377589066,
+        "snapshots": 939227
       },
       "charts": {}
     },
