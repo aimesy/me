@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:24:52.000Z",
+  "generatedAt": "2026-12-26T02:18:06.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,8 +751,8 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "8f8128198a7d4c708ff4910371227012e22a9e4e",
-      "updatedAt": "2026-12-25T02:41:19Z",
+      "ref": "6efbc28988ff39786f720407a0d35dca43e841db",
+      "updatedAt": "2026-12-26T02:18:06Z",
       "metrics": {
         "tentativeRulings": 92050,
         "parsedCounties": 34,
