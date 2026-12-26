@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:35:59.000Z",
+  "generatedAt": "2026-12-26T15:47:31.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -944,14 +944,14 @@
     },
     "kcsc": {
       "repo": "aimesy/kcsc-data",
-      "ref": "de1209c6f12aff099e88d91bd0eab23bae93c664",
-      "updatedAt": "2026-12-15T04:21:40Z",
+      "ref": null,
+      "updatedAt": null,
       "metrics": {
-        "cases": 938854,
-        "documents": 21063968,
-        "mirroredFiles": 938862,
-        "documentBytes": 377589066,
-        "snapshots": 939227
+        "cases": 0,
+        "documents": 0,
+        "mirroredFiles": 0,
+        "documentBytes": 0,
+        "snapshots": 0
       },
       "charts": {}
     },
@@ -1036,11 +1036,11 @@
     },
     "cfhe": {
       "repo": "aimesy/cfhe-data",
-      "ref": "5e03119ffd9d9d09809239e81f435363b7fbf7f2",
-      "updatedAt": "2026-12-19T15:45:01Z",
+      "ref": "146ef1688c97e55ef422c4bc5bd684d2c23f54e8",
+      "updatedAt": "2026-12-26T15:47:31Z",
       "metrics": {
         "jurisdictions": 539,
-        "units": 496536,
+        "units": 496927,
         "duplicateUnits": 64108,
         "throughYear": 2025
       },
