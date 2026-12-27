@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:47:31.000Z",
+  "generatedAt": "2026-12-27T05:42:15.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "1d43e4bd0fc59338bf1131e42b3e1564177a1437",
-      "updatedAt": "2026-12-26T02:35:59Z",
+      "ref": "8c7aae9f25e5a290e13d828b8455e996d46b01b1",
+      "updatedAt": "2026-12-27T02:40:49Z",
       "metrics": {
-        "tentativeRulings": 92050,
+        "tentativeRulings": 92059,
         "parsedCounties": 34,
-        "documents": 23533,
-        "archivedFiles": 135560,
-        "documentBytes": 24010293248
+        "documents": 23535,
+        "archivedFiles": 135574,
+        "documentBytes": 24012390400
       },
       "charts": {
         "rulingsByCounty": [
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21341,
-            "documents": 8352
+            "value": 21350,
+            "documents": 8354
           },
           {
             "label": "Marin",
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "f73ad5e259f2f70a1508a77fad6d2847d243f923",
-      "updatedAt": "2026-12-25T09:24:52Z",
+      "ref": "b915a76cb12f5252a6ef32e81f35379958c73ec4",
+      "updatedAt": "2026-12-27T05:42:15Z",
       "metrics": {
         "jurisdictions": 1110,
         "reports": 5088,
-        "feePrograms": 11130,
-        "figures": 28704
+        "feePrograms": 11131,
+        "figures": 28746
       },
       "charts": {}
     },
