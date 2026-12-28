@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:42:15.000Z",
+  "generatedAt": "2026-12-28T02:39:55.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "8c7aae9f25e5a290e13d828b8455e996d46b01b1",
-      "updatedAt": "2026-12-27T02:40:49Z",
+      "ref": "a5a141de50ce95718efbe5ad1e0cdcc477502484",
+      "updatedAt": "2026-12-28T02:39:55Z",
       "metrics": {
-        "tentativeRulings": 92059,
+        "tentativeRulings": 92078,
         "parsedCounties": 34,
-        "documents": 23535,
-        "archivedFiles": 135574,
-        "documentBytes": 24012390400
+        "documents": 23541,
+        "archivedFiles": 135601,
+        "documentBytes": 24017633280
       },
       "charts": {
         "rulingsByCounty": [
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21350,
-            "documents": 8354
+            "value": 21360,
+            "documents": 8359
           },
           {
             "label": "Marin",
@@ -829,8 +829,8 @@
           },
           {
             "label": "Orange",
-            "value": 9147,
-            "documents": 1124
+            "value": 9156,
+            "documents": 1125
           },
           {
             "label": "Placer",
