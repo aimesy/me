@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:53:33.000Z",
+  "generatedAt": "2026-12-30T04:35:28.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "d1166e65455655a4728698f093a9d5e435b25b88",
-      "updatedAt": "2026-12-29T02:44:35Z",
+      "ref": "c926df6d17345f915a57d71b896a1dafd94e77dd",
+      "updatedAt": "2026-12-30T02:41:32Z",
       "metrics": {
-        "tentativeRulings": 92254,
+        "tentativeRulings": 92488,
         "parsedCounties": 34,
-        "documents": 23592,
-        "archivedFiles": 135847,
-        "documentBytes": 24055382016
+        "documents": 23652,
+        "archivedFiles": 136149,
+        "documentBytes": 24100470784
       },
       "charts": {
         "rulingsByCounty": [
@@ -769,8 +769,8 @@
           },
           {
             "label": "Butte",
-            "value": 1853,
-            "documents": 110
+            "value": 1860,
+            "documents": 111
           },
           {
             "label": "Calaveras",
@@ -784,13 +784,13 @@
           },
           {
             "label": "El Dorado",
-            "value": 2447,
-            "documents": 252
+            "value": 2454,
+            "documents": 253
           },
           {
             "label": "Fresno",
-            "value": 1481,
-            "documents": 347
+            "value": 1501,
+            "documents": 351
           },
           {
             "label": "Imperial",
@@ -799,18 +799,18 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21426,
-            "documents": 8387
+            "value": 21504,
+            "documents": 8420
           },
           {
             "label": "Marin",
-            "value": 1564,
-            "documents": 118
+            "value": 1570,
+            "documents": 119
           },
           {
             "label": "Merced",
-            "value": 1877,
-            "documents": 154
+            "value": 1882,
+            "documents": 155
           },
           {
             "label": "Monterey",
@@ -819,8 +819,8 @@
           },
           {
             "label": "Napa",
-            "value": 801,
-            "documents": 112
+            "value": 803,
+            "documents": 113
           },
           {
             "label": "Nevada",
@@ -829,13 +829,13 @@
           },
           {
             "label": "Orange",
-            "value": 9172,
-            "documents": 1127
+            "value": 9190,
+            "documents": 1130
           },
           {
             "label": "Placer",
-            "value": 2934,
-            "documents": 238
+            "value": 2961,
+            "documents": 239
           },
           {
             "label": "Plumas",
@@ -864,13 +864,13 @@
           },
           {
             "label": "San Luis Obispo",
-            "value": 2062,
-            "documents": 330
+            "value": 2089,
+            "documents": 331
           },
           {
             "label": "San Mateo",
-            "value": 2657,
-            "documents": 310
+            "value": 2674,
+            "documents": 312
           },
           {
             "label": "Santa Barbara",
@@ -879,13 +879,13 @@
           },
           {
             "label": "Santa Clara",
-            "value": 3095,
-            "documents": 457
+            "value": 3096,
+            "documents": 458
           },
           {
             "label": "Santa Cruz",
-            "value": 359,
-            "documents": 119
+            "value": 362,
+            "documents": 121
           },
           {
             "label": "Shasta",
@@ -899,18 +899,18 @@
           },
           {
             "label": "Solano",
-            "value": 1687,
-            "documents": 283
+            "value": 1688,
+            "documents": 284
           },
           {
             "label": "Sonoma",
-            "value": 4854,
-            "documents": 703
+            "value": 4858,
+            "documents": 704
           },
           {
             "label": "Stanislaus",
-            "value": 1085,
-            "documents": 165
+            "value": 1091,
+            "documents": 166
           },
           {
             "label": "Tulare",
@@ -924,8 +924,8 @@
           },
           {
             "label": "Ventura",
-            "value": 3688,
-            "documents": 3689
+            "value": 3693,
+            "documents": 3694
           },
           {
             "label": "Yolo",
@@ -1024,13 +1024,13 @@
     },
     "mfa": {
       "repo": "aimesy/mfa-data",
-      "ref": "e5ae3bb74ec9c988a7160c39c5c35c825e72e33f",
-      "updatedAt": "2026-12-29T19:53:33Z",
+      "ref": "229730545b1343def65f675a911ab8f62d7d0e57",
+      "updatedAt": "2026-12-30T04:35:28Z",
       "metrics": {
-        "jurisdictions": 1110,
-        "reports": 5092,
-        "feePrograms": 11131,
-        "figures": 28750
+        "jurisdictions": 1122,
+        "reports": 5135,
+        "feePrograms": 11271,
+        "figures": 29261
       },
       "charts": {}
     },
