@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:34:44.000Z",
+  "generatedAt": "2026-12-31T17:35:31.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "71be1dad343cb40b6ab586e9c4f81e175af09b45",
-      "updatedAt": "2026-12-31T02:34:44Z",
+      "ref": "e36ddbaefa6163f9da365294dbe823a6b792bdbf",
+      "updatedAt": "2026-12-31T17:35:31Z",
       "metrics": {
-        "tentativeRulings": 92708,
+        "tentativeRulings": 92755,
         "parsedCounties": 34,
-        "documents": 23725,
-        "archivedFiles": 136453,
-        "documentBytes": 24135073792
+        "documents": 23730,
+        "archivedFiles": 136512,
+        "documentBytes": 24147656704
       },
       "charts": {
         "rulingsByCounty": [
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21587,
-            "documents": 8455
+            "value": 21599,
+            "documents": 8458
           },
           {
             "label": "Marin",
@@ -889,8 +889,8 @@
           },
           {
             "label": "Shasta",
-            "value": 3891,
-            "documents": 185
+            "value": 3918,
+            "documents": 186
           },
           {
             "label": "Sierra",
@@ -929,8 +929,8 @@
           },
           {
             "label": "Yolo",
-            "value": 1322,
-            "documents": 365
+            "value": 1330,
+            "documents": 366
           }
         ]
       }
