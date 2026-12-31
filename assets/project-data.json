@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:07:16.000Z",
+  "generatedAt": "2026-12-31T02:34:44.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -751,14 +751,14 @@
     },
     "tentatives": {
       "repo": "aimesy/tentatives-data",
-      "ref": "c926df6d17345f915a57d71b896a1dafd94e77dd",
-      "updatedAt": "2026-12-30T02:41:32Z",
+      "ref": "71be1dad343cb40b6ab586e9c4f81e175af09b45",
+      "updatedAt": "2026-12-31T02:34:44Z",
       "metrics": {
-        "tentativeRulings": 92488,
+        "tentativeRulings": 92708,
         "parsedCounties": 34,
-        "documents": 23652,
-        "archivedFiles": 136149,
-        "documentBytes": 24100470784
+        "documents": 23725,
+        "archivedFiles": 136453,
+        "documentBytes": 24135073792
       },
       "charts": {
         "rulingsByCounty": [
@@ -799,8 +799,8 @@
           },
           {
             "label": "Los Angeles",
-            "value": 21504,
-            "documents": 8420
+            "value": 21587,
+            "documents": 8455
           },
           {
             "label": "Marin",
@@ -809,8 +809,8 @@
           },
           {
             "label": "Merced",
-            "value": 1882,
-            "documents": 155
+            "value": 1884,
+            "documents": 156
           },
           {
             "label": "Monterey",
@@ -819,8 +819,8 @@
           },
           {
             "label": "Napa",
-            "value": 803,
-            "documents": 113
+            "value": 804,
+            "documents": 114
           },
           {
             "label": "Nevada",
@@ -829,13 +829,13 @@
           },
           {
             "label": "Orange",
-            "value": 9190,
-            "documents": 1130
+            "value": 9206,
+            "documents": 1133
           },
           {
             "label": "Placer",
-            "value": 2961,
-            "documents": 239
+            "value": 2976,
+            "documents": 240
           },
           {
             "label": "Plumas",
@@ -864,13 +864,13 @@
           },
           {
             "label": "San Luis Obispo",
-            "value": 2089,
-            "documents": 331
+            "value": 2092,
+            "documents": 334
           },
           {
             "label": "San Mateo",
-            "value": 2674,
-            "documents": 312
+            "value": 2688,
+            "documents": 314
           },
           {
             "label": "Santa Barbara",
@@ -904,13 +904,13 @@
           },
           {
             "label": "Sonoma",
-            "value": 4858,
-            "documents": 704
+            "value": 4919,
+            "documents": 710
           },
           {
             "label": "Stanislaus",
-            "value": 1091,
-            "documents": 166
+            "value": 1096,
+            "documents": 167
           },
           {
             "label": "Tulare",
@@ -924,8 +924,8 @@
           },
           {
             "label": "Ventura",
-            "value": 3693,
-            "documents": 3694
+            "value": 3713,
+            "documents": 3714
           },
           {
             "label": "Yolo",
