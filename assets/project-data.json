@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:35:31.000Z",
+  "generatedAt": "2027-01-01T15:46:22.000Z",
   "generator": "scripts/build-project-data.mjs",
   "projects": {
     "sfsc": {
@@ -1036,8 +1036,8 @@
     },
     "cfhe": {
       "repo": "aimesy/cfhe-data",
-      "ref": "146ef1688c97e55ef422c4bc5bd684d2c23f54e8",
-      "updatedAt": "2026-12-26T15:47:31Z",
+      "ref": "89dc24822f559ccf546c8ddceea9ed98e5abfe43",
+      "updatedAt": "2027-01-01T15:46:22Z",
       "metrics": {
         "jurisdictions": 539,
         "units": 496927,
